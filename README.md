@@ -38,6 +38,7 @@ The [`machine-learning/`](machine-learning/) folder contains executed, leakage-s
 - [Social Network Ads model comparison](machine-learning/03-social-network-ads-model-comparison.ipynb) — SVM, Kernel SVM, Random Forest and Logistic Regression with `GridSearchCV` tuning (tuned SVM: Accuracy 0.900, ROC-AUC 0.954)
 - [Decision Tree — Play Tennis](machine-learning/04-decision-tree-play-tennis.ipynb) — tree visualization and cross-validated classifier comparison
 - [Gradient Descent from scratch and SVR](machine-learning/05-gradient-descent-and-svr.ipynb) — manual optimizer verified against scikit-learn, SVR with train-only scaling
+- [Clustering and PCA](machine-learning/06-clustering-and-pca.ipynb) — unsupervised learning on the Wine dataset: PCA, K-Means, hierarchical clustering and DBSCAN (K-Means ARI 0.897 vs true cultivars)
 
 See the [machine-learning README](machine-learning/README.md) for techniques, results, and how to run the notebooks.
 
@@ -97,6 +98,7 @@ See the [preprocessing README](preprocessing/README.md) for techniques, results,
 - `machine-learning/03-social-network-ads-model-comparison.ipynb`
 - `machine-learning/04-decision-tree-play-tennis.ipynb`
 - `machine-learning/05-gradient-descent-and-svr.ipynb`
+- `machine-learning/06-clustering-and-pca.ipynb`
 
 </details>
 
