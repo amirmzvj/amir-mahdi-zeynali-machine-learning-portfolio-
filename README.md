@@ -29,18 +29,17 @@ A practical portfolio of Python and Jupyter Notebook work across **Machine Learn
 
 ## Areas of work
 
-### 1. Machine Learning and Python data tools
+### 1. Machine Learning
 
-The `ML/` folder includes practical notebooks on:
+The [`machine-learning/`](machine-learning/) folder contains executed, leakage-safe scikit-learn projects with datasets included:
 
-- Linear Regression — California housing price prediction
-- Support Vector Machine (SVM), Kernel SVM, and Support Vector Regression (SVR)
-- Decision Tree — Play Tennis example
-- Random Forest Classification
-- Diabetes-related analysis and housing-data preprocessing
-- Gradient Descent
-- NumPy, pandas, Matplotlib, and Seaborn exercises
-- Upper Confidence Bound (UCB) and Thompson Sampling
+- [Housing price regression](machine-learning/01-housing-price-regression.ipynb) — Linear/Ridge vs Random Forest vs HistGradientBoosting (best: MAE 0.311, R² 0.835)
+- [Diabetes classification](machine-learning/02-diabetes-classification.ipynb) — zero-as-missing handling, Logistic Regression vs Random Forest (best ROC-AUC 0.824)
+- [Social Network Ads model comparison](machine-learning/03-social-network-ads-model-comparison.ipynb) — SVM, Kernel SVM, Random Forest and Logistic Regression with `GridSearchCV` tuning (tuned SVM: Accuracy 0.900, ROC-AUC 0.954)
+- [Decision Tree — Play Tennis](machine-learning/04-decision-tree-play-tennis.ipynb) — tree visualization and cross-validated classifier comparison
+- [Gradient Descent from scratch and SVR](machine-learning/05-gradient-descent-and-svr.ipynb) — manual optimizer verified against scikit-learn, SVR with train-only scaling
+
+See the [machine-learning README](machine-learning/README.md) for techniques, results, and how to run the notebooks.
 
 ### 2. Deep Learning and Neural Networks
 
@@ -91,23 +90,13 @@ See the [preprocessing README](preprocessing/README.md) for techniques, results,
 ## Notebook index
 
 <details>
-<summary><strong>Machine Learning — ML/</strong></summary>
+<summary><strong>Machine Learning — machine-learning/</strong></summary>
 
-- `california_housing_price_linear_regression.ipynb`
-- `Diabet.ipynb`
-- `gradian_decend.ipynb`
-- `HOUSING_preprocess.ipynb`
-- `kernel_svm.ipynb`
-- `mat_plot_lib(seaborn).ipynb`
-- `mat_plot_lib.ipynb`
-- `numpy.ipynb`
-- `pandas(loc_iloc).ipynb`
-- `play_tennis_decision_tree.ipynb`
-- `random_forest_classification.ipynb`
-- `svm.ipynb`
-- `SVR1.ipynb`
-- `thompson_sampling.ipynb`
-- `upper_confidence_bound.ipynb`
+- `machine-learning/01-housing-price-regression.ipynb`
+- `machine-learning/02-diabetes-classification.ipynb`
+- `machine-learning/03-social-network-ads-model-comparison.ipynb`
+- `machine-learning/04-decision-tree-play-tennis.ipynb`
+- `machine-learning/05-gradient-descent-and-svr.ipynb`
 
 </details>
 
