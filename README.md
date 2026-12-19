@@ -72,18 +72,21 @@ The `DEP Learning/` folder contains notebooks for:
 
 ### 5. Data preprocessing
 
-- Car data preprocessing
-- Water-potability data preprocessing
-- Titanic data preprocessing
-- NumPy array and data-selection exercises
+The [`preprocessing/`](preprocessing/) folder contains leakage-safe preprocessing workflows built with sklearn `Pipeline` and `ColumnTransformer`, each ending in an evaluated baseline model:
+
+- [Car data preprocessing](preprocessing/01-car-data-preprocessing.ipynb) — outlier analysis and scaling comparison (best: MAE 1.77, R² 0.937)
+- [Water-potability preprocessing](preprocessing/02-water-potability-preprocessing.ipynb) — median imputation and class-imbalance handling (best: ROC-AUC 0.667)
+- [Titanic preprocessing](preprocessing/03-titanic-preprocessing.ipynb) — feature engineering and mixed-type `ColumnTransformer` (best: Accuracy 0.855, ROC-AUC 0.879)
+
+See the [preprocessing README](preprocessing/README.md) for techniques, results, and how to run the notebooks.
 
 ### 6. Included CSV datasets
 
 | File | Description |
 |---|---|
 | `ann/Churn_Modelling.csv` | Customer churn dataset |
-| `pre/car_data.csv` | Car data with `Engine_Size` and `Price` columns |
-| `pre/water_potability.csv` | Water-quality features and `Potability` target |
+| `preprocessing/data/car_data.csv` | Car data with `Engine_Size` and `Price` columns |
+| `preprocessing/data/water_potability.csv` | Water-quality features and `Potability` target |
 
 ## Notebook index
 
@@ -128,12 +131,9 @@ The `DEP Learning/` folder contains notebooks for:
 - `cnn/cnn gender.ipynb`
 - `cnn/convolutional_neural_network.ipynb`
 - `NLP/natural_language_processing.ipynb`
-- `pre/Amir Mahde Zeynali CAR_DATA_PREPROCESS.ipynb`
-- `pre/Amir Mahde Zeynali WATER_DATA_preprocess.ipynb`
-- `pre/amir_mahdi_zeynali_1.ipynb`
-- `pre/amir_mahdi_zeynali_2.ipynb`
-- `pre/amir_mahdi_zeynali_3.ipynb`
-- `pre/TITANIC_pre_process.ipynb`
+- [`preprocessing/01-car-data-preprocessing.ipynb`](preprocessing/01-car-data-preprocessing.ipynb)
+- [`preprocessing/02-water-potability-preprocessing.ipynb`](preprocessing/02-water-potability-preprocessing.ipynb)
+- [`preprocessing/03-titanic-preprocessing.ipynb`](preprocessing/03-titanic-preprocessing.ipynb)
 
 </details>
 
