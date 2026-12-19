@@ -44,16 +44,13 @@ See the [machine-learning README](machine-learning/README.md) for techniques, re
 
 ### 2. Deep Learning and Neural Networks
 
-- **Artificial Neural Network (ANN):** `ann/artificial_neural_network.ipynb`, with `ann/Churn_Modelling.csv`.
-- **Convolutional Neural Network (CNN):** `cnn/convolutional_neural_network.ipynb` and `cnn/cnn gender.ipynb`, with image folders split into `Training` and `Validation` and labeled `female` / `male`.
+The [`deep-learning/`](deep-learning/) folder contains executed TensorFlow/Keras projects with datasets or dataset tooling included:
 
-CNN image counts:
+- [ANN customer churn](deep-learning/01-ann-customer-churn.ipynb) — leakage-safe preprocessing, dropout and early stopping (test accuracy 0.864, F1 0.578, ROC-AUC 0.862)
+- [CNN gender recognition](deep-learning/02-cnn-gender-recognition.ipynb) — face-image CNN; original full training on 47,009 training + 11,649 validation images reached validation accuracy 0.9566, with a runnable balanced 2,000-image sample rerun (validation accuracy 0.920)
+- [CNN image classification](deep-learning/03-cnn-image-classification.ipynb) — reproducible Fashion-MNIST CNN with confusion-matrix error analysis (test accuracy 0.916)
 
-| Split | Female | Male | Total |
-|---|---:|---:|---:|
-| Training | 23,243 | 23,766 | 47,009 |
-| Validation | 5,841 | 5,808 | 11,649 |
-| **Total** | **29,084** | **29,574** | **58,658** |
+See the [deep-learning README](deep-learning/README.md) for architectures, dataset notes, and how to run the notebooks. The full gender-recognition image set (58,658 images) is distributed as `cnn.zip` in the [GitHub Release](https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0).
 
 ### 3. Bandit algorithms and association-rule mining
 
@@ -84,7 +81,7 @@ See the [preprocessing README](preprocessing/README.md) for techniques, results,
 
 | File | Description |
 |---|---|
-| `ann/Churn_Modelling.csv` | Customer churn dataset |
+| `deep-learning/data/Churn_Modelling.csv` | Customer churn dataset |
 | `preprocessing/data/car_data.csv` | Car data with `Engine_Size` and `Price` columns |
 | `preprocessing/data/water_potability.csv` | Water-quality features and `Potability` target |
 
@@ -118,9 +115,9 @@ See the [preprocessing README](preprocessing/README.md) for techniques, results,
 <details>
 <summary><strong>Other project folders</strong></summary>
 
-- `ann/artificial_neural_network.ipynb`
-- `cnn/cnn gender.ipynb`
-- `cnn/convolutional_neural_network.ipynb`
+- [`deep-learning/01-ann-customer-churn.ipynb`](deep-learning/01-ann-customer-churn.ipynb)
+- [`deep-learning/02-cnn-gender-recognition.ipynb`](deep-learning/02-cnn-gender-recognition.ipynb)
+- [`deep-learning/03-cnn-image-classification.ipynb`](deep-learning/03-cnn-image-classification.ipynb)
 - `NLP/natural_language_processing.ipynb`
 - [`preprocessing/01-car-data-preprocessing.ipynb`](preprocessing/01-car-data-preprocessing.ipynb)
 - [`preprocessing/02-water-potability-preprocessing.ipynb`](preprocessing/02-water-potability-preprocessing.ipynb)
