@@ -2,6 +2,10 @@
 
 Interactive web dashboards built with [Plotly Dash](https://dash.plotly.com/) — turning the portfolio's datasets and models into tools a non-programmer can explore. Both apps run fully offline after installation, need no API keys, and reuse CSV datasets already in this repository.
 
+## Live demo
+
+**[Open the housing dashboard live](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/)** — a static in-browser version of the housing app (filters, map, histogram and ML prediction, no install needed), published with GitHub Pages from `docs/`. Its in-browser Gradient Boosting model (test R² = 0.768, MAE = $37.9k) is lighter than the Dash app's server-side HistGradientBoosting model below.
+
 ## Apps
 
 | App | What it does | Data | Port |

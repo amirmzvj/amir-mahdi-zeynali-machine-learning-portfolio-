@@ -104,6 +104,8 @@ See the [preprocessing README](preprocessing/README.md) for techniques, results,
 
 ### 7. Dash dashboards (Plotly)
 
+**[▶ Live demo — housing dashboard](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/)** (static in-browser version, no install needed).
+
 The [`dash/`](dash/) folder contains two runnable interactive web apps plus an executed fundamentals notebook, reusing datasets already in this repository:
 
 - [Housing price dashboard](dash/housing-price-dashboard/app.py) — filter 20,640 California districts (income, house age, rooms) with live KPI cards, location scatter and histogram, plus a prediction panel powered by a HistGradientBoosting model (held-out test R² 0.835, MAE $31.1k)
