@@ -4,7 +4,7 @@ Interactive web dashboards built with [Plotly Dash](https://dash.plotly.com/) �
 
 ## Live demo
 
-**[Open the housing dashboard live](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/)** — a static in-browser version of the housing app (filters, map, histogram and ML prediction, no install needed), published with GitHub Pages from `docs/`. Its in-browser Gradient Boosting model (test R² = 0.768, MAE = $37.9k) is lighter than the Dash app's server-side HistGradientBoosting model below.
+**[Open the housing dashboard live](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/)** — a redesigned static in-browser version of the housing app (dark map, filters, regional insights, district table and ML prediction with presets, no install needed), published with GitHub Pages from `docs/`. Its in-browser Gradient Boosting model (test R² = 0.776, MAE = $37.2k) is lighter than the Dash app's server-side HistGradientBoosting model below.
 
 ## Apps
 
