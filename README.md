@@ -137,7 +137,7 @@ Quality gates: **89 pytest tests** in [`tests/`](tests/) (notebook validity with
 
 ### 10. Web design & development
 
-Three complete, distinct Persian RTL demo websites (single self-contained HTML/CSS/JS files, CSS/SVG visuals, tested client-side logic), plus a live client website:
+Three complete, distinct Persian RTL demo websites — live as single self-contained **HTML/CSS/JavaScript** pages (CSS/SVG visuals, tested client-side logic) and also as a runnable **[Django project](web-design/django-sites/)** (three apps: shop/restaurant/real_estate, models, admin, session cart, forms, mortgage API, 21 tests) — plus a live client website:
 
 - **[E-commerce store — آوا مارکت](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/shop.html)** — warm editorial design; 15 products, search/filter/sort, quick-view, cart drawer with discount code and free-shipping logic, wishlist, checkout validation
 - **[Fine-dining restaurant — زرّین](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/restaurant.html)** — dark charcoal/gold; 29-item tabbed menu, gallery, chefs, testimonials slider, reservation form with validation and confirmation code

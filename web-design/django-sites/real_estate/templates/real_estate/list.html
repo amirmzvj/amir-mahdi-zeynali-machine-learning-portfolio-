@@ -1,0 +1,53 @@
+{% extends "real_estate/base.html" %}
+{% load fa_extras %}
+{% block content %}
+<section class="hero">
+  <h1>خانهٔ بعدی‌تان اینجاست</h1>
+  <p>آپارتمان، ویلا و پنت‌هاوس در شهرهای مختلف — با فیلتر زندهٔ سرورساید و ماشین‌حساب وام مسکن.</p>
+</section>
+
+<form class="filters" method="get" role="search">
+  <input type="search" name="q" value="{{ filters.q }}" placeholder="جست‌وجو در عنوان یا محله…" aria-label="جست‌وجو">
+  <select name="city" aria-label="شهر">
+    <option value="">همهٔ شهرها</option>
+    {% for city in cities %}<option value="{{ city }}" {% if filters.city == city %}selected{% endif %}>{{ city }}</option>{% endfor %}
+  </select>
+  <select name="type" aria-label="نوع ملک">
+    <option value="">همهٔ انواع</option>
+    {% for value, label in types %}<option value="{{ value }}" {% if filters.type == value %}selected{% endif %}>{{ label }}</option>{% endfor %}
+  </select>
+  <select name="max_price" aria-label="سقف قیمت">
+    <option value="">بدون سقف قیمت</option>
+    <option value="3000000000" {% if filters.max_price == '3000000000' %}selected{% endif %}>تا ۳ میلیارد</option>
+    <option value="6000000000" {% if filters.max_price == '6000000000' %}selected{% endif %}>تا ۶ میلیارد</option>
+    <option value="12000000000" {% if filters.max_price == '12000000000' %}selected{% endif %}>تا ۱۲ میلیارد</option>
+    <option value="30000000000" {% if filters.max_price == '30000000000' %}selected{% endif %}>تا ۳۰ میلیارد</option>
+  </select>
+  <select name="rooms" aria-label="حداقل اتاق">
+    <option value="">هر تعداد اتاق</option>
+    <option value="1" {% if filters.rooms == '1' %}selected{% endif %}>۱+ اتاق</option>
+    <option value="2" {% if filters.rooms == '2' %}selected{% endif %}>۲+ اتاق</option>
+    <option value="3" {% if filters.rooms == '3' %}selected{% endif %}>۳+ اتاق</option>
+    <option value="4" {% if filters.rooms == '4' %}selected{% endif %}>۴+ اتاق</option>
+  </select>
+  <button class="btn" type="submit">جست‌وجو</button>
+</form>
+
+<h2 class="section-title">آگهی‌ها <small>({{ listings|length|fa_digits }} مورد)</small></h2>
+{% if listings %}
+<div class="grid">{% for listing in listings %}{% include "real_estate/_listing_card.html" %}{% endfor %}</div>
+{% else %}
+<p class="empty">ملکی با این فیلترها پیدا نشد. <a href="{% url 'real_estate:list' %}">حذف فیلترها</a></p>
+{% endif %}
+
+{% if agents %}
+<h2 class="section-title">مشاوران برتر</h2>
+<div class="agents">
+  {% for agent in agents %}
+  <article class="agent"><span class="agent-icon" aria-hidden="true">{{ agent.icon }}</span>
+    <h3>{{ agent.name }}</h3><p>{{ agent.specialty }}</p>
+    <p class="rating">★ {{ agent.rating|fa_digits }} · <span dir="ltr">{{ agent.phone|fa_digits }}</span></p></article>
+  {% endfor %}
+</div>
+{% endif %}
+{% endblock %}

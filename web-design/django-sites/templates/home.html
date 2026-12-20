@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}دموهای جنگو | امیر مهدی زینالی{% endblock %}
+{% block extra_css %}<link rel="stylesheet" href="{% static 'css/home.css' %}">{% endblock %}
+{% block body %}
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Django · Python · RTL</p>
+    <h1>سه وب‌سایت نمایشی با جنگو</h1>
+    <p class="sub">نسخهٔ سرورساید همان سه دموی استاتیک — فروشگاه، رستوران و املاک — با مدل، دیتابیس، سشن، فرم و پنل مدیریت. همهٔ برندها و داده‌ها خیالی و صرفاً نمایشی‌اند.</p>
+  </header>
+  <section class="cards">
+    <a class="card shop" href="{% url 'shop:list' %}">
+      <span class="icon" aria-hidden="true">🛍️</span>
+      <h2>آوا مارکت</h2>
+      <p>فروشگاه اینترنتی: جست‌وجو و فیلتر، سبد خرید سشنی، کد تخفیف <code>DEMO10</code>، تسویه و ثبت سفارش.</p>
+      <span class="go">ورود به فروشگاه ←</span>
+    </a>
+    <a class="card rest" href="{% url 'restaurant:home' %}">
+      <span class="icon" aria-hidden="true">🍽️</span>
+      <h2>زرّین</h2>
+      <p>رستوران فاین‌داینینگ: منوی تب‌دار از دیتابیس و رزرو میز با اعتبارسنجی و کد تأیید.</p>
+      <span class="go">ورود به رستوران ←</span>
+    </a>
+    <a class="card estate" href="{% url 'real_estate:list' %}">
+      <span class="icon" aria-hidden="true">🏠</span>
+      <h2>آشیان‌یار</h2>
+      <p>پلتفرم املاک: فیلتر شهر/نوع/قیمت/اتاق، علاقه‌مندی‌ها و ماشین‌حساب وام مسکن (با API).</p>
+      <span class="go">ورود به املاک ←</span>
+    </a>
+  </section>
+  <footer>دموی نمایشی — ساخته‌شده با Django · <a href="/admin/">پنل مدیریت</a></footer>
+</main>
+{% endblock %}

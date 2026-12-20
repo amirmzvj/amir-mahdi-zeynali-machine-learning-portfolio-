@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% load static fa_extras %}
+{% block title %}{% block shop_title %}آوا مارکت{% endblock %} | فروشگاه نمایشی{% endblock %}
+{% block meta_description %}آوا مارکت — فروشگاه اینترنتی نمایشی (برند خیالی) با جنگو{% endblock %}
+{% block extra_css %}<link rel="stylesheet" href="{% static 'shop/css/shop.css' %}">{% endblock %}
+{% block body %}
+<div class="demo-bar">دموی نمایشی جنگو — برند و کالاها خیالی‌اند و خرید واقعی انجام نمی‌شود.</div>
+<header class="site-header">
+  <a class="brand" href="{% url 'shop:list' %}"><span class="brand-mark" aria-hidden="true">آ</span> آوا مارکت</a>
+  <nav>
+    <a href="{% url 'shop:list' %}">فروشگاه</a>
+    <a href="{% url 'shop:cart' %}">سبد خرید <span class="badge">{{ cart_count|fa_digits }}</span></a>
+    <a href="{% url 'home' %}">همهٔ دموها</a>
+  </nav>
+</header>
+<main class="wrap">
+  {% if messages %}<div class="messages">{% for m in messages %}<p class="msg {{ m.tags }}">{{ m }}</p>{% endfor %}</div>{% endif %}
+  {% block content %}{% endblock %}
+</main>
+<footer class="site-footer">آوا مارکت — دموی فروشگاه اینترنتی با Django · کد تخفیف نمایشی: <code>DEMO10</code></footer>
+{% endblock %}
+{% block extra_js %}<script src="{% static 'shop/js/shop.js' %}"></script>{% endblock %}

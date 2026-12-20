@@ -1,0 +1,20 @@
+{% extends "restaurant/base.html" %}
+{% load fa_extras %}
+{% block rest_title %}تأیید رزرو{% endblock %}
+{% block content %}
+<section class="confirm-card">
+  <p class="confirm-icon" aria-hidden="true">🕯️</p>
+  <h1>رزرو شما تأیید شد</h1>
+  <p class="code" dir="ltr">{{ reservation.code }}</p>
+  <dl>
+    <div><dt>مهمان</dt><dd>{{ reservation.name }}</dd></div>
+    <div><dt>تاریخ</dt><dd>{{ reservation.date|date:"Y/m/d"|fa_digits }}</dd></div>
+    <div><dt>ساعت</dt><dd>{{ reservation.time|time:"H:i"|fa_digits }}</dd></div>
+    <div><dt>تعداد مهمان</dt><dd>{{ reservation.guests|fa_digits }} نفر</dd></div>
+    {% if reservation.occasion %}<div><dt>مناسبت</dt><dd>{{ reservation.occasion }}</dd></div>{% endif %}
+    <div><dt>وضعیت</dt><dd>{{ reservation.get_status_display }}</dd></div>
+  </dl>
+  <p>کد رزرو را هنگام ورود اعلام کنید. (دموی نمایشی — میز واقعی رزرو نشده است.)</p>
+  <a class="btn" href="{% url 'restaurant:home' %}">بازگشت به رستوران</a>
+</section>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "real_estate/base.html" %}
+{% block estate_title %}علاقه‌مندی‌ها{% endblock %}
+{% block content %}
+<h1>علاقه‌مندی‌های من</h1>
+{% if listings %}
+<div class="grid">{% for listing in listings %}{% include "real_estate/_listing_card.html" %}{% endfor %}</div>
+{% else %}
+<p class="empty">هنوز ملکی را به علاقه‌مندی‌ها اضافه نکرده‌اید. <a href="{% url 'real_estate:list' %}">مشاهدهٔ آگهی‌ها</a></p>
+{% endif %}
+{% endblock %}

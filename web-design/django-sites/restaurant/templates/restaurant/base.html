@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}{% block rest_title %}زرّین{% endblock %} | رستوران فاین‌داینینگ نمایشی{% endblock %}
+{% block meta_description %}زرّین — رستوران فاین‌داینینگ نمایشی (برند خیالی) با جنگو{% endblock %}
+{% block extra_css %}<link rel="stylesheet" href="{% static 'restaurant/css/restaurant.css' %}">{% endblock %}
+{% block body %}
+<div class="demo-bar">دموی نمایشی جنگو — برند، منو و رزروها خیالی‌اند.</div>
+<header class="site-header">
+  <a class="brand" href="{% url 'restaurant:home' %}">✦ زرّین</a>
+  <nav>
+    <a href="{% url 'restaurant:home' %}#menu">منو</a>
+    <a href="{% url 'restaurant:home' %}#reserve">رزرو میز</a>
+    <a href="{% url 'home' %}">همهٔ دموها</a>
+  </nav>
+</header>
+<main class="wrap">{% block content %}{% endblock %}</main>
+<footer class="site-footer">
+  <p>زرّین — هر شب ۱۸ تا ۲۳ · خیابان ولیعصر، کوچهٔ نمایشی، پلاک ۱ (نشانی خیالی) · ۰۲۱-۰۰۰۰۰۰۰۰</p>
+</footer>
+{% endblock %}
+{% block extra_js %}<script src="{% static 'restaurant/js/restaurant.js' %}"></script>{% endblock %}

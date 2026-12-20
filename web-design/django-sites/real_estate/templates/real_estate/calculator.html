@@ -1,0 +1,37 @@
+{% extends "real_estate/base.html" %}
+{% load fa_extras %}
+{% block estate_title %}ماشین‌حساب وام مسکن{% endblock %}
+{% block content %}
+<h1>ماشین‌حساب وام مسکن</h1>
+<p class="muted">قسط ماهانه با فرمول اقساط ثابت (آنوئیتی) محاسبه می‌شود؛ همین محاسبه از راه API هم در دسترس است:
+<code dir="ltr">/real-estate/api/mortgage/?price=…&amp;down_payment=…&amp;annual_rate=18&amp;years=10</code></p>
+<div class="calc-layout">
+  <form method="get" class="form-card" id="mortgage-form">
+    <label>قیمت ملک (تومان) <input type="number" name="price" value="{{ values.price }}" min="0" required></label>
+    <label>پیش‌پرداخت (تومان) <input type="number" name="down_payment" value="{{ values.down_payment }}" min="0" required></label>
+    <label>نرخ سود سالانه (٪) <input type="number" name="annual_rate" value="{{ values.annual_rate }}" min="0" max="100" step="0.1" required></label>
+    <label>مدت وام (سال) <input type="number" name="years" value="{{ values.years }}" min="1" max="30" required></label>
+    <button class="btn block" type="submit">محاسبه</button>
+    {% if error %}<p class="field-error">{{ error }}</p>{% endif %}
+  </form>
+  <aside class="summary" id="mortgage-result">
+    <h2>نتیجه</h2>
+    {% if result %}
+    <dl>
+      <div><dt>مبلغ وام</dt><dd>{{ result.principal|fa_number }} تومان</dd></div>
+      <div><dt>تعداد اقساط</dt><dd>{{ result.months|fa_digits }} ماه</dd></div>
+      <div class="total"><dt>قسط ماهانه</dt><dd>{{ result.monthly_payment|fa_number }} تومان</dd></div>
+      <div><dt>مجموع بازپرداخت</dt><dd>{{ result.total_payment|fa_number }} تومان</dd></div>
+      <div><dt>مجموع سود</dt><dd>{{ result.total_interest|fa_number }} تومان</dd></div>
+    </dl>
+    {% else %}
+    <p class="muted">مقادیر را وارد و «محاسبه» را بزنید — یا با تغییر ورودی‌ها، نتیجه به‌صورت زنده از API گرفته می‌شود.</p>
+    <dl id="live-result" hidden>
+      <div><dt>مبلغ وام</dt><dd data-field="principal"></dd></div>
+      <div class="total"><dt>قسط ماهانه</dt><dd data-field="monthly_payment"></dd></div>
+      <div><dt>مجموع سود</dt><dd data-field="total_interest"></dd></div>
+    </dl>
+    {% endif %}
+  </aside>
+</div>
+{% endblock %}

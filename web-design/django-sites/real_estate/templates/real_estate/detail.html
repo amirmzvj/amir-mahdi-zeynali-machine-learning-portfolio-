@@ -1,0 +1,41 @@
+{% extends "real_estate/base.html" %}
+{% load fa_extras %}
+{% block estate_title %}{{ listing.title }}{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="{% url 'real_estate:list' %}">آگهی‌ها</a> / {{ listing.city }} / {{ listing.neighborhood }}</p>
+<section class="detail">
+  <div class="detail-art"><span aria-hidden="true">{{ listing.icon }}</span>
+    {% if listing.featured %}<span class="featured">آگهی ویژه</span>{% endif %}</div>
+  <div>
+    <h1>{{ listing.title }}</h1>
+    <p class="card-meta">{{ listing.get_type_display }} · {{ listing.city }}، {{ listing.neighborhood }}</p>
+    <ul class="spec-list">
+      <li>📐 متراژ: {{ listing.area|fa_digits }} متر مربع</li>
+      <li>🛏️ اتاق خواب: {{ listing.rooms|fa_digits }}</li>
+      <li>🚿 سرویس بهداشتی: {{ listing.baths|fa_digits }}</li>
+      <li>🏗️ سال ساخت: {{ listing.year|fa_digits }}</li>
+      <li>💵 قیمت هر متر: {{ listing.price_per_meter|fa_number }} تومان</li>
+    </ul>
+    <p>{{ listing.description }}</p>
+    <p class="price big"><strong>{{ listing.price|fa_number }}</strong> تومان</p>
+    <div class="card-actions">
+      <form method="post" action="{% url 'real_estate:toggle_favorite' listing.id %}">
+        {% csrf_token %}<input type="hidden" name="next" value="{{ request.path }}">
+        <button class="btn ghost" type="submit">{% if is_favorite %}♥ حذف از علاقه‌مندی{% else %}♡ افزودن به علاقه‌مندی{% endif %}</button>
+      </form>
+      <a class="btn" href="{% url 'real_estate:calculator' %}?price={{ listing.price }}&down_payment=0&annual_rate=18&years=10">محاسبهٔ وام این ملک</a>
+    </div>
+    {% if listing.agent %}
+    <aside class="agent-box">
+      <span class="agent-icon" aria-hidden="true">{{ listing.agent.icon }}</span>
+      <div><strong>{{ listing.agent.name }}</strong> — {{ listing.agent.specialty }}
+        <br>★ {{ listing.agent.rating|fa_digits }} · <span dir="ltr">{{ listing.agent.phone|fa_digits }}</span></div>
+    </aside>
+    {% endif %}
+  </div>
+</section>
+{% if similar %}
+<h2 class="section-title">ملک‌های مشابه در {{ listing.city }}</h2>
+<div class="grid">{% for listing in similar %}{% include "real_estate/_listing_card.html" %}{% endfor %}</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,28 @@
+{% extends "shop/base.html" %}
+{% load fa_extras %}
+{% block shop_title %}تسویهٔ سفارش{% endblock %}
+{% block content %}
+<h1>تسویهٔ سفارش</h1>
+<div class="cart-layout">
+  <form method="post" class="form-card" novalidate>
+    {% csrf_token %}
+    {% for field in form %}
+      <label>{{ field.label }} {{ field }}</label>
+      {% for error in field.errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+    {% endfor %}
+    <button class="btn block" type="submit">ثبت سفارش (پرداخت نمایشی)</button>
+  </form>
+  <aside class="summary">
+    <h2>خلاصهٔ سفارش</h2>
+    <ul class="summary-items">
+      {% for item in cart.items %}<li>{{ item.product.name }} × {{ item.quantity|fa_digits }} — {{ item.line_total|fa_number }} تومان</li>{% endfor %}
+    </ul>
+    <dl>
+      <div><dt>جمع کالاها</dt><dd>{{ cart.subtotal|fa_number }} تومان</dd></div>
+      <div><dt>تخفیف</dt><dd>−{{ cart.discount|fa_number }} تومان</dd></div>
+      <div><dt>ارسال</dt><dd>{% if cart.shipping %}{{ cart.shipping|fa_number }} تومان{% else %}رایگان{% endif %}</dd></div>
+      <div class="total"><dt>قابل پرداخت</dt><dd>{{ cart.total|fa_number }} تومان</dd></div>
+    </dl>
+  </aside>
+</div>
+{% endblock %}

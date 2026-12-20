@@ -1,0 +1,57 @@
+{% extends "restaurant/base.html" %}
+{% load fa_extras %}
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">FINE DINING · EST. DEMO</p>
+  <h1>طعم طلا، در نور شمع</h1>
+  <p>آشپزی ایرانی-مدرن با مواد فصل؛ منوی زیر مستقیم از دیتابیس خوانده می‌شود و رزرو شما با کد تأیید ثبت می‌گردد.</p>
+  <a class="btn" href="#reserve">رزرو میز</a>
+</section>
+
+{% if specials %}
+<h2 class="section-title">پیشنهاد سرآشپز</h2>
+<div class="specials">
+  {% for item in specials %}
+  <article class="special"><span class="special-icon" aria-hidden="true">{{ item.icon }}</span>
+    <h3>{{ item.name }}</h3><p>{{ item.description }}</p>
+    <p class="price">{{ item.price|fa_number }} تومان</p></article>
+  {% endfor %}
+</div>
+{% endif %}
+
+<h2 class="section-title" id="menu">منوی زرّین</h2>
+<div class="tabs" role="tablist">
+  {% for group in menu %}
+  <button class="tab{% if forloop.first %} active{% endif %}" role="tab" data-tab="tab-{{ group.value }}">{{ group.label }}</button>
+  {% endfor %}
+</div>
+{% for group in menu %}
+<section class="tab-panel{% if forloop.first %} active{% endif %}" id="tab-{{ group.value }}">
+  {% for item in group.items %}
+  <article class="menu-item">
+    <span class="menu-icon" aria-hidden="true">{{ item.icon }}</span>
+    <div class="menu-text">
+      <h3>{{ item.name }} {% if item.tag %}<span class="tag">{{ item.tag }}</span>{% endif %}</h3>
+      <p>{{ item.description }}</p>
+    </div>
+    <span class="dots" aria-hidden="true"></span>
+    <span class="price">{{ item.price|fa_number }} تومان</span>
+  </article>
+  {% empty %}<p>در این دسته فعلاً غذایی نیست.</p>{% endfor %}
+</section>
+{% endfor %}
+
+<section class="reserve" id="reserve">
+  <h2>رزرو میز</h2>
+  <p>فرم را پر کنید؛ کد تأیید رزرو بلافاصله صادر می‌شود.</p>
+  <form method="post" action="{% url 'restaurant:reserve' %}" class="form-grid" novalidate>
+    {% csrf_token %}
+    {% for field in form %}
+      <label>{{ field.label }} {{ field }}
+        {% for error in field.errors %}<span class="field-error">{{ error }}</span>{% endfor %}
+      </label>
+    {% endfor %}
+    <button class="btn" type="submit">ثبت رزرو</button>
+  </form>
+</section>
+{% endblock %}

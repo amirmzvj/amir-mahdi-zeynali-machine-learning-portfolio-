@@ -1,0 +1,38 @@
+{% extends "shop/base.html" %}
+{% load fa_extras %}
+{% block content %}
+<section class="hero">
+  <h1>خرید گرم و صمیمی، مثل بازار قدیمی</h1>
+  <p>کالاهای منتخب خانه، زیبایی و خوراکی — ارسال رایگان برای سفارش‌های بالای ۲٬۰۰۰٬۰۰۰ تومان.</p>
+</section>
+
+<form class="toolbar" method="get" role="search">
+  <input type="search" name="q" value="{{ q }}" placeholder="جست‌وجوی محصول…" aria-label="جست‌وجو">
+  <select name="category" aria-label="دسته‌بندی">
+    <option value="">همهٔ دسته‌ها</option>
+    {% for value, label in categories %}
+      <option value="{{ value }}" {% if category == value %}selected{% endif %}>{{ label }}</option>
+    {% endfor %}
+  </select>
+  <select name="sort" aria-label="مرتب‌سازی" data-autosubmit>
+    <option value="newest" {% if sort == 'newest' %}selected{% endif %}>جدیدترین</option>
+    <option value="price-asc" {% if sort == 'price-asc' %}selected{% endif %}>ارزان‌ترین</option>
+    <option value="price-desc" {% if sort == 'price-desc' %}selected{% endif %}>گران‌ترین</option>
+    <option value="rating" {% if sort == 'rating' %}selected{% endif %}>بالاترین امتیاز</option>
+    <option value="name" {% if sort == 'name' %}selected{% endif %}>نام (الفبا)</option>
+  </select>
+  <button class="btn" type="submit">اعمال</button>
+</form>
+
+{% if featured and not q and not category %}
+<h2 class="section-title">محصول‌های ویژه</h2>
+<div class="grid">{% for product in featured %}{% include "shop/_product_card.html" %}{% endfor %}</div>
+{% endif %}
+
+<h2 class="section-title">همهٔ محصول‌ها <small>({{ products|length|fa_digits }} کالا)</small></h2>
+{% if products %}
+<div class="grid">{% for product in products %}{% include "shop/_product_card.html" %}{% endfor %}</div>
+{% else %}
+<p class="empty">محصولی با این مشخصات پیدا نشد. <a href="{% url 'shop:list' %}">نمایش همه</a></p>
+{% endif %}
+{% endblock %}

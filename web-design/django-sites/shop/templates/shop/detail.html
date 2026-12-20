@@ -1,0 +1,27 @@
+{% extends "shop/base.html" %}
+{% load fa_extras %}
+{% block shop_title %}{{ product.name }}{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="{% url 'shop:list' %}">فروشگاه</a> / {{ product.get_category_display }} / {{ product.name }}</p>
+<section class="detail">
+  <div class="detail-art"><span aria-hidden="true">{{ product.icon }}</span>
+    {% if product.discount_percent %}<span class="off">{{ product.discount_percent|fa_digits }}٪ تخفیف</span>{% endif %}
+  </div>
+  <div>
+    <h1>{{ product.name }}</h1>
+    <p class="rating">★ {{ product.rating|fa_digits }} · {% if product.in_stock %}موجودی: {{ product.stock|fa_digits }} عدد{% else %}ناموجود{% endif %}</p>
+    <p>{{ product.description }}</p>
+    <p class="price big">{% if product.old_price %}<del>{{ product.old_price|fa_number }}</del> {% endif %}<strong>{{ product.price|fa_number }}</strong> تومان</p>
+    <form class="add-form" method="post" action="{% url 'shop:cart_add' product.id %}">
+      {% csrf_token %}
+      <label>تعداد <input type="number" name="quantity" value="1" min="1" max="10"></label>
+      <button class="btn" type="submit" {% if not product.in_stock %}disabled{% endif %}>افزودن به سبد خرید</button>
+    </form>
+    <ul class="perks"><li>🚚 ارسال رایگان بالای ۲٬۰۰۰٬۰۰۰ تومان</li><li>↩️ ۷ روز ضمانت بازگشت (نمایشی)</li><li>🎟️ کد تخفیف: DEMO10</li></ul>
+  </div>
+</section>
+{% if related %}
+<h2 class="section-title">محصول‌های مرتبط</h2>
+<div class="grid">{% for product in related %}{% include "shop/_product_card.html" %}{% endfor %}</div>
+{% endif %}
+{% endblock %}

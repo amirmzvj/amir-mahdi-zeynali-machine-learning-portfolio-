@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% load static fa_extras %}
+{% block title %}{% block estate_title %}آشیان‌یار{% endblock %} | پلتفرم نمایشی املاک{% endblock %}
+{% block meta_description %}آشیان‌یار — پلتفرم نمایشی خرید آپارتمان، ویلا و پنت‌هاوس (برند خیالی) با جنگو{% endblock %}
+{% block extra_css %}<link rel="stylesheet" href="{% static 'real_estate/css/real_estate.css' %}">{% endblock %}
+{% block body %}
+<div class="demo-bar">دموی نمایشی جنگو — آگهی‌ها، قیمت‌ها و مشاوران خیالی‌اند.</div>
+<header class="site-header">
+  <a class="brand" href="{% url 'real_estate:list' %}"><span class="brand-mark" aria-hidden="true">⌂</span> آشیان‌یار</a>
+  <nav>
+    <a href="{% url 'real_estate:list' %}">آگهی‌ها</a>
+    <a href="{% url 'real_estate:calculator' %}">ماشین‌حساب وام</a>
+    <a href="{% url 'real_estate:favorites' %}">علاقه‌مندی‌ها <span class="badge">{{ favorites|length|fa_digits }}</span></a>
+    <a href="{% url 'home' %}">همهٔ دموها</a>
+  </nav>
+</header>
+<main class="wrap">{% block content %}{% endblock %}</main>
+<footer class="site-footer">آشیان‌یار — دموی پلتفرم املاک با Django</footer>
+{% endblock %}
+{% block extra_js %}<script src="{% static 'real_estate/js/real_estate.js' %}"></script>{% endblock %}

@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,"Segoe UI",system-ui,sans-serif;background:#f6f3ec;color:#23201b;line-height:1.9}
+.wrap{max-width:1080px;margin:0 auto;padding:56px 20px 40px}
+.hero{text-align:center;margin-bottom:40px}
+.eyebrow{letter-spacing:.15em;color:#8a7a5f;font-size:.85rem;margin:0}
+h1{font-size:clamp(1.8rem,4vw,2.8rem);margin:.3em 0}
+.sub{color:#5c564a;max-width:640px;margin:0 auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{display:block;text-decoration:none;color:inherit;background:#fffdf8;border:1px solid #e7ddc9;border-radius:20px;padding:28px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(60,45,20,.14)}
+.card .icon{font-size:2.4rem}
+.card h2{margin:.4em 0 .2em}
+.card p{color:#5c564a;margin:.2em 0 1em}
+.card .go{font-weight:700}
+.card.shop{border-top:6px solid #c4532e}.card.shop .go{color:#c4532e}
+.card.rest{border-top:6px solid #c9a45c;background:#171207;color:#f6ecd4}.card.rest p{color:#cfc2a4}.card.rest .go{color:#e6c98a}
+.card.estate{border-top:6px solid #0b5ed7}.card.estate .go{color:#0b5ed7}
+footer{text-align:center;color:#8a8272;margin-top:44px;font-size:.9rem}
+footer a{color:inherit}
+code{background:rgba(0,0,0,.07);padding:0 .35em;border-radius:6px}

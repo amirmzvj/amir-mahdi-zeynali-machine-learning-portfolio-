@@ -1,0 +1,17 @@
+{% extends "shop/base.html" %}
+{% load fa_extras %}
+{% block shop_title %}سفارش ثبت شد{% endblock %}
+{% block content %}
+<section class="success-card">
+  <p class="success-icon" aria-hidden="true">✅</p>
+  <h1>سفارش شما ثبت شد!</h1>
+  <p>کد سفارش: <strong dir="ltr">{{ order.code }}</strong> · وضعیت: {{ order.get_status_display }}</p>
+  <p>{{ order.name }} — {{ order.city }}، {{ order.address }}</p>
+  <ul class="summary-items">
+    {% for item in order.items.all %}<li>{{ item.name }} × {{ item.quantity|fa_digits }} — {{ item.line_total|fa_number }} تومان</li>{% endfor %}
+  </ul>
+  <p class="price big">مبلغ قابل پرداخت: <strong>{{ order.total|fa_number }}</strong> تومان
+    {% if order.discount %}(تخفیف {{ order.discount|fa_number }} تومان){% endif %}</p>
+  <a class="btn" href="{% url 'shop:list' %}">بازگشت به فروشگاه</a>
+</section>
+{% endblock %}

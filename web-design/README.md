@@ -12,6 +12,17 @@ Responsive, Persian RTL websites with distinct visual identities and real intera
 
 All three brands are fictional demos, clearly labelled as such on each page. Source: [`docs/shop.html`](../docs/shop.html), [`docs/restaurant.html`](../docs/restaurant.html), [`docs/real-estate.html`](../docs/real-estate.html).
 
+## Django versions (HTML/CSS/JavaScript + Django)
+
+The same three websites also exist as a complete, runnable **Django** project in [`django-sites/`](django-sites/): three apps (`shop`, `restaurant`, `real_estate`) with models (Product/Order, MenuItem/Reservation, Listing/Agent), migrations, admin, session cart, reservation and checkout forms, favorites, a mortgage-calculator JSON API, distinct templates/static CSS/JS per site, an idempotent `seed_demo` command, and 21 Django tests. The static Pages versions above are the public live demos; the Django version runs locally (or deploys to any Django host):
+
+```bash
+cd web-design/django-sites
+pip install -r requirements.txt
+python manage.py migrate && python manage.py seed_demo
+python manage.py runserver
+```
+
 ## Client website
 
 **[Clinical Psychology Website](https://psych-zv.vercel.app/)** — a live production website for a child & adolescent clinical psychologist: Persian RTL, services, articles, screening assessments (SDQ/SNAP-IV/SCAS-P) with printable A4 reports, built with **Next.js, React and TypeScript**, deployed on Vercel. Code: [github.com/amirmzvj/clinical-psychology-website](https://github.com/amirmzvj/clinical-psychology-website).
@@ -19,6 +30,7 @@ All three brands are fictional demos, clearly labelled as such on each page. Sou
 ## Skills demonstrated
 
 - Semantic HTML, modern CSS (grid/flex, custom properties, animations), vanilla JavaScript state management
+- **Django** backends: models/migrations/admin, forms & validation, session cart/favorites, JSON API, management commands, tests
 - RTL Persian UX, تومان price formatting, Iranian mobile/postal validation, Jalali-friendly dates
 - E-commerce flows: catalog, cart, discount/shipping logic, checkout validation
 - Forms with inline errors and confirmation states; modals/drawers with focus and Esc handling
