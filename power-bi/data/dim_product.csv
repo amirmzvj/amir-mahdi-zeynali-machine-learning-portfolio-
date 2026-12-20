@@ -1,0 +1,121 @@
+product_key,product_name,category,subcategory,brand,list_price,unit_cost
+1,NovaTech Smartphone 100,Electronics,Smartphones,NovaTech,733.07,609.91
+2,NovaTech Laptop 101,Electronics,Laptops,NovaTech,934.03,684.62
+3,NovaTech Audio 102,Electronics,Audio,NovaTech,104.75,88.53
+4,NovaTech Accessory 103,Electronics,Accessories,NovaTech,706.67,562.38
+5,PixelPro Smartphone 104,Electronics,Smartphones,PixelPro,115.44,94.97
+6,PixelPro Laptop 105,Electronics,Laptops,PixelPro,231.21,171.35
+7,PixelPro Audio 106,Electronics,Audio,PixelPro,505.17,365.56
+8,PixelPro Accessory 107,Electronics,Accessories,PixelPro,284.62,234.23
+9,SoundWave Smartphone 108,Electronics,Smartphones,SoundWave,391.26,323.94
+10,SoundWave Laptop 109,Electronics,Laptops,SoundWave,854.8,668.88
+11,SoundWave Audio 110,Electronics,Audio,SoundWave,700.52,570.26
+12,SoundWave Accessory 111,Electronics,Accessories,SoundWave,1287.37,1014.1
+13,VoltEdge Smartphone 112,Electronics,Smartphones,VoltEdge,742.42,592.16
+14,VoltEdge Laptop 113,Electronics,Laptops,VoltEdge,304.26,231.76
+15,VoltEdge Audio 114,Electronics,Audio,VoltEdge,124.42,94.37
+16,VoltEdge Accessory 115,Electronics,Accessories,VoltEdge,674.31,539.66
+17,NovaTech Smartphone 116,Electronics,Smartphones,NovaTech,203.28,166.83
+18,NovaTech Laptop 117,Electronics,Laptops,NovaTech,306.74,221.94
+19,NovaTech Audio 118,Electronics,Audio,NovaTech,116.03,95.38
+20,NovaTech Accessory 119,Electronics,Accessories,NovaTech,153.16,114.48
+21,HomeCraft Appliance 100,Home & Kitchen,Appliances,HomeCraft,103.87,65.73
+22,HomeCraft Furniture 101,Home & Kitchen,Furniture,HomeCraft,376.33,244.01
+23,HomeCraft Cookware 102,Home & Kitchen,Cookware,HomeCraft,88.35,57.34
+24,HomeCraft Lighting 103,Home & Kitchen,Lighting,HomeCraft,231.02,149.89
+25,KitchenPro Appliance 104,Home & Kitchen,Appliances,KitchenPro,47.95,31.48
+26,KitchenPro Furniture 105,Home & Kitchen,Furniture,KitchenPro,324.65,204.02
+27,KitchenPro Cookware 106,Home & Kitchen,Cookware,KitchenPro,248.73,168.14
+28,KitchenPro Lighting 107,Home & Kitchen,Lighting,KitchenPro,111.5,77.15
+29,Lumina Appliance 108,Home & Kitchen,Appliances,Lumina,39.42,23.07
+30,Lumina Furniture 109,Home & Kitchen,Furniture,Lumina,220.65,134.95
+31,Lumina Cookware 110,Home & Kitchen,Cookware,Lumina,157.66,106.7
+32,Lumina Lighting 111,Home & Kitchen,Lighting,Lumina,197.72,124.7
+33,NordNest Appliance 112,Home & Kitchen,Appliances,NordNest,154.6,95.9
+34,NordNest Furniture 113,Home & Kitchen,Furniture,NordNest,27.64,18.88
+35,NordNest Cookware 114,Home & Kitchen,Cookware,NordNest,50.3,33.68
+36,NordNest Lighting 115,Home & Kitchen,Lighting,NordNest,403.16,288.93
+37,HomeCraft Appliance 116,Home & Kitchen,Appliances,HomeCraft,30.23,19.2
+38,HomeCraft Furniture 117,Home & Kitchen,Furniture,HomeCraft,65.07,40.7
+39,HomeCraft Cookware 118,Home & Kitchen,Cookware,HomeCraft,153.51,100.1
+40,HomeCraft Lighting 119,Home & Kitchen,Lighting,HomeCraft,217.73,147.07
+41,UrbanFit Men 100,Fashion,Men,UrbanFit,181.12,105.61
+42,UrbanFit Women 101,Fashion,Women,UrbanFit,16.08,9.15
+43,UrbanFit Shoe 102,Fashion,Shoes,UrbanFit,136.82,71.92
+44,UrbanFit Watch 103,Fashion,Watches,UrbanFit,24.57,13.5
+45,ModaLine Men 104,Fashion,Men,ModaLine,23.91,12.62
+46,ModaLine Women 105,Fashion,Women,ModaLine,58.76,32.61
+47,ModaLine Shoe 106,Fashion,Shoes,ModaLine,37.74,20.91
+48,ModaLine Watch 107,Fashion,Watches,ModaLine,45.39,28.25
+49,StrideX Men 108,Fashion,Men,StrideX,21.52,12.91
+50,StrideX Women 109,Fashion,Women,StrideX,241.91,144.0
+51,StrideX Shoe 110,Fashion,Shoes,StrideX,33.84,16.41
+52,StrideX Watch 111,Fashion,Watches,StrideX,162.59,83.43
+53,Chrono Men 112,Fashion,Men,Chrono,59.34,33.25
+54,Chrono Women 113,Fashion,Women,Chrono,20.15,11.42
+55,Chrono Shoe 114,Fashion,Shoes,Chrono,60.51,38.51
+56,Chrono Watch 115,Fashion,Watches,Chrono,38.26,20.59
+57,UrbanFit Men 116,Fashion,Men,UrbanFit,25.77,16.04
+58,UrbanFit Women 117,Fashion,Women,UrbanFit,152.83,88.1
+59,UrbanFit Shoe 118,Fashion,Shoes,UrbanFit,56.28,30.89
+60,UrbanFit Watch 119,Fashion,Watches,UrbanFit,89.62,50.36
+61,GlowLab Skincare 100,Beauty & Health,Skincare,GlowLab,10.19,4.8
+62,GlowLab Haircare 101,Beauty & Health,Haircare,GlowLab,9.01,3.71
+63,GlowLab Fitness 102,Beauty & Health,Fitness,GlowLab,20.56,9.5
+64,GlowLab Supplement 103,Beauty & Health,Supplements,GlowLab,10.76,5.8
+65,PureSkin Skincare 104,Beauty & Health,Skincare,PureSkin,13.04,6.86
+66,PureSkin Haircare 105,Beauty & Health,Haircare,PureSkin,42.21,23.17
+67,PureSkin Fitness 106,Beauty & Health,Fitness,PureSkin,43.41,21.32
+68,PureSkin Supplement 107,Beauty & Health,Supplements,PureSkin,124.34,66.0
+69,FlexFit Skincare 108,Beauty & Health,Skincare,FlexFit,75.17,32.93
+70,FlexFit Haircare 109,Beauty & Health,Haircare,FlexFit,32.21,11.27
+71,FlexFit Fitness 110,Beauty & Health,Fitness,FlexFit,117.18,62.04
+72,FlexFit Supplement 111,Beauty & Health,Supplements,FlexFit,31.02,14.47
+73,VitaPlus Skincare 112,Beauty & Health,Skincare,VitaPlus,20.67,10.35
+74,VitaPlus Haircare 113,Beauty & Health,Haircare,VitaPlus,28.1,13.69
+75,VitaPlus Fitness 114,Beauty & Health,Fitness,VitaPlus,85.15,40.2
+76,VitaPlus Supplement 115,Beauty & Health,Supplements,VitaPlus,11.95,6.35
+77,GlowLab Skincare 116,Beauty & Health,Skincare,GlowLab,10.92,5.51
+78,GlowLab Haircare 117,Beauty & Health,Haircare,GlowLab,17.89,8.34
+79,GlowLab Fitness 118,Beauty & Health,Fitness,GlowLab,64.09,30.35
+80,GlowLab Supplement 119,Beauty & Health,Supplements,GlowLab,10.89,5.5
+81,TrailMax Cycling 100,Sports & Outdoors,Cycling,TrailMax,45.34,30.3
+82,TrailMax Camping 101,Sports & Outdoors,Camping,TrailMax,143.8,73.85
+83,TrailMax Team Sports 102,Sports & Outdoors,Team Sports,TrailMax,382.19,220.93
+84,TrailMax Winter Sports 103,Sports & Outdoors,Winter Sports,TrailMax,61.76,35.41
+85,Summit Cycling 104,Sports & Outdoors,Cycling,Summit,56.26,35.32
+86,Summit Camping 105,Sports & Outdoors,Camping,Summit,49.69,32.43
+87,Summit Team Sports 106,Sports & Outdoors,Team Sports,Summit,35.91,23.08
+88,Summit Winter Sports 107,Sports & Outdoors,Winter Sports,Summit,93.94,64.25
+89,ProPlay Cycling 108,Sports & Outdoors,Cycling,ProPlay,476.26,257.68
+90,ProPlay Camping 109,Sports & Outdoors,Camping,ProPlay,474.76,297.17
+91,ProPlay Team Sports 110,Sports & Outdoors,Team Sports,ProPlay,126.53,70.19
+92,ProPlay Winter Sports 111,Sports & Outdoors,Winter Sports,ProPlay,311.22,199.35
+93,Alpine Cycling 112,Sports & Outdoors,Cycling,Alpine,75.51,45.2
+94,Alpine Camping 113,Sports & Outdoors,Camping,Alpine,284.53,173.8
+95,Alpine Team Sports 114,Sports & Outdoors,Team Sports,Alpine,559.16,384.93
+96,Alpine Winter Sports 115,Sports & Outdoors,Winter Sports,Alpine,30.94,16.52
+97,TrailMax Cycling 116,Sports & Outdoors,Cycling,TrailMax,34.49,22.04
+98,TrailMax Camping 117,Sports & Outdoors,Camping,TrailMax,168.47,113.78
+99,TrailMax Team Sports 118,Sports & Outdoors,Team Sports,TrailMax,60.28,35.43
+100,TrailMax Winter Sports 119,Sports & Outdoors,Winter Sports,TrailMax,633.28,392.8
+101,PlayForge Board Game 100,Toys & Games,Board Games,PlayForge,15.6,8.78
+102,PlayForge LEGO-style Sets 101,Toys & Games,LEGO-style Sets,PlayForge,20.34,11.71
+103,PlayForge Puzzle 102,Toys & Games,Puzzles,PlayForge,81.23,55.44
+104,PlayForge RC Toy 103,Toys & Games,RC Toys,PlayForge,47.83,29.76
+105,BrickWorld Board Game 104,Toys & Games,Board Games,BrickWorld,60.27,37.6
+106,BrickWorld LEGO-style Sets 105,Toys & Games,LEGO-style Sets,BrickWorld,120.08,64.15
+107,BrickWorld Puzzle 106,Toys & Games,Puzzles,BrickWorld,98.18,56.79
+108,BrickWorld RC Toy 107,Toys & Games,RC Toys,BrickWorld,14.66,8.14
+109,PuzzleHub Board Game 108,Toys & Games,Board Games,PuzzleHub,34.18,20.38
+110,PuzzleHub LEGO-style Sets 109,Toys & Games,LEGO-style Sets,PuzzleHub,45.28,25.04
+111,PuzzleHub Puzzle 110,Toys & Games,Puzzles,PuzzleHub,191.8,112.73
+112,PuzzleHub RC Toy 111,Toys & Games,RC Toys,PuzzleHub,174.37,103.09
+113,ZoomToys Board Game 112,Toys & Games,Board Games,ZoomToys,55.63,31.77
+114,ZoomToys LEGO-style Sets 113,Toys & Games,LEGO-style Sets,ZoomToys,13.87,7.98
+115,ZoomToys Puzzle 114,Toys & Games,Puzzles,ZoomToys,36.53,16.59
+116,ZoomToys RC Toy 115,Toys & Games,RC Toys,ZoomToys,63.12,39.3
+117,PlayForge Board Game 116,Toys & Games,Board Games,PlayForge,120.17,78.49
+118,PlayForge LEGO-style Sets 117,Toys & Games,LEGO-style Sets,PlayForge,113.11,63.82
+119,PlayForge Puzzle 118,Toys & Games,Puzzles,PlayForge,14.01,8.64
+120,PlayForge RC Toy 119,Toys & Games,RC Toys,PlayForge,117.4,80.7

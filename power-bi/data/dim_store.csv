@@ -1,0 +1,13 @@
+store_key,store_name,city,region,store_type,opened_date
+1,Tabriz Flagship,Tabriz,Northwest,Flagship,2021-03-15
+2,Tabriz Express,Tabriz,Northwest,Express,2022-06-01
+3,Tehran Flagship,Tehran,Central,Flagship,2021-03-15
+4,Tehran Express,Tehran,Central,Express,2022-06-01
+5,Isfahan Flagship,Isfahan,Central,Flagship,2021-03-15
+6,Isfahan Express,Isfahan,Central,Express,2022-06-01
+7,Shiraz Flagship,Shiraz,South,Flagship,2021-03-15
+8,Shiraz Express,Shiraz,South,Express,2022-06-01
+9,Mashhad Flagship,Mashhad,Northeast,Flagship,2021-03-15
+10,Mashhad Express,Mashhad,Northeast,Express,2022-06-01
+11,Ahvaz Flagship,Ahvaz,Southwest,Flagship,2021-03-15
+12,Karaj Flagship,Karaj,Central,Flagship,2021-03-15

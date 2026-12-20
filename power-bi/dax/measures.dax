@@ -1,0 +1,160 @@
+// ============================================================================
+// Retail Sales Analytics — DAX measures
+// Paste each measure into Modeling > New measure. Table/column names match
+// the CSV headers in power-bi/data/ exactly.
+// Convention: returned lines (fact_sales[is_return] = 1) are EXCLUDED from
+// sales/profit/orders and reported separately through [Return Rate %].
+// ============================================================================
+
+// ---------------------------------------------------------------- Core KPIs
+// Revenue after discount, excluding returns. SUMX recomputes from raw columns
+// so the measure stays correct even if sales_amount is dropped from the model.
+Total Sales =
+SUMX (
+    FILTER ( fact_sales, fact_sales[is_return] = 0 ),
+    fact_sales[quantity] * fact_sales[unit_price] * ( 1 - fact_sales[discount_pct] )
+)
+
+// Gross profit after discount and product cost, excluding returns.
+Total Profit =
+SUMX (
+    FILTER ( fact_sales, fact_sales[is_return] = 0 ),
+    fact_sales[quantity] * ( fact_sales[unit_price] * ( 1 - fact_sales[discount_pct] ) - fact_sales[unit_cost] )
+)
+
+// Margin as a ratio; DIVIDE returns BLANK instead of an error on zero sales.
+Profit Margin % = DIVIDE ( [Total Profit], [Total Sales] )
+
+// Distinct orders with at least one non-returned line.
+Orders =
+CALCULATE (
+    DISTINCTCOUNT ( fact_sales[order_id] ),
+    fact_sales[is_return] = 0
+)
+
+// Distinct buying customers in the current filter context.
+Customers =
+CALCULATE (
+    DISTINCTCOUNT ( fact_sales[customer_key] ),
+    fact_sales[is_return] = 0
+)
+
+// Average order value (revenue per order).
+Avg Order Value = DIVIDE ( [Total Sales], [Orders] )
+
+// Units sold, excluding returns.
+Units Sold =
+CALCULATE ( SUM ( fact_sales[quantity] ), fact_sales[is_return] = 0 )
+
+// Average discount actually given on sold lines.
+Avg Discount % =
+CALCULATE ( AVERAGE ( fact_sales[discount_pct] ), fact_sales[is_return] = 0 )
+
+// Share of orders containing at least one returned line.
+Return Rate % =
+DIVIDE (
+    CALCULATE ( DISTINCTCOUNT ( fact_sales[order_id] ), fact_sales[is_return] = 1 ),
+    DISTINCTCOUNT ( fact_sales[order_id] )
+)
+
+// ----------------------------------------------------------- Time intelligence
+// Requires dim_date marked as the date table (dim_date[date]).
+Sales LY = CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+
+YoY Sales % = DIVIDE ( [Total Sales] - [Sales LY], [Sales LY] )
+
+Sales PM = CALCULATE ( [Total Sales], DATEADD ( dim_date[date], -1, MONTH ) )
+
+MoM Sales % = DIVIDE ( [Total Sales] - [Sales PM], [Sales PM] )
+
+Sales YTD = TOTALYTD ( [Total Sales], dim_date[date] )
+
+Sales PYTD =
+CALCULATE ( [Total Sales], DATESYTD ( SAMEPERIODLASTYEAR ( dim_date[date] ) ) )
+
+// Rolling 3-month sales ending at the last date in context (trend smoothing).
+Sales Rolling 3M =
+CALCULATE (
+    [Total Sales],
+    DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -3, MONTH )
+)
+
+// --------------------------------------------------------------- Target tracking
+// target_sales is a disconnected monthly target table; TREATAS applies the
+// year_month values visible in the current context to it.
+Target Sales =
+CALCULATE (
+    SUM ( target_sales[target_sales] ),
+    TREATAS ( VALUES ( dim_date[year_month] ), target_sales[year_month] )
+)
+
+Sales vs Target % = DIVIDE ( [Total Sales] - [Target Sales], [Target Sales] )
+
+Sales Target Attainment % = DIVIDE ( [Total Sales], [Target Sales] )
+
+// ------------------------------------------------------------------- Rankings
+// Rank of the category in context by sales (1 = best). Use on category visuals.
+Category Sales Rank =
+IF (
+    HASONEVALUE ( dim_product[category] ),
+    RANKX ( ALL ( dim_product[category] ), [Total Sales],, DESC, Dense )
+)
+
+// Sales of the single best-selling product in the current context.
+Top Product Sales =
+MAXX ( VALUES ( dim_product[product_name] ), [Total Sales] )
+
+// Name of that product (for a KPI card / dynamic title).
+Top Product Name =
+VAR Best = [Top Product Sales]
+RETURN
+    CONCATENATEX (
+        FILTER ( VALUES ( dim_product[product_name] ), [Total Sales] = Best ),
+        dim_product[product_name],
+        ", "
+    )
+
+// Category share of total sales (ignores the category filter, keeps others).
+Category Sales Share % =
+DIVIDE (
+    [Total Sales],
+    CALCULATE ( [Total Sales], ALL ( dim_product[category] ) )
+)
+
+// ------------------------------------------------------------- Customer analysis
+// Customers whose first-ever order falls inside the current date context.
+New Customers =
+VAR FirstOrders =
+    ADDCOLUMNS (
+        VALUES ( fact_sales[customer_key] ),
+        "@FirstDate",
+            CALCULATE ( MIN ( dim_date[date] ), ALL ( dim_date ), fact_sales[is_return] = 0 )
+    )
+VAR MinCtx = MIN ( dim_date[date] )
+VAR MaxCtx = MAX ( dim_date[date] )
+RETURN
+    COUNTROWS ( FILTER ( FirstOrders, [@FirstDate] >= MinCtx && [@FirstDate] <= MaxCtx ) )
+
+// Everyone else who bought in context.
+Returning Customers = [Customers] - [New Customers]
+
+// Revenue per buying customer.
+Sales per Customer = DIVIDE ( [Total Sales], [Customers] )
+
+// ---------------------------------------------------------------- Dynamic title
+// Use in a text box / visual title with "fx" conditional formatting.
+Report Title =
+"Retail Sales — " & FORMAT ( [Total Sales], "$#,##0" )
+    & "  |  Margin " & FORMAT ( [Profit Margin %], "0.0%" )
+    & "  |  YoY " & FORMAT ( [YoY Sales %], "+0.0%;-0.0%" )
+
+// ---------------------------------------------------------- Calculated columns
+// Optional, on fact_sales (measures above do not depend on them):
+//   Line Sales  = fact_sales[quantity] * fact_sales[unit_price] * (1 - fact_sales[discount_pct])
+//   Line Profit = [Line Sales] - fact_sales[quantity] * fact_sales[unit_cost]
+//   Discount Band =
+//       SWITCH ( TRUE (),
+//           fact_sales[discount_pct] = 0, "No discount",
+//           fact_sales[discount_pct] <= 0.10, "0-10%",
+//           fact_sales[discount_pct] <= 0.25, "10-25%",
+//           "25%+" )

@@ -1,6 +1,6 @@
 # Amir Mahdi Zeynali — Machine Learning Portfolio
 
-A practical portfolio of Python and Jupyter Notebook work across **Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, data preprocessing, interactive Dash dashboards, multi-armed bandits, and association-rule mining**.
+A practical portfolio of Python and Jupyter Notebook work across **Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, data preprocessing, interactive Dash dashboards, Power BI business intelligence, multi-armed bandits, and association-rule mining**.
 
 <p align="left">
   <a href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0"><img src="https://img.shields.io/github/v/release/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-?label=GitHub%20Release&color=181717" alt="Latest GitHub release"></a>
@@ -25,7 +25,7 @@ A practical portfolio of Python and Jupyter Notebook work across **Machine Learn
 | Jupyter notebooks | 32 |
 | CSV datasets | 3 |
 | CNN image files | 58,658 |
-| Main subject areas | 6 |
+| Main subject areas | 8 |
 
 ## Areas of work
 
@@ -116,7 +116,15 @@ The [`dash/`](dash/) folder contains two runnable interactive web apps plus an e
 
 See the [dash README](dash/README.md) for run instructions (`pip install -r dash/requirements.txt`, then `python app.py` in each app folder).
 
-### 8. Included CSV datasets
+### 8. Power BI — Retail Sales Analytics
+
+**[▶ Live preview — Executive Overview](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/power-bi.html)** (interactive browser replica; full model in the repo).
+
+The [`power-bi/`](power-bi/) folder contains a complete Power BI project: a star-schema semantic model over 47,179 synthetic retail order lines (2023–2025), Power Query (M) transformations for every table, 25+ documented DAX measures (time intelligence, target attainment, RANKX, new vs returning customers), a three-page report design spec, and an executed KPI-validation notebook. Headline results: $11.99M total sales, 16.8% profit margin, +28.3% YoY growth in 2025. A `.pbix` is binary, so the folder ships everything needed to rebuild it in Power BI Desktop in ~30 minutes.
+
+See the [power-bi README](power-bi/README.md) for the model diagram, data dictionary, DAX library, and rebuild guide.
+
+### 9. Included CSV datasets
 
 | File | Description |
 |---|---|
@@ -168,6 +176,15 @@ See the [dash README](dash/README.md) for run instructions (`pip install -r dash
 - `dash/01-dash-fundamentals.ipynb`
 - `dash/housing-price-dashboard/app.py`
 - `dash/data-exploration-dashboard/app.py`
+
+</details>
+
+<details>
+<summary><strong>Power BI — power-bi/</strong></summary>
+
+- `power-bi/validate_kpis.ipynb`
+- `power-bi/dax/measures.dax`
+- `power-bi/power-query/` (M scripts for all six tables)
 
 </details>
 

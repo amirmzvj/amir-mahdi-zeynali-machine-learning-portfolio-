@@ -1,0 +1,2501 @@
+customer_key,customer_name,segment,city,region,age_group,join_date
+1,Customer-0001,Consumer,Shiraz,South,25-34,2023-04-13
+2,Customer-0002,Home Office,Tehran,Central,35-44,2024-01-14
+3,Customer-0003,Consumer,Ahvaz,Southwest,25-34,2024-12-07
+4,Customer-0004,Consumer,Tabriz,Northwest,25-34,2024-04-28
+5,Customer-0005,Consumer,Tabriz,Northwest,35-44,2025-07-30
+6,Customer-0006,Consumer,Isfahan,Central,35-44,2025-04-29
+7,Customer-0007,Consumer,Mashhad,Northeast,45-54,2024-11-20
+8,Customer-0008,Consumer,Shiraz,South,18-24,2024-04-24
+9,Customer-0009,Consumer,Karaj,Central,18-24,2023-02-10
+10,Customer-0010,Home Office,Tabriz,Northwest,35-44,2023-08-01
+11,Customer-0011,Corporate,Mashhad,Northeast,35-44,2022-06-16
+12,Customer-0012,Consumer,Karaj,Central,35-44,2023-06-08
+13,Customer-0013,Corporate,Mashhad,Northeast,45-54,2025-07-21
+14,Customer-0014,Corporate,Isfahan,Central,18-24,2023-08-20
+15,Customer-0015,Consumer,Tehran,Central,18-24,2022-06-09
+16,Customer-0016,Consumer,Tehran,Central,25-34,2024-07-01
+17,Customer-0017,Consumer,Shiraz,South,25-34,2025-09-09
+18,Customer-0018,Consumer,Tehran,Central,55+,2025-04-29
+19,Customer-0019,Corporate,Shiraz,South,18-24,2023-01-19
+20,Customer-0020,Consumer,Mashhad,Northeast,25-34,2023-09-28
+21,Customer-0021,Corporate,Karaj,Central,35-44,2024-01-14
+22,Customer-0022,Home Office,Shiraz,South,35-44,2022-12-13
+23,Customer-0023,Consumer,Tehran,Central,25-34,2023-01-12
+24,Customer-0024,Consumer,Tehran,Central,55+,2022-11-28
+25,Customer-0025,Consumer,Ahvaz,Southwest,35-44,2025-10-24
+26,Customer-0026,Student,Tehran,Central,25-34,2024-11-10
+27,Customer-0027,Consumer,Tehran,Central,35-44,2025-03-23
+28,Customer-0028,Corporate,Tehran,Central,45-54,2025-02-17
+29,Customer-0029,Consumer,Tehran,Central,55+,2025-09-04
+30,Customer-0030,Consumer,Isfahan,Central,18-24,2022-05-28
+31,Customer-0031,Corporate,Tabriz,Northwest,45-54,2025-05-19
+32,Customer-0032,Consumer,Tehran,Central,25-34,2022-04-04
+33,Customer-0033,Consumer,Karaj,Central,55+,2023-10-28
+34,Customer-0034,Consumer,Ahvaz,Southwest,35-44,2024-04-12
+35,Customer-0035,Consumer,Shiraz,South,25-34,2023-05-17
+36,Customer-0036,Consumer,Shiraz,South,25-34,2022-07-24
+37,Customer-0037,Student,Tehran,Central,45-54,2022-09-27
+38,Customer-0038,Consumer,Tehran,Central,18-24,2025-02-28
+39,Customer-0039,Home Office,Ahvaz,Southwest,25-34,2023-03-23
+40,Customer-0040,Corporate,Shiraz,South,18-24,2023-03-11
+41,Customer-0041,Consumer,Mashhad,Northeast,35-44,2025-07-16
+42,Customer-0042,Consumer,Isfahan,Central,25-34,2022-07-21
+43,Customer-0043,Student,Tabriz,Northwest,45-54,2025-07-05
+44,Customer-0044,Consumer,Mashhad,Northeast,18-24,2025-07-13
+45,Customer-0045,Student,Ahvaz,Southwest,18-24,2024-04-17
+46,Customer-0046,Consumer,Isfahan,Central,35-44,2022-08-20
+47,Customer-0047,Consumer,Mashhad,Northeast,25-34,2022-08-07
+48,Customer-0048,Consumer,Isfahan,Central,45-54,2023-02-03
+49,Customer-0049,Consumer,Tehran,Central,35-44,2024-03-19
+50,Customer-0050,Consumer,Mashhad,Northeast,25-34,2022-08-04
+51,Customer-0051,Corporate,Karaj,Central,25-34,2023-09-30
+52,Customer-0052,Consumer,Isfahan,Central,25-34,2022-06-11
+53,Customer-0053,Corporate,Tehran,Central,25-34,2024-01-27
+54,Customer-0054,Consumer,Tehran,Central,35-44,2022-01-30
+55,Customer-0055,Student,Tehran,Central,45-54,2024-09-19
+56,Customer-0056,Consumer,Tabriz,Northwest,35-44,2022-03-19
+57,Customer-0057,Consumer,Tehran,Central,55+,2022-09-30
+58,Customer-0058,Consumer,Isfahan,Central,45-54,2022-09-02
+59,Customer-0059,Consumer,Mashhad,Northeast,18-24,2025-03-09
+60,Customer-0060,Consumer,Tehran,Central,25-34,2022-03-16
+61,Customer-0061,Corporate,Mashhad,Northeast,55+,2023-08-24
+62,Customer-0062,Consumer,Tabriz,Northwest,25-34,2024-04-07
+63,Customer-0063,Consumer,Ahvaz,Southwest,25-34,2023-12-24
+64,Customer-0064,Consumer,Tehran,Central,25-34,2024-08-11
+65,Customer-0065,Student,Tehran,Central,25-34,2025-01-29
+66,Customer-0066,Corporate,Ahvaz,Southwest,18-24,2023-07-06
+67,Customer-0067,Home Office,Karaj,Central,55+,2025-03-05
+68,Customer-0068,Home Office,Ahvaz,Southwest,18-24,2023-03-22
+69,Customer-0069,Consumer,Isfahan,Central,25-34,2025-10-10
+70,Customer-0070,Consumer,Tabriz,Northwest,55+,2023-12-08
+71,Customer-0071,Home Office,Tehran,Central,25-34,2024-10-27
+72,Customer-0072,Student,Tehran,Central,55+,2025-05-10
+73,Customer-0073,Corporate,Isfahan,Central,18-24,2025-01-14
+74,Customer-0074,Student,Tehran,Central,35-44,2025-04-06
+75,Customer-0075,Home Office,Isfahan,Central,18-24,2024-01-22
+76,Customer-0076,Consumer,Isfahan,Central,45-54,2022-03-02
+77,Customer-0077,Student,Tabriz,Northwest,18-24,2023-11-22
+78,Customer-0078,Corporate,Tehran,Central,35-44,2022-09-12
+79,Customer-0079,Consumer,Tehran,Central,45-54,2025-05-29
+80,Customer-0080,Corporate,Tehran,Central,35-44,2022-11-28
+81,Customer-0081,Corporate,Tehran,Central,35-44,2022-11-16
+82,Customer-0082,Consumer,Ahvaz,Southwest,35-44,2022-12-16
+83,Customer-0083,Consumer,Tehran,Central,35-44,2024-06-18
+84,Customer-0084,Consumer,Tehran,Central,35-44,2024-03-10
+85,Customer-0085,Consumer,Tabriz,Northwest,55+,2025-08-21
+86,Customer-0086,Consumer,Karaj,Central,25-34,2023-08-06
+87,Customer-0087,Student,Tehran,Central,45-54,2023-01-31
+88,Customer-0088,Consumer,Ahvaz,Southwest,18-24,2022-03-10
+89,Customer-0089,Corporate,Mashhad,Northeast,35-44,2022-01-10
+90,Customer-0090,Corporate,Karaj,Central,18-24,2023-06-08
+91,Customer-0091,Consumer,Mashhad,Northeast,35-44,2025-07-20
+92,Customer-0092,Consumer,Ahvaz,Southwest,18-24,2024-01-04
+93,Customer-0093,Corporate,Tabriz,Northwest,25-34,2025-06-04
+94,Customer-0094,Corporate,Shiraz,South,25-34,2022-05-23
+95,Customer-0095,Consumer,Shiraz,South,25-34,2022-05-11
+96,Customer-0096,Home Office,Ahvaz,Southwest,18-24,2025-03-12
+97,Customer-0097,Consumer,Tehran,Central,18-24,2022-05-30
+98,Customer-0098,Corporate,Mashhad,Northeast,25-34,2022-03-14
+99,Customer-0099,Corporate,Mashhad,Northeast,25-34,2023-07-20
+100,Customer-0100,Consumer,Tabriz,Northwest,45-54,2025-07-18
+101,Customer-0101,Consumer,Ahvaz,Southwest,45-54,2024-08-23
+102,Customer-0102,Consumer,Isfahan,Central,18-24,2022-05-19
+103,Customer-0103,Home Office,Tehran,Central,45-54,2025-03-17
+104,Customer-0104,Home Office,Ahvaz,Southwest,25-34,2025-03-27
+105,Customer-0105,Consumer,Tehran,Central,45-54,2025-01-25
+106,Customer-0106,Consumer,Ahvaz,Southwest,35-44,2025-06-17
+107,Customer-0107,Student,Tabriz,Northwest,45-54,2022-12-02
+108,Customer-0108,Home Office,Karaj,Central,45-54,2025-10-03
+109,Customer-0109,Home Office,Tabriz,Northwest,25-34,2023-03-25
+110,Customer-0110,Home Office,Ahvaz,Southwest,45-54,2025-01-27
+111,Customer-0111,Consumer,Mashhad,Northeast,45-54,2024-03-22
+112,Customer-0112,Home Office,Tabriz,Northwest,45-54,2024-12-27
+113,Customer-0113,Home Office,Tehran,Central,25-34,2024-05-28
+114,Customer-0114,Home Office,Tehran,Central,25-34,2024-06-18
+115,Customer-0115,Consumer,Tabriz,Northwest,25-34,2024-05-12
+116,Customer-0116,Student,Ahvaz,Southwest,25-34,2024-12-26
+117,Customer-0117,Consumer,Shiraz,South,55+,2024-10-31
+118,Customer-0118,Student,Isfahan,Central,18-24,2022-07-08
+119,Customer-0119,Consumer,Karaj,Central,55+,2025-03-02
+120,Customer-0120,Consumer,Tehran,Central,25-34,2024-01-21
+121,Customer-0121,Consumer,Mashhad,Northeast,35-44,2023-03-29
+122,Customer-0122,Consumer,Isfahan,Central,35-44,2023-12-21
+123,Customer-0123,Corporate,Tehran,Central,18-24,2025-09-15
+124,Customer-0124,Consumer,Ahvaz,Southwest,35-44,2025-04-15
+125,Customer-0125,Corporate,Mashhad,Northeast,25-34,2025-03-13
+126,Customer-0126,Corporate,Tabriz,Northwest,25-34,2023-10-10
+127,Customer-0127,Home Office,Tehran,Central,35-44,2025-01-02
+128,Customer-0128,Consumer,Tehran,Central,25-34,2023-06-24
+129,Customer-0129,Consumer,Tehran,Central,18-24,2024-08-18
+130,Customer-0130,Student,Tehran,Central,35-44,2024-06-14
+131,Customer-0131,Corporate,Ahvaz,Southwest,25-34,2022-12-16
+132,Customer-0132,Consumer,Isfahan,Central,25-34,2023-01-09
+133,Customer-0133,Corporate,Tehran,Central,35-44,2022-03-27
+134,Customer-0134,Consumer,Isfahan,Central,25-34,2022-07-15
+135,Customer-0135,Student,Isfahan,Central,45-54,2023-08-31
+136,Customer-0136,Consumer,Tehran,Central,25-34,2023-11-01
+137,Customer-0137,Consumer,Shiraz,South,45-54,2022-08-20
+138,Customer-0138,Corporate,Mashhad,Northeast,25-34,2023-08-07
+139,Customer-0139,Consumer,Tehran,Central,25-34,2024-04-25
+140,Customer-0140,Home Office,Isfahan,Central,18-24,2022-11-22
+141,Customer-0141,Corporate,Tehran,Central,25-34,2023-04-19
+142,Customer-0142,Consumer,Shiraz,South,25-34,2023-05-30
+143,Customer-0143,Consumer,Shiraz,South,35-44,2023-12-09
+144,Customer-0144,Consumer,Mashhad,Northeast,25-34,2023-05-28
+145,Customer-0145,Student,Tehran,Central,25-34,2024-10-28
+146,Customer-0146,Consumer,Tabriz,Northwest,45-54,2023-04-04
+147,Customer-0147,Home Office,Tehran,Central,35-44,2023-08-31
+148,Customer-0148,Corporate,Karaj,Central,55+,2023-06-16
+149,Customer-0149,Corporate,Ahvaz,Southwest,35-44,2022-09-14
+150,Customer-0150,Home Office,Isfahan,Central,35-44,2024-08-18
+151,Customer-0151,Home Office,Ahvaz,Southwest,25-34,2022-11-26
+152,Customer-0152,Consumer,Tehran,Central,35-44,2023-02-20
+153,Customer-0153,Consumer,Mashhad,Northeast,35-44,2025-01-14
+154,Customer-0154,Consumer,Tehran,Central,25-34,2025-08-21
+155,Customer-0155,Consumer,Tehran,Central,35-44,2024-07-28
+156,Customer-0156,Consumer,Tabriz,Northwest,35-44,2025-07-06
+157,Customer-0157,Consumer,Shiraz,South,25-34,2025-04-10
+158,Customer-0158,Consumer,Isfahan,Central,25-34,2023-11-05
+159,Customer-0159,Student,Tehran,Central,35-44,2024-12-14
+160,Customer-0160,Home Office,Shiraz,South,35-44,2023-04-05
+161,Customer-0161,Consumer,Tehran,Central,25-34,2023-10-07
+162,Customer-0162,Home Office,Mashhad,Northeast,55+,2024-01-20
+163,Customer-0163,Home Office,Tehran,Central,35-44,2025-09-06
+164,Customer-0164,Consumer,Shiraz,South,25-34,2025-04-02
+165,Customer-0165,Consumer,Tehran,Central,25-34,2023-11-16
+166,Customer-0166,Consumer,Shiraz,South,18-24,2024-07-02
+167,Customer-0167,Consumer,Isfahan,Central,35-44,2022-10-11
+168,Customer-0168,Consumer,Tabriz,Northwest,35-44,2025-01-31
+169,Customer-0169,Corporate,Tabriz,Northwest,18-24,2024-02-14
+170,Customer-0170,Consumer,Isfahan,Central,25-34,2024-01-16
+171,Customer-0171,Consumer,Tehran,Central,35-44,2024-12-08
+172,Customer-0172,Home Office,Tehran,Central,45-54,2024-06-05
+173,Customer-0173,Consumer,Tehran,Central,18-24,2022-04-12
+174,Customer-0174,Student,Isfahan,Central,25-34,2023-02-08
+175,Customer-0175,Home Office,Shiraz,South,35-44,2022-09-05
+176,Customer-0176,Student,Mashhad,Northeast,25-34,2024-10-25
+177,Customer-0177,Consumer,Tabriz,Northwest,18-24,2022-02-19
+178,Customer-0178,Corporate,Shiraz,South,25-34,2022-10-11
+179,Customer-0179,Home Office,Shiraz,South,18-24,2024-04-16
+180,Customer-0180,Home Office,Shiraz,South,18-24,2024-08-30
+181,Customer-0181,Student,Mashhad,Northeast,18-24,2023-12-06
+182,Customer-0182,Consumer,Tabriz,Northwest,35-44,2025-04-20
+183,Customer-0183,Consumer,Karaj,Central,35-44,2025-07-10
+184,Customer-0184,Corporate,Tabriz,Northwest,35-44,2022-07-04
+185,Customer-0185,Home Office,Tabriz,Northwest,45-54,2025-08-26
+186,Customer-0186,Consumer,Shiraz,South,55+,2024-05-10
+187,Customer-0187,Consumer,Mashhad,Northeast,25-34,2024-06-09
+188,Customer-0188,Consumer,Tehran,Central,25-34,2022-05-14
+189,Customer-0189,Home Office,Mashhad,Northeast,18-24,2024-05-20
+190,Customer-0190,Corporate,Karaj,Central,45-54,2024-10-13
+191,Customer-0191,Consumer,Shiraz,South,35-44,2024-03-24
+192,Customer-0192,Consumer,Karaj,Central,45-54,2022-04-29
+193,Customer-0193,Consumer,Isfahan,Central,25-34,2024-01-03
+194,Customer-0194,Consumer,Mashhad,Northeast,45-54,2025-08-03
+195,Customer-0195,Consumer,Mashhad,Northeast,45-54,2024-10-09
+196,Customer-0196,Consumer,Tehran,Central,35-44,2022-07-12
+197,Customer-0197,Consumer,Tehran,Central,45-54,2025-09-05
+198,Customer-0198,Consumer,Tehran,Central,45-54,2025-09-04
+199,Customer-0199,Home Office,Tehran,Central,35-44,2022-08-26
+200,Customer-0200,Consumer,Tehran,Central,55+,2025-01-26
+201,Customer-0201,Corporate,Tabriz,Northwest,25-34,2023-07-24
+202,Customer-0202,Corporate,Mashhad,Northeast,35-44,2024-04-11
+203,Customer-0203,Home Office,Isfahan,Central,18-24,2023-09-16
+204,Customer-0204,Corporate,Tehran,Central,25-34,2024-12-31
+205,Customer-0205,Consumer,Isfahan,Central,35-44,2025-10-27
+206,Customer-0206,Home Office,Tehran,Central,25-34,2025-01-18
+207,Customer-0207,Consumer,Shiraz,South,25-34,2025-07-27
+208,Customer-0208,Consumer,Tabriz,Northwest,18-24,2025-08-17
+209,Customer-0209,Home Office,Isfahan,Central,25-34,2022-05-07
+210,Customer-0210,Consumer,Tehran,Central,35-44,2022-12-21
+211,Customer-0211,Consumer,Karaj,Central,25-34,2024-10-07
+212,Customer-0212,Consumer,Tabriz,Northwest,25-34,2024-04-06
+213,Customer-0213,Consumer,Tehran,Central,35-44,2022-03-12
+214,Customer-0214,Student,Tehran,Central,35-44,2022-05-14
+215,Customer-0215,Consumer,Shiraz,South,45-54,2023-12-30
+216,Customer-0216,Home Office,Isfahan,Central,35-44,2024-05-12
+217,Customer-0217,Consumer,Isfahan,Central,25-34,2022-08-23
+218,Customer-0218,Student,Tabriz,Northwest,25-34,2022-08-28
+219,Customer-0219,Consumer,Mashhad,Northeast,18-24,2022-07-01
+220,Customer-0220,Consumer,Shiraz,South,18-24,2024-03-01
+221,Customer-0221,Consumer,Isfahan,Central,55+,2022-01-11
+222,Customer-0222,Home Office,Tabriz,Northwest,35-44,2024-03-12
+223,Customer-0223,Consumer,Mashhad,Northeast,35-44,2023-10-29
+224,Customer-0224,Consumer,Tehran,Central,45-54,2023-10-15
+225,Customer-0225,Consumer,Karaj,Central,35-44,2024-08-08
+226,Customer-0226,Home Office,Shiraz,South,55+,2024-01-02
+227,Customer-0227,Consumer,Tehran,Central,35-44,2024-10-15
+228,Customer-0228,Consumer,Tabriz,Northwest,18-24,2024-12-05
+229,Customer-0229,Consumer,Tabriz,Northwest,35-44,2025-07-12
+230,Customer-0230,Consumer,Tehran,Central,35-44,2025-01-23
+231,Customer-0231,Consumer,Shiraz,South,35-44,2023-12-26
+232,Customer-0232,Home Office,Ahvaz,Southwest,35-44,2023-11-21
+233,Customer-0233,Student,Shiraz,South,25-34,2022-11-26
+234,Customer-0234,Corporate,Isfahan,Central,45-54,2024-04-19
+235,Customer-0235,Consumer,Mashhad,Northeast,18-24,2022-07-14
+236,Customer-0236,Home Office,Tehran,Central,35-44,2025-07-27
+237,Customer-0237,Consumer,Tehran,Central,35-44,2025-03-29
+238,Customer-0238,Student,Shiraz,South,25-34,2022-06-17
+239,Customer-0239,Consumer,Isfahan,Central,18-24,2025-01-05
+240,Customer-0240,Consumer,Tehran,Central,25-34,2022-06-13
+241,Customer-0241,Student,Tabriz,Northwest,45-54,2024-10-06
+242,Customer-0242,Student,Isfahan,Central,55+,2022-05-03
+243,Customer-0243,Consumer,Shiraz,South,18-24,2023-11-15
+244,Customer-0244,Consumer,Mashhad,Northeast,35-44,2024-07-10
+245,Customer-0245,Consumer,Ahvaz,Southwest,35-44,2024-10-17
+246,Customer-0246,Consumer,Shiraz,South,18-24,2023-08-10
+247,Customer-0247,Consumer,Tehran,Central,35-44,2025-07-14
+248,Customer-0248,Consumer,Mashhad,Northeast,35-44,2024-12-20
+249,Customer-0249,Student,Tehran,Central,45-54,2022-10-19
+250,Customer-0250,Consumer,Isfahan,Central,25-34,2024-07-28
+251,Customer-0251,Student,Tehran,Central,25-34,2024-10-19
+252,Customer-0252,Student,Isfahan,Central,35-44,2023-04-13
+253,Customer-0253,Consumer,Isfahan,Central,25-34,2024-10-30
+254,Customer-0254,Home Office,Tehran,Central,35-44,2025-06-11
+255,Customer-0255,Consumer,Mashhad,Northeast,35-44,2025-02-17
+256,Customer-0256,Consumer,Ahvaz,Southwest,35-44,2024-12-03
+257,Customer-0257,Student,Tabriz,Northwest,35-44,2024-06-07
+258,Customer-0258,Consumer,Tehran,Central,35-44,2023-01-14
+259,Customer-0259,Consumer,Isfahan,Central,55+,2025-01-18
+260,Customer-0260,Consumer,Ahvaz,Southwest,18-24,2023-05-25
+261,Customer-0261,Consumer,Mashhad,Northeast,35-44,2024-01-16
+262,Customer-0262,Consumer,Isfahan,Central,45-54,2023-03-17
+263,Customer-0263,Consumer,Karaj,Central,35-44,2023-03-15
+264,Customer-0264,Student,Tehran,Central,25-34,2022-08-09
+265,Customer-0265,Home Office,Ahvaz,Southwest,25-34,2025-09-07
+266,Customer-0266,Consumer,Mashhad,Northeast,55+,2022-07-26
+267,Customer-0267,Home Office,Isfahan,Central,25-34,2022-05-01
+268,Customer-0268,Corporate,Tehran,Central,55+,2025-08-03
+269,Customer-0269,Consumer,Isfahan,Central,35-44,2024-02-17
+270,Customer-0270,Corporate,Tehran,Central,35-44,2023-09-06
+271,Customer-0271,Consumer,Tehran,Central,25-34,2024-10-29
+272,Customer-0272,Corporate,Shiraz,South,25-34,2023-06-21
+273,Customer-0273,Consumer,Mashhad,Northeast,35-44,2022-06-29
+274,Customer-0274,Home Office,Shiraz,South,25-34,2024-10-18
+275,Customer-0275,Home Office,Shiraz,South,55+,2022-09-04
+276,Customer-0276,Consumer,Isfahan,Central,25-34,2024-02-14
+277,Customer-0277,Home Office,Isfahan,Central,45-54,2025-08-21
+278,Customer-0278,Consumer,Tehran,Central,25-34,2025-08-03
+279,Customer-0279,Consumer,Mashhad,Northeast,35-44,2023-05-21
+280,Customer-0280,Consumer,Tabriz,Northwest,55+,2024-12-28
+281,Customer-0281,Corporate,Tehran,Central,35-44,2024-05-07
+282,Customer-0282,Home Office,Mashhad,Northeast,45-54,2023-11-03
+283,Customer-0283,Consumer,Tehran,Central,35-44,2022-07-15
+284,Customer-0284,Home Office,Mashhad,Northeast,18-24,2023-06-11
+285,Customer-0285,Corporate,Tabriz,Northwest,55+,2024-07-01
+286,Customer-0286,Home Office,Karaj,Central,25-34,2025-10-13
+287,Customer-0287,Corporate,Tabriz,Northwest,45-54,2022-01-07
+288,Customer-0288,Corporate,Tehran,Central,45-54,2024-10-01
+289,Customer-0289,Home Office,Tabriz,Northwest,25-34,2025-03-30
+290,Customer-0290,Consumer,Tehran,Central,35-44,2025-08-24
+291,Customer-0291,Home Office,Isfahan,Central,18-24,2023-08-17
+292,Customer-0292,Home Office,Tabriz,Northwest,35-44,2022-06-15
+293,Customer-0293,Student,Tehran,Central,18-24,2023-01-15
+294,Customer-0294,Consumer,Isfahan,Central,25-34,2025-04-05
+295,Customer-0295,Home Office,Tabriz,Northwest,45-54,2025-05-14
+296,Customer-0296,Consumer,Shiraz,South,25-34,2024-06-10
+297,Customer-0297,Corporate,Tehran,Central,35-44,2022-06-21
+298,Customer-0298,Consumer,Tehran,Central,45-54,2022-06-20
+299,Customer-0299,Consumer,Tehran,Central,25-34,2023-11-01
+300,Customer-0300,Corporate,Tehran,Central,35-44,2024-04-03
+301,Customer-0301,Consumer,Karaj,Central,55+,2022-02-15
+302,Customer-0302,Consumer,Shiraz,South,35-44,2024-08-18
+303,Customer-0303,Home Office,Shiraz,South,18-24,2024-02-02
+304,Customer-0304,Consumer,Shiraz,South,45-54,2022-01-18
+305,Customer-0305,Home Office,Tehran,Central,35-44,2022-05-14
+306,Customer-0306,Corporate,Tehran,Central,35-44,2023-09-29
+307,Customer-0307,Corporate,Shiraz,South,35-44,2024-10-08
+308,Customer-0308,Corporate,Mashhad,Northeast,45-54,2025-03-01
+309,Customer-0309,Consumer,Shiraz,South,25-34,2023-08-27
+310,Customer-0310,Home Office,Isfahan,Central,18-24,2023-02-18
+311,Customer-0311,Home Office,Tehran,Central,18-24,2025-09-17
+312,Customer-0312,Consumer,Tabriz,Northwest,55+,2023-10-04
+313,Customer-0313,Student,Isfahan,Central,45-54,2023-03-18
+314,Customer-0314,Home Office,Tehran,Central,25-34,2023-09-12
+315,Customer-0315,Home Office,Mashhad,Northeast,25-34,2022-01-17
+316,Customer-0316,Student,Tabriz,Northwest,18-24,2023-02-27
+317,Customer-0317,Home Office,Karaj,Central,35-44,2023-12-23
+318,Customer-0318,Student,Karaj,Central,45-54,2025-07-09
+319,Customer-0319,Home Office,Tehran,Central,18-24,2024-10-30
+320,Customer-0320,Consumer,Isfahan,Central,35-44,2024-12-29
+321,Customer-0321,Corporate,Shiraz,South,45-54,2024-02-02
+322,Customer-0322,Consumer,Karaj,Central,25-34,2022-06-04
+323,Customer-0323,Home Office,Tabriz,Northwest,35-44,2023-07-02
+324,Customer-0324,Consumer,Ahvaz,Southwest,18-24,2025-10-27
+325,Customer-0325,Student,Mashhad,Northeast,25-34,2022-03-03
+326,Customer-0326,Consumer,Tehran,Central,55+,2025-05-15
+327,Customer-0327,Consumer,Tehran,Central,18-24,2024-08-16
+328,Customer-0328,Consumer,Ahvaz,Southwest,25-34,2023-02-02
+329,Customer-0329,Home Office,Shiraz,South,55+,2024-12-25
+330,Customer-0330,Home Office,Tehran,Central,18-24,2025-03-17
+331,Customer-0331,Consumer,Tehran,Central,25-34,2022-03-02
+332,Customer-0332,Student,Tehran,Central,18-24,2022-05-29
+333,Customer-0333,Consumer,Tehran,Central,55+,2024-07-21
+334,Customer-0334,Consumer,Mashhad,Northeast,35-44,2025-10-30
+335,Customer-0335,Student,Isfahan,Central,25-34,2022-02-03
+336,Customer-0336,Consumer,Tehran,Central,18-24,2024-07-20
+337,Customer-0337,Consumer,Mashhad,Northeast,35-44,2022-07-11
+338,Customer-0338,Corporate,Shiraz,South,18-24,2024-06-29
+339,Customer-0339,Consumer,Mashhad,Northeast,18-24,2024-05-22
+340,Customer-0340,Consumer,Isfahan,Central,35-44,2022-05-07
+341,Customer-0341,Consumer,Tehran,Central,45-54,2024-08-11
+342,Customer-0342,Consumer,Tehran,Central,45-54,2025-06-09
+343,Customer-0343,Home Office,Tabriz,Northwest,18-24,2025-04-23
+344,Customer-0344,Consumer,Tabriz,Northwest,18-24,2022-02-10
+345,Customer-0345,Consumer,Shiraz,South,18-24,2022-12-11
+346,Customer-0346,Consumer,Mashhad,Northeast,25-34,2022-12-04
+347,Customer-0347,Consumer,Tehran,Central,35-44,2023-09-27
+348,Customer-0348,Home Office,Isfahan,Central,25-34,2022-07-20
+349,Customer-0349,Consumer,Mashhad,Northeast,18-24,2025-04-11
+350,Customer-0350,Student,Isfahan,Central,18-24,2024-12-23
+351,Customer-0351,Home Office,Mashhad,Northeast,35-44,2025-02-05
+352,Customer-0352,Student,Tehran,Central,18-24,2022-10-05
+353,Customer-0353,Consumer,Isfahan,Central,35-44,2022-01-21
+354,Customer-0354,Student,Isfahan,Central,18-24,2025-06-28
+355,Customer-0355,Corporate,Tabriz,Northwest,18-24,2023-02-09
+356,Customer-0356,Corporate,Tehran,Central,35-44,2024-07-07
+357,Customer-0357,Student,Tehran,Central,35-44,2025-06-27
+358,Customer-0358,Corporate,Tehran,Central,18-24,2022-02-20
+359,Customer-0359,Home Office,Shiraz,South,35-44,2022-01-08
+360,Customer-0360,Corporate,Mashhad,Northeast,25-34,2022-01-08
+361,Customer-0361,Consumer,Tehran,Central,25-34,2022-08-07
+362,Customer-0362,Consumer,Tehran,Central,18-24,2022-03-14
+363,Customer-0363,Corporate,Tehran,Central,25-34,2025-02-21
+364,Customer-0364,Student,Tabriz,Northwest,18-24,2024-04-28
+365,Customer-0365,Consumer,Mashhad,Northeast,18-24,2025-10-04
+366,Customer-0366,Home Office,Mashhad,Northeast,35-44,2025-01-27
+367,Customer-0367,Corporate,Isfahan,Central,25-34,2025-09-10
+368,Customer-0368,Consumer,Tabriz,Northwest,35-44,2022-11-30
+369,Customer-0369,Home Office,Mashhad,Northeast,35-44,2023-02-07
+370,Customer-0370,Corporate,Karaj,Central,25-34,2025-04-04
+371,Customer-0371,Consumer,Isfahan,Central,35-44,2022-12-09
+372,Customer-0372,Consumer,Tehran,Central,45-54,2022-03-22
+373,Customer-0373,Home Office,Tehran,Central,35-44,2024-07-25
+374,Customer-0374,Home Office,Mashhad,Northeast,55+,2025-01-26
+375,Customer-0375,Corporate,Mashhad,Northeast,35-44,2025-09-17
+376,Customer-0376,Student,Tabriz,Northwest,45-54,2025-07-22
+377,Customer-0377,Consumer,Tehran,Central,35-44,2022-06-18
+378,Customer-0378,Consumer,Tehran,Central,18-24,2024-12-16
+379,Customer-0379,Corporate,Ahvaz,Southwest,25-34,2025-03-30
+380,Customer-0380,Corporate,Tabriz,Northwest,18-24,2024-09-04
+381,Customer-0381,Consumer,Mashhad,Northeast,25-34,2025-02-21
+382,Customer-0382,Consumer,Tehran,Central,35-44,2025-03-19
+383,Customer-0383,Corporate,Mashhad,Northeast,18-24,2023-09-18
+384,Customer-0384,Consumer,Tabriz,Northwest,35-44,2022-02-26
+385,Customer-0385,Consumer,Shiraz,South,35-44,2023-10-01
+386,Customer-0386,Consumer,Isfahan,Central,25-34,2022-10-10
+387,Customer-0387,Consumer,Mashhad,Northeast,25-34,2022-06-09
+388,Customer-0388,Corporate,Tehran,Central,25-34,2022-06-24
+389,Customer-0389,Consumer,Shiraz,South,25-34,2024-09-03
+390,Customer-0390,Consumer,Isfahan,Central,25-34,2023-12-08
+391,Customer-0391,Consumer,Tehran,Central,25-34,2024-01-26
+392,Customer-0392,Consumer,Tehran,Central,35-44,2024-11-09
+393,Customer-0393,Consumer,Tehran,Central,35-44,2024-02-07
+394,Customer-0394,Home Office,Isfahan,Central,45-54,2024-06-01
+395,Customer-0395,Home Office,Tabriz,Northwest,18-24,2022-05-01
+396,Customer-0396,Student,Tabriz,Northwest,45-54,2025-04-06
+397,Customer-0397,Corporate,Isfahan,Central,35-44,2023-09-21
+398,Customer-0398,Consumer,Tehran,Central,18-24,2022-08-06
+399,Customer-0399,Home Office,Tehran,Central,35-44,2025-02-12
+400,Customer-0400,Student,Mashhad,Northeast,18-24,2024-10-25
+401,Customer-0401,Consumer,Mashhad,Northeast,35-44,2022-03-16
+402,Customer-0402,Consumer,Isfahan,Central,25-34,2022-09-28
+403,Customer-0403,Consumer,Tehran,Central,18-24,2022-01-23
+404,Customer-0404,Consumer,Isfahan,Central,25-34,2023-01-15
+405,Customer-0405,Consumer,Ahvaz,Southwest,35-44,2022-05-20
+406,Customer-0406,Home Office,Mashhad,Northeast,25-34,2024-09-20
+407,Customer-0407,Consumer,Tabriz,Northwest,35-44,2024-01-02
+408,Customer-0408,Corporate,Mashhad,Northeast,18-24,2025-10-04
+409,Customer-0409,Consumer,Mashhad,Northeast,35-44,2024-11-15
+410,Customer-0410,Consumer,Mashhad,Northeast,55+,2024-05-06
+411,Customer-0411,Corporate,Isfahan,Central,35-44,2023-12-15
+412,Customer-0412,Corporate,Ahvaz,Southwest,18-24,2022-03-18
+413,Customer-0413,Consumer,Tabriz,Northwest,25-34,2022-04-09
+414,Customer-0414,Consumer,Tehran,Central,25-34,2024-05-12
+415,Customer-0415,Consumer,Tehran,Central,18-24,2022-01-07
+416,Customer-0416,Consumer,Mashhad,Northeast,45-54,2022-03-01
+417,Customer-0417,Corporate,Mashhad,Northeast,25-34,2022-11-03
+418,Customer-0418,Corporate,Isfahan,Central,45-54,2025-05-22
+419,Customer-0419,Consumer,Ahvaz,Southwest,45-54,2023-10-05
+420,Customer-0420,Consumer,Shiraz,South,25-34,2024-09-20
+421,Customer-0421,Consumer,Tabriz,Northwest,18-24,2023-07-31
+422,Customer-0422,Consumer,Ahvaz,Southwest,35-44,2022-08-31
+423,Customer-0423,Consumer,Isfahan,Central,25-34,2023-06-04
+424,Customer-0424,Consumer,Tehran,Central,35-44,2022-05-09
+425,Customer-0425,Consumer,Tabriz,Northwest,25-34,2024-12-14
+426,Customer-0426,Consumer,Tehran,Central,35-44,2022-09-14
+427,Customer-0427,Corporate,Mashhad,Northeast,18-24,2023-06-11
+428,Customer-0428,Corporate,Tabriz,Northwest,25-34,2025-10-04
+429,Customer-0429,Corporate,Mashhad,Northeast,45-54,2024-04-08
+430,Customer-0430,Consumer,Ahvaz,Southwest,35-44,2023-10-04
+431,Customer-0431,Consumer,Tabriz,Northwest,55+,2024-01-31
+432,Customer-0432,Consumer,Shiraz,South,35-44,2025-01-02
+433,Customer-0433,Consumer,Ahvaz,Southwest,25-34,2022-12-23
+434,Customer-0434,Home Office,Mashhad,Northeast,35-44,2024-06-09
+435,Customer-0435,Home Office,Mashhad,Northeast,35-44,2025-05-06
+436,Customer-0436,Corporate,Isfahan,Central,25-34,2024-03-12
+437,Customer-0437,Consumer,Tehran,Central,25-34,2023-09-18
+438,Customer-0438,Student,Tehran,Central,25-34,2022-07-23
+439,Customer-0439,Consumer,Tehran,Central,18-24,2022-12-14
+440,Customer-0440,Consumer,Mashhad,Northeast,35-44,2025-08-17
+441,Customer-0441,Home Office,Mashhad,Northeast,18-24,2024-01-28
+442,Customer-0442,Home Office,Tehran,Central,18-24,2023-02-26
+443,Customer-0443,Consumer,Tehran,Central,45-54,2023-08-09
+444,Customer-0444,Home Office,Mashhad,Northeast,18-24,2024-03-20
+445,Customer-0445,Consumer,Tehran,Central,35-44,2024-01-23
+446,Customer-0446,Consumer,Tehran,Central,25-34,2024-09-06
+447,Customer-0447,Consumer,Mashhad,Northeast,35-44,2022-12-27
+448,Customer-0448,Home Office,Tehran,Central,25-34,2024-06-27
+449,Customer-0449,Consumer,Mashhad,Northeast,55+,2023-09-12
+450,Customer-0450,Consumer,Karaj,Central,25-34,2025-08-09
+451,Customer-0451,Consumer,Tehran,Central,55+,2022-08-10
+452,Customer-0452,Home Office,Mashhad,Northeast,18-24,2022-07-27
+453,Customer-0453,Corporate,Tehran,Central,45-54,2023-10-09
+454,Customer-0454,Consumer,Isfahan,Central,45-54,2023-12-13
+455,Customer-0455,Consumer,Mashhad,Northeast,35-44,2024-08-25
+456,Customer-0456,Student,Tehran,Central,18-24,2023-07-20
+457,Customer-0457,Student,Tehran,Central,25-34,2025-07-03
+458,Customer-0458,Consumer,Tehran,Central,18-24,2023-10-26
+459,Customer-0459,Consumer,Tabriz,Northwest,25-34,2022-07-01
+460,Customer-0460,Consumer,Karaj,Central,18-24,2022-06-16
+461,Customer-0461,Home Office,Ahvaz,Southwest,35-44,2025-09-24
+462,Customer-0462,Consumer,Mashhad,Northeast,25-34,2022-07-07
+463,Customer-0463,Corporate,Mashhad,Northeast,18-24,2025-08-19
+464,Customer-0464,Consumer,Shiraz,South,18-24,2023-01-25
+465,Customer-0465,Consumer,Tabriz,Northwest,45-54,2022-05-11
+466,Customer-0466,Corporate,Isfahan,Central,35-44,2023-03-03
+467,Customer-0467,Consumer,Tabriz,Northwest,25-34,2024-05-10
+468,Customer-0468,Consumer,Tabriz,Northwest,45-54,2023-08-23
+469,Customer-0469,Consumer,Tehran,Central,45-54,2025-01-04
+470,Customer-0470,Consumer,Isfahan,Central,25-34,2024-05-05
+471,Customer-0471,Consumer,Tehran,Central,25-34,2023-07-16
+472,Customer-0472,Consumer,Shiraz,South,25-34,2024-06-07
+473,Customer-0473,Consumer,Shiraz,South,55+,2025-09-22
+474,Customer-0474,Consumer,Tabriz,Northwest,25-34,2023-07-31
+475,Customer-0475,Corporate,Karaj,Central,25-34,2022-08-03
+476,Customer-0476,Corporate,Isfahan,Central,55+,2023-07-27
+477,Customer-0477,Consumer,Tehran,Central,45-54,2025-03-22
+478,Customer-0478,Home Office,Tehran,Central,35-44,2022-11-01
+479,Customer-0479,Home Office,Mashhad,Northeast,25-34,2025-08-21
+480,Customer-0480,Consumer,Tabriz,Northwest,45-54,2024-04-03
+481,Customer-0481,Home Office,Tehran,Central,25-34,2024-04-22
+482,Customer-0482,Corporate,Shiraz,South,45-54,2023-03-20
+483,Customer-0483,Home Office,Tabriz,Northwest,25-34,2025-07-12
+484,Customer-0484,Consumer,Tehran,Central,25-34,2022-02-20
+485,Customer-0485,Student,Tabriz,Northwest,25-34,2023-02-23
+486,Customer-0486,Consumer,Karaj,Central,25-34,2023-08-09
+487,Customer-0487,Consumer,Mashhad,Northeast,25-34,2023-10-31
+488,Customer-0488,Home Office,Mashhad,Northeast,25-34,2023-10-26
+489,Customer-0489,Consumer,Tabriz,Northwest,45-54,2022-07-27
+490,Customer-0490,Home Office,Mashhad,Northeast,25-34,2022-11-12
+491,Customer-0491,Consumer,Karaj,Central,25-34,2022-05-14
+492,Customer-0492,Consumer,Ahvaz,Southwest,45-54,2024-03-12
+493,Customer-0493,Consumer,Mashhad,Northeast,35-44,2023-05-07
+494,Customer-0494,Consumer,Mashhad,Northeast,25-34,2024-03-03
+495,Customer-0495,Corporate,Tabriz,Northwest,25-34,2024-04-05
+496,Customer-0496,Consumer,Shiraz,South,35-44,2024-09-09
+497,Customer-0497,Consumer,Tehran,Central,45-54,2024-02-05
+498,Customer-0498,Student,Tehran,Central,25-34,2024-06-26
+499,Customer-0499,Student,Karaj,Central,18-24,2024-04-02
+500,Customer-0500,Consumer,Shiraz,South,45-54,2024-07-02
+501,Customer-0501,Student,Shiraz,South,18-24,2024-05-13
+502,Customer-0502,Home Office,Shiraz,South,18-24,2023-03-19
+503,Customer-0503,Home Office,Tabriz,Northwest,25-34,2022-12-11
+504,Customer-0504,Corporate,Tehran,Central,35-44,2025-01-07
+505,Customer-0505,Student,Shiraz,South,25-34,2023-04-25
+506,Customer-0506,Corporate,Mashhad,Northeast,35-44,2024-02-08
+507,Customer-0507,Corporate,Tehran,Central,25-34,2022-10-03
+508,Customer-0508,Home Office,Tabriz,Northwest,25-34,2023-08-27
+509,Customer-0509,Corporate,Tehran,Central,25-34,2024-01-12
+510,Customer-0510,Consumer,Tehran,Central,55+,2024-05-26
+511,Customer-0511,Student,Tehran,Central,25-34,2024-01-07
+512,Customer-0512,Home Office,Tabriz,Northwest,25-34,2023-05-20
+513,Customer-0513,Consumer,Ahvaz,Southwest,18-24,2025-09-08
+514,Customer-0514,Home Office,Shiraz,South,25-34,2023-12-19
+515,Customer-0515,Consumer,Tehran,Central,35-44,2025-02-05
+516,Customer-0516,Home Office,Ahvaz,Southwest,35-44,2024-10-28
+517,Customer-0517,Corporate,Ahvaz,Southwest,45-54,2024-02-21
+518,Customer-0518,Consumer,Isfahan,Central,25-34,2025-05-25
+519,Customer-0519,Home Office,Tabriz,Northwest,18-24,2022-06-29
+520,Customer-0520,Consumer,Isfahan,Central,45-54,2025-07-13
+521,Customer-0521,Corporate,Isfahan,Central,18-24,2025-04-05
+522,Customer-0522,Student,Tehran,Central,35-44,2023-12-07
+523,Customer-0523,Home Office,Isfahan,Central,45-54,2024-10-23
+524,Customer-0524,Student,Tabriz,Northwest,35-44,2023-12-30
+525,Customer-0525,Corporate,Tehran,Central,25-34,2023-01-12
+526,Customer-0526,Home Office,Ahvaz,Southwest,35-44,2025-01-24
+527,Customer-0527,Student,Tehran,Central,25-34,2022-12-11
+528,Customer-0528,Consumer,Ahvaz,Southwest,18-24,2023-03-17
+529,Customer-0529,Consumer,Tabriz,Northwest,25-34,2023-12-29
+530,Customer-0530,Consumer,Shiraz,South,55+,2025-03-18
+531,Customer-0531,Home Office,Ahvaz,Southwest,25-34,2023-06-22
+532,Customer-0532,Corporate,Shiraz,South,18-24,2023-11-23
+533,Customer-0533,Consumer,Tehran,Central,25-34,2022-02-28
+534,Customer-0534,Student,Tehran,Central,18-24,2022-06-12
+535,Customer-0535,Corporate,Shiraz,South,35-44,2022-03-20
+536,Customer-0536,Corporate,Mashhad,Northeast,45-54,2022-04-11
+537,Customer-0537,Consumer,Tabriz,Northwest,35-44,2025-04-30
+538,Customer-0538,Corporate,Isfahan,Central,35-44,2025-03-24
+539,Customer-0539,Corporate,Tehran,Central,25-34,2025-02-24
+540,Customer-0540,Consumer,Shiraz,South,55+,2022-03-19
+541,Customer-0541,Home Office,Isfahan,Central,35-44,2022-04-19
+542,Customer-0542,Consumer,Tehran,Central,18-24,2023-01-28
+543,Customer-0543,Consumer,Tehran,Central,25-34,2024-03-02
+544,Customer-0544,Consumer,Shiraz,South,35-44,2023-04-13
+545,Customer-0545,Home Office,Mashhad,Northeast,55+,2023-11-14
+546,Customer-0546,Consumer,Tabriz,Northwest,35-44,2022-08-31
+547,Customer-0547,Consumer,Tehran,Central,25-34,2024-10-20
+548,Customer-0548,Consumer,Tehran,Central,25-34,2023-03-16
+549,Customer-0549,Corporate,Tehran,Central,25-34,2022-04-04
+550,Customer-0550,Consumer,Ahvaz,Southwest,25-34,2024-11-05
+551,Customer-0551,Consumer,Isfahan,Central,35-44,2025-06-17
+552,Customer-0552,Consumer,Isfahan,Central,25-34,2022-01-21
+553,Customer-0553,Consumer,Tehran,Central,55+,2023-09-04
+554,Customer-0554,Student,Isfahan,Central,25-34,2025-03-04
+555,Customer-0555,Consumer,Tehran,Central,25-34,2024-09-15
+556,Customer-0556,Corporate,Ahvaz,Southwest,25-34,2025-04-14
+557,Customer-0557,Home Office,Isfahan,Central,25-34,2023-08-05
+558,Customer-0558,Corporate,Ahvaz,Southwest,35-44,2023-06-06
+559,Customer-0559,Consumer,Tehran,Central,35-44,2024-09-19
+560,Customer-0560,Corporate,Tehran,Central,18-24,2022-08-04
+561,Customer-0561,Home Office,Isfahan,Central,25-34,2022-12-02
+562,Customer-0562,Corporate,Karaj,Central,18-24,2024-04-21
+563,Customer-0563,Consumer,Karaj,Central,45-54,2024-07-24
+564,Customer-0564,Student,Tehran,Central,35-44,2022-06-17
+565,Customer-0565,Consumer,Tehran,Central,25-34,2023-12-13
+566,Customer-0566,Consumer,Tabriz,Northwest,25-34,2023-05-26
+567,Customer-0567,Consumer,Isfahan,Central,35-44,2023-12-04
+568,Customer-0568,Consumer,Isfahan,Central,35-44,2025-09-03
+569,Customer-0569,Student,Tehran,Central,35-44,2022-04-18
+570,Customer-0570,Consumer,Tehran,Central,45-54,2025-10-25
+571,Customer-0571,Corporate,Isfahan,Central,25-34,2023-09-22
+572,Customer-0572,Consumer,Mashhad,Northeast,35-44,2024-12-16
+573,Customer-0573,Corporate,Karaj,Central,45-54,2023-08-18
+574,Customer-0574,Corporate,Mashhad,Northeast,18-24,2023-03-12
+575,Customer-0575,Student,Isfahan,Central,45-54,2024-12-14
+576,Customer-0576,Corporate,Mashhad,Northeast,35-44,2024-08-20
+577,Customer-0577,Consumer,Isfahan,Central,35-44,2022-07-21
+578,Customer-0578,Home Office,Shiraz,South,18-24,2024-09-14
+579,Customer-0579,Consumer,Shiraz,South,55+,2024-11-20
+580,Customer-0580,Consumer,Tabriz,Northwest,25-34,2023-06-27
+581,Customer-0581,Corporate,Tabriz,Northwest,25-34,2025-07-19
+582,Customer-0582,Student,Mashhad,Northeast,45-54,2024-06-16
+583,Customer-0583,Consumer,Mashhad,Northeast,18-24,2023-04-13
+584,Customer-0584,Consumer,Tehran,Central,35-44,2022-01-16
+585,Customer-0585,Consumer,Isfahan,Central,18-24,2024-08-02
+586,Customer-0586,Consumer,Ahvaz,Southwest,25-34,2022-10-20
+587,Customer-0587,Corporate,Mashhad,Northeast,35-44,2024-11-25
+588,Customer-0588,Corporate,Shiraz,South,25-34,2024-01-06
+589,Customer-0589,Corporate,Tehran,Central,25-34,2023-10-16
+590,Customer-0590,Consumer,Karaj,Central,25-34,2022-08-18
+591,Customer-0591,Corporate,Tehran,Central,25-34,2024-09-23
+592,Customer-0592,Student,Tehran,Central,45-54,2022-08-21
+593,Customer-0593,Consumer,Tehran,Central,35-44,2023-08-08
+594,Customer-0594,Student,Tehran,Central,45-54,2025-03-16
+595,Customer-0595,Home Office,Karaj,Central,25-34,2025-07-12
+596,Customer-0596,Corporate,Tehran,Central,25-34,2025-10-16
+597,Customer-0597,Consumer,Tehran,Central,25-34,2025-09-03
+598,Customer-0598,Consumer,Tehran,Central,55+,2024-02-18
+599,Customer-0599,Consumer,Shiraz,South,35-44,2022-10-08
+600,Customer-0600,Consumer,Isfahan,Central,35-44,2025-03-20
+601,Customer-0601,Corporate,Isfahan,Central,18-24,2025-01-27
+602,Customer-0602,Corporate,Tehran,Central,18-24,2025-10-18
+603,Customer-0603,Consumer,Mashhad,Northeast,35-44,2024-06-30
+604,Customer-0604,Consumer,Ahvaz,Southwest,55+,2022-07-18
+605,Customer-0605,Consumer,Ahvaz,Southwest,25-34,2023-12-06
+606,Customer-0606,Consumer,Karaj,Central,35-44,2023-09-20
+607,Customer-0607,Consumer,Ahvaz,Southwest,35-44,2025-03-26
+608,Customer-0608,Corporate,Isfahan,Central,55+,2023-07-04
+609,Customer-0609,Consumer,Ahvaz,Southwest,45-54,2023-04-06
+610,Customer-0610,Student,Tehran,Central,55+,2022-04-23
+611,Customer-0611,Consumer,Tehran,Central,55+,2025-03-15
+612,Customer-0612,Student,Karaj,Central,45-54,2024-11-23
+613,Customer-0613,Corporate,Tabriz,Northwest,18-24,2022-02-27
+614,Customer-0614,Consumer,Karaj,Central,55+,2023-08-31
+615,Customer-0615,Consumer,Isfahan,Central,55+,2023-11-03
+616,Customer-0616,Consumer,Mashhad,Northeast,25-34,2023-10-20
+617,Customer-0617,Consumer,Tabriz,Northwest,25-34,2025-07-10
+618,Customer-0618,Consumer,Tehran,Central,35-44,2022-07-30
+619,Customer-0619,Corporate,Mashhad,Northeast,35-44,2023-03-05
+620,Customer-0620,Home Office,Tehran,Central,45-54,2022-09-11
+621,Customer-0621,Consumer,Mashhad,Northeast,18-24,2022-12-08
+622,Customer-0622,Consumer,Shiraz,South,18-24,2025-06-23
+623,Customer-0623,Consumer,Tehran,Central,25-34,2025-08-10
+624,Customer-0624,Home Office,Tehran,Central,55+,2022-03-04
+625,Customer-0625,Corporate,Tehran,Central,18-24,2024-06-03
+626,Customer-0626,Corporate,Shiraz,South,18-24,2022-11-22
+627,Customer-0627,Consumer,Tabriz,Northwest,25-34,2022-09-27
+628,Customer-0628,Home Office,Isfahan,Central,35-44,2023-02-13
+629,Customer-0629,Consumer,Tehran,Central,45-54,2022-09-30
+630,Customer-0630,Corporate,Tehran,Central,25-34,2023-11-18
+631,Customer-0631,Consumer,Tabriz,Northwest,35-44,2025-10-25
+632,Customer-0632,Consumer,Shiraz,South,35-44,2024-04-01
+633,Customer-0633,Consumer,Isfahan,Central,35-44,2024-10-09
+634,Customer-0634,Consumer,Tehran,Central,35-44,2023-11-22
+635,Customer-0635,Consumer,Ahvaz,Southwest,25-34,2022-01-20
+636,Customer-0636,Consumer,Shiraz,South,35-44,2022-04-28
+637,Customer-0637,Consumer,Tabriz,Northwest,25-34,2023-01-12
+638,Customer-0638,Consumer,Isfahan,Central,25-34,2022-12-08
+639,Customer-0639,Consumer,Isfahan,Central,25-34,2025-03-22
+640,Customer-0640,Consumer,Isfahan,Central,25-34,2025-03-27
+641,Customer-0641,Consumer,Mashhad,Northeast,25-34,2025-04-10
+642,Customer-0642,Consumer,Tehran,Central,25-34,2024-06-11
+643,Customer-0643,Corporate,Mashhad,Northeast,25-34,2024-02-18
+644,Customer-0644,Home Office,Mashhad,Northeast,35-44,2024-06-27
+645,Customer-0645,Consumer,Tabriz,Northwest,18-24,2023-07-24
+646,Customer-0646,Student,Karaj,Central,18-24,2024-07-27
+647,Customer-0647,Consumer,Ahvaz,Southwest,25-34,2025-01-17
+648,Customer-0648,Home Office,Mashhad,Northeast,55+,2024-12-04
+649,Customer-0649,Consumer,Shiraz,South,55+,2024-05-09
+650,Customer-0650,Home Office,Tehran,Central,45-54,2022-03-23
+651,Customer-0651,Corporate,Tehran,Central,35-44,2024-10-11
+652,Customer-0652,Corporate,Isfahan,Central,25-34,2023-05-29
+653,Customer-0653,Consumer,Tehran,Central,35-44,2024-11-07
+654,Customer-0654,Consumer,Mashhad,Northeast,18-24,2024-01-26
+655,Customer-0655,Consumer,Tabriz,Northwest,35-44,2025-05-18
+656,Customer-0656,Consumer,Isfahan,Central,45-54,2023-04-19
+657,Customer-0657,Consumer,Tehran,Central,25-34,2025-07-27
+658,Customer-0658,Corporate,Ahvaz,Southwest,18-24,2025-03-28
+659,Customer-0659,Consumer,Mashhad,Northeast,35-44,2023-04-09
+660,Customer-0660,Consumer,Ahvaz,Southwest,25-34,2023-11-07
+661,Customer-0661,Consumer,Tabriz,Northwest,35-44,2024-01-14
+662,Customer-0662,Consumer,Shiraz,South,35-44,2024-12-12
+663,Customer-0663,Consumer,Tehran,Central,25-34,2024-08-22
+664,Customer-0664,Consumer,Ahvaz,Southwest,25-34,2025-04-07
+665,Customer-0665,Home Office,Tehran,Central,35-44,2023-06-02
+666,Customer-0666,Corporate,Tehran,Central,35-44,2023-12-08
+667,Customer-0667,Consumer,Tehran,Central,18-24,2023-08-27
+668,Customer-0668,Consumer,Shiraz,South,25-34,2025-06-27
+669,Customer-0669,Student,Tabriz,Northwest,45-54,2023-03-03
+670,Customer-0670,Corporate,Ahvaz,Southwest,25-34,2024-04-01
+671,Customer-0671,Student,Isfahan,Central,55+,2022-06-18
+672,Customer-0672,Home Office,Shiraz,South,25-34,2025-04-05
+673,Customer-0673,Consumer,Tehran,Central,25-34,2023-06-22
+674,Customer-0674,Consumer,Mashhad,Northeast,45-54,2023-04-22
+675,Customer-0675,Corporate,Tehran,Central,45-54,2024-03-27
+676,Customer-0676,Corporate,Ahvaz,Southwest,55+,2023-11-30
+677,Customer-0677,Consumer,Isfahan,Central,25-34,2025-04-02
+678,Customer-0678,Corporate,Tehran,Central,55+,2024-01-14
+679,Customer-0679,Consumer,Mashhad,Northeast,35-44,2023-12-25
+680,Customer-0680,Consumer,Tehran,Central,35-44,2022-05-27
+681,Customer-0681,Home Office,Shiraz,South,25-34,2022-01-31
+682,Customer-0682,Corporate,Mashhad,Northeast,35-44,2023-07-12
+683,Customer-0683,Home Office,Isfahan,Central,25-34,2025-10-29
+684,Customer-0684,Consumer,Karaj,Central,55+,2025-07-08
+685,Customer-0685,Consumer,Karaj,Central,55+,2024-05-30
+686,Customer-0686,Consumer,Isfahan,Central,35-44,2024-06-02
+687,Customer-0687,Student,Tehran,Central,35-44,2023-07-03
+688,Customer-0688,Consumer,Mashhad,Northeast,35-44,2022-09-06
+689,Customer-0689,Consumer,Tehran,Central,25-34,2022-01-12
+690,Customer-0690,Consumer,Isfahan,Central,55+,2023-04-20
+691,Customer-0691,Home Office,Isfahan,Central,45-54,2023-03-20
+692,Customer-0692,Consumer,Tehran,Central,35-44,2022-09-26
+693,Customer-0693,Consumer,Tehran,Central,25-34,2022-12-29
+694,Customer-0694,Corporate,Ahvaz,Southwest,25-34,2022-02-04
+695,Customer-0695,Consumer,Tabriz,Northwest,25-34,2024-05-01
+696,Customer-0696,Consumer,Mashhad,Northeast,35-44,2025-07-22
+697,Customer-0697,Consumer,Shiraz,South,45-54,2024-08-25
+698,Customer-0698,Corporate,Karaj,Central,25-34,2023-09-20
+699,Customer-0699,Home Office,Tehran,Central,18-24,2023-08-12
+700,Customer-0700,Consumer,Mashhad,Northeast,45-54,2023-03-07
+701,Customer-0701,Corporate,Isfahan,Central,18-24,2022-07-19
+702,Customer-0702,Home Office,Tabriz,Northwest,55+,2024-04-17
+703,Customer-0703,Home Office,Shiraz,South,25-34,2024-03-04
+704,Customer-0704,Consumer,Mashhad,Northeast,35-44,2022-01-11
+705,Customer-0705,Consumer,Tabriz,Northwest,25-34,2023-08-05
+706,Customer-0706,Corporate,Shiraz,South,35-44,2023-01-25
+707,Customer-0707,Consumer,Isfahan,Central,18-24,2022-08-27
+708,Customer-0708,Consumer,Isfahan,Central,35-44,2024-09-11
+709,Customer-0709,Student,Tehran,Central,18-24,2024-01-07
+710,Customer-0710,Corporate,Mashhad,Northeast,45-54,2024-06-06
+711,Customer-0711,Consumer,Ahvaz,Southwest,18-24,2024-09-25
+712,Customer-0712,Consumer,Tabriz,Northwest,35-44,2025-10-06
+713,Customer-0713,Consumer,Mashhad,Northeast,25-34,2025-01-28
+714,Customer-0714,Consumer,Tehran,Central,35-44,2024-05-18
+715,Customer-0715,Consumer,Karaj,Central,35-44,2025-05-15
+716,Customer-0716,Corporate,Mashhad,Northeast,45-54,2023-10-31
+717,Customer-0717,Consumer,Mashhad,Northeast,25-34,2025-10-10
+718,Customer-0718,Consumer,Isfahan,Central,18-24,2024-12-02
+719,Customer-0719,Consumer,Tehran,Central,25-34,2024-06-30
+720,Customer-0720,Corporate,Mashhad,Northeast,45-54,2025-06-18
+721,Customer-0721,Consumer,Tabriz,Northwest,18-24,2023-12-23
+722,Customer-0722,Home Office,Tehran,Central,45-54,2024-10-05
+723,Customer-0723,Consumer,Isfahan,Central,18-24,2023-02-03
+724,Customer-0724,Home Office,Ahvaz,Southwest,35-44,2025-09-10
+725,Customer-0725,Student,Tabriz,Northwest,25-34,2024-05-22
+726,Customer-0726,Corporate,Karaj,Central,35-44,2024-12-30
+727,Customer-0727,Consumer,Shiraz,South,18-24,2023-10-08
+728,Customer-0728,Consumer,Tehran,Central,45-54,2025-04-28
+729,Customer-0729,Home Office,Tehran,Central,25-34,2022-04-14
+730,Customer-0730,Consumer,Mashhad,Northeast,55+,2022-06-09
+731,Customer-0731,Consumer,Mashhad,Northeast,55+,2023-12-11
+732,Customer-0732,Consumer,Tabriz,Northwest,45-54,2024-10-22
+733,Customer-0733,Home Office,Tehran,Central,55+,2025-02-06
+734,Customer-0734,Home Office,Tehran,Central,18-24,2023-09-09
+735,Customer-0735,Student,Tehran,Central,25-34,2024-06-28
+736,Customer-0736,Student,Tehran,Central,25-34,2024-02-14
+737,Customer-0737,Corporate,Shiraz,South,18-24,2025-09-08
+738,Customer-0738,Home Office,Shiraz,South,35-44,2024-07-04
+739,Customer-0739,Consumer,Tabriz,Northwest,35-44,2023-08-07
+740,Customer-0740,Home Office,Shiraz,South,25-34,2025-09-19
+741,Customer-0741,Consumer,Tabriz,Northwest,25-34,2022-05-31
+742,Customer-0742,Consumer,Tehran,Central,18-24,2025-10-10
+743,Customer-0743,Consumer,Tehran,Central,35-44,2022-08-04
+744,Customer-0744,Consumer,Tehran,Central,25-34,2023-02-08
+745,Customer-0745,Corporate,Tabriz,Northwest,25-34,2025-02-24
+746,Customer-0746,Consumer,Tehran,Central,25-34,2024-10-24
+747,Customer-0747,Student,Tabriz,Northwest,45-54,2025-09-20
+748,Customer-0748,Corporate,Karaj,Central,18-24,2024-11-15
+749,Customer-0749,Consumer,Tehran,Central,25-34,2024-06-10
+750,Customer-0750,Consumer,Isfahan,Central,25-34,2023-05-01
+751,Customer-0751,Consumer,Tehran,Central,18-24,2022-01-07
+752,Customer-0752,Consumer,Tehran,Central,35-44,2022-06-23
+753,Customer-0753,Consumer,Isfahan,Central,18-24,2023-02-21
+754,Customer-0754,Student,Tehran,Central,25-34,2022-02-27
+755,Customer-0755,Home Office,Shiraz,South,25-34,2023-12-13
+756,Customer-0756,Home Office,Tehran,Central,45-54,2024-12-24
+757,Customer-0757,Consumer,Karaj,Central,25-34,2025-09-10
+758,Customer-0758,Consumer,Karaj,Central,25-34,2023-11-17
+759,Customer-0759,Student,Karaj,Central,25-34,2025-05-10
+760,Customer-0760,Consumer,Shiraz,South,35-44,2025-10-11
+761,Customer-0761,Consumer,Tehran,Central,45-54,2025-04-18
+762,Customer-0762,Consumer,Tehran,Central,35-44,2023-10-13
+763,Customer-0763,Consumer,Isfahan,Central,35-44,2023-04-01
+764,Customer-0764,Student,Isfahan,Central,25-34,2025-10-01
+765,Customer-0765,Consumer,Shiraz,South,25-34,2022-12-05
+766,Customer-0766,Home Office,Shiraz,South,45-54,2023-07-31
+767,Customer-0767,Consumer,Tehran,Central,35-44,2022-04-14
+768,Customer-0768,Corporate,Tehran,Central,35-44,2025-01-16
+769,Customer-0769,Consumer,Mashhad,Northeast,55+,2024-06-28
+770,Customer-0770,Consumer,Isfahan,Central,25-34,2022-04-29
+771,Customer-0771,Corporate,Ahvaz,Southwest,35-44,2022-11-07
+772,Customer-0772,Consumer,Mashhad,Northeast,45-54,2024-02-17
+773,Customer-0773,Corporate,Isfahan,Central,18-24,2024-01-27
+774,Customer-0774,Corporate,Mashhad,Northeast,25-34,2025-01-27
+775,Customer-0775,Consumer,Shiraz,South,55+,2023-01-08
+776,Customer-0776,Consumer,Shiraz,South,35-44,2025-07-18
+777,Customer-0777,Consumer,Karaj,Central,18-24,2023-09-15
+778,Customer-0778,Consumer,Tehran,Central,25-34,2025-02-25
+779,Customer-0779,Corporate,Isfahan,Central,25-34,2022-11-30
+780,Customer-0780,Home Office,Tehran,Central,35-44,2022-02-21
+781,Customer-0781,Consumer,Isfahan,Central,18-24,2022-03-19
+782,Customer-0782,Consumer,Tabriz,Northwest,55+,2023-06-06
+783,Customer-0783,Student,Tabriz,Northwest,18-24,2025-08-27
+784,Customer-0784,Consumer,Tehran,Central,25-34,2022-03-10
+785,Customer-0785,Consumer,Isfahan,Central,25-34,2023-06-01
+786,Customer-0786,Consumer,Shiraz,South,25-34,2022-06-02
+787,Customer-0787,Consumer,Mashhad,Northeast,45-54,2025-07-28
+788,Customer-0788,Corporate,Shiraz,South,18-24,2024-08-03
+789,Customer-0789,Consumer,Karaj,Central,18-24,2024-12-03
+790,Customer-0790,Corporate,Tehran,Central,55+,2024-09-25
+791,Customer-0791,Consumer,Tehran,Central,25-34,2024-07-08
+792,Customer-0792,Consumer,Shiraz,South,18-24,2024-12-19
+793,Customer-0793,Consumer,Shiraz,South,35-44,2022-01-12
+794,Customer-0794,Corporate,Tehran,Central,25-34,2025-04-26
+795,Customer-0795,Home Office,Mashhad,Northeast,18-24,2024-11-01
+796,Customer-0796,Home Office,Tabriz,Northwest,25-34,2024-11-01
+797,Customer-0797,Consumer,Tehran,Central,25-34,2023-07-05
+798,Customer-0798,Consumer,Ahvaz,Southwest,35-44,2025-01-26
+799,Customer-0799,Corporate,Isfahan,Central,35-44,2023-06-19
+800,Customer-0800,Home Office,Tehran,Central,35-44,2022-03-10
+801,Customer-0801,Corporate,Mashhad,Northeast,25-34,2025-06-24
+802,Customer-0802,Consumer,Shiraz,South,18-24,2022-11-25
+803,Customer-0803,Consumer,Tabriz,Northwest,25-34,2022-05-23
+804,Customer-0804,Consumer,Shiraz,South,25-34,2024-05-20
+805,Customer-0805,Consumer,Tabriz,Northwest,25-34,2022-11-24
+806,Customer-0806,Corporate,Shiraz,South,35-44,2025-04-16
+807,Customer-0807,Corporate,Karaj,Central,25-34,2023-09-14
+808,Customer-0808,Consumer,Tabriz,Northwest,25-34,2022-01-07
+809,Customer-0809,Consumer,Tabriz,Northwest,18-24,2025-08-25
+810,Customer-0810,Home Office,Tabriz,Northwest,55+,2023-12-22
+811,Customer-0811,Consumer,Isfahan,Central,35-44,2023-01-04
+812,Customer-0812,Home Office,Tehran,Central,25-34,2024-08-06
+813,Customer-0813,Consumer,Tabriz,Northwest,35-44,2024-01-13
+814,Customer-0814,Consumer,Tehran,Central,35-44,2022-02-11
+815,Customer-0815,Consumer,Tehran,Central,35-44,2024-11-29
+816,Customer-0816,Consumer,Mashhad,Northeast,18-24,2023-07-16
+817,Customer-0817,Home Office,Tabriz,Northwest,45-54,2024-09-06
+818,Customer-0818,Home Office,Tehran,Central,18-24,2025-06-07
+819,Customer-0819,Consumer,Shiraz,South,55+,2024-05-04
+820,Customer-0820,Home Office,Tabriz,Northwest,35-44,2024-07-29
+821,Customer-0821,Student,Tehran,Central,25-34,2022-12-23
+822,Customer-0822,Home Office,Tehran,Central,25-34,2022-11-29
+823,Customer-0823,Home Office,Karaj,Central,25-34,2023-08-05
+824,Customer-0824,Corporate,Mashhad,Northeast,25-34,2025-04-08
+825,Customer-0825,Corporate,Shiraz,South,18-24,2024-01-04
+826,Customer-0826,Consumer,Tabriz,Northwest,25-34,2023-05-03
+827,Customer-0827,Consumer,Tabriz,Northwest,25-34,2024-12-27
+828,Customer-0828,Consumer,Isfahan,Central,35-44,2025-04-09
+829,Customer-0829,Consumer,Tehran,Central,45-54,2025-06-17
+830,Customer-0830,Corporate,Karaj,Central,18-24,2023-02-23
+831,Customer-0831,Home Office,Karaj,Central,45-54,2024-09-20
+832,Customer-0832,Home Office,Karaj,Central,18-24,2024-04-06
+833,Customer-0833,Consumer,Ahvaz,Southwest,35-44,2023-09-21
+834,Customer-0834,Home Office,Mashhad,Northeast,35-44,2023-07-10
+835,Customer-0835,Corporate,Isfahan,Central,25-34,2022-06-10
+836,Customer-0836,Consumer,Tehran,Central,35-44,2023-01-20
+837,Customer-0837,Consumer,Ahvaz,Southwest,25-34,2024-02-09
+838,Customer-0838,Student,Tehran,Central,25-34,2025-05-26
+839,Customer-0839,Consumer,Karaj,Central,18-24,2025-04-27
+840,Customer-0840,Home Office,Mashhad,Northeast,35-44,2022-09-20
+841,Customer-0841,Corporate,Tehran,Central,25-34,2024-08-09
+842,Customer-0842,Consumer,Tabriz,Northwest,25-34,2022-04-29
+843,Customer-0843,Consumer,Tehran,Central,25-34,2024-08-03
+844,Customer-0844,Consumer,Mashhad,Northeast,35-44,2023-04-24
+845,Customer-0845,Consumer,Isfahan,Central,25-34,2023-09-22
+846,Customer-0846,Consumer,Shiraz,South,18-24,2024-10-01
+847,Customer-0847,Consumer,Mashhad,Northeast,18-24,2023-08-18
+848,Customer-0848,Consumer,Mashhad,Northeast,18-24,2025-02-04
+849,Customer-0849,Consumer,Karaj,Central,35-44,2024-01-18
+850,Customer-0850,Corporate,Tabriz,Northwest,18-24,2025-10-30
+851,Customer-0851,Consumer,Ahvaz,Southwest,35-44,2024-06-12
+852,Customer-0852,Consumer,Tehran,Central,45-54,2023-02-19
+853,Customer-0853,Consumer,Tehran,Central,25-34,2024-12-21
+854,Customer-0854,Consumer,Shiraz,South,35-44,2023-07-26
+855,Customer-0855,Consumer,Shiraz,South,25-34,2024-01-18
+856,Customer-0856,Consumer,Tabriz,Northwest,35-44,2022-07-11
+857,Customer-0857,Corporate,Tabriz,Northwest,45-54,2022-06-17
+858,Customer-0858,Consumer,Karaj,Central,18-24,2024-03-15
+859,Customer-0859,Consumer,Tabriz,Northwest,35-44,2022-09-19
+860,Customer-0860,Consumer,Tabriz,Northwest,45-54,2025-10-28
+861,Customer-0861,Home Office,Tabriz,Northwest,35-44,2025-04-12
+862,Customer-0862,Student,Tabriz,Northwest,18-24,2024-09-08
+863,Customer-0863,Consumer,Isfahan,Central,35-44,2024-10-25
+864,Customer-0864,Corporate,Tehran,Central,35-44,2024-04-13
+865,Customer-0865,Consumer,Tabriz,Northwest,35-44,2022-03-26
+866,Customer-0866,Consumer,Mashhad,Northeast,18-24,2023-07-04
+867,Customer-0867,Corporate,Mashhad,Northeast,25-34,2023-11-26
+868,Customer-0868,Consumer,Karaj,Central,18-24,2025-07-05
+869,Customer-0869,Consumer,Tehran,Central,35-44,2022-11-04
+870,Customer-0870,Corporate,Shiraz,South,35-44,2023-11-27
+871,Customer-0871,Home Office,Shiraz,South,35-44,2023-04-27
+872,Customer-0872,Consumer,Tehran,Central,25-34,2022-07-08
+873,Customer-0873,Consumer,Mashhad,Northeast,18-24,2022-05-25
+874,Customer-0874,Student,Ahvaz,Southwest,25-34,2023-05-27
+875,Customer-0875,Consumer,Tabriz,Northwest,35-44,2022-04-26
+876,Customer-0876,Student,Isfahan,Central,55+,2022-04-05
+877,Customer-0877,Consumer,Ahvaz,Southwest,45-54,2023-05-07
+878,Customer-0878,Consumer,Isfahan,Central,35-44,2022-10-10
+879,Customer-0879,Student,Mashhad,Northeast,35-44,2024-02-16
+880,Customer-0880,Consumer,Tabriz,Northwest,25-34,2022-01-25
+881,Customer-0881,Consumer,Tabriz,Northwest,45-54,2023-02-27
+882,Customer-0882,Corporate,Isfahan,Central,25-34,2023-09-27
+883,Customer-0883,Corporate,Tehran,Central,18-24,2025-09-10
+884,Customer-0884,Corporate,Isfahan,Central,25-34,2024-06-07
+885,Customer-0885,Consumer,Tehran,Central,25-34,2025-05-18
+886,Customer-0886,Consumer,Mashhad,Northeast,25-34,2023-04-26
+887,Customer-0887,Home Office,Shiraz,South,35-44,2023-09-22
+888,Customer-0888,Corporate,Tabriz,Northwest,35-44,2023-08-12
+889,Customer-0889,Consumer,Mashhad,Northeast,18-24,2025-05-27
+890,Customer-0890,Consumer,Tehran,Central,35-44,2025-09-04
+891,Customer-0891,Home Office,Tehran,Central,35-44,2025-09-09
+892,Customer-0892,Corporate,Tabriz,Northwest,35-44,2024-11-18
+893,Customer-0893,Student,Tehran,Central,35-44,2023-12-06
+894,Customer-0894,Corporate,Mashhad,Northeast,18-24,2024-01-28
+895,Customer-0895,Home Office,Tabriz,Northwest,25-34,2025-10-04
+896,Customer-0896,Home Office,Ahvaz,Southwest,18-24,2023-02-03
+897,Customer-0897,Consumer,Mashhad,Northeast,18-24,2023-05-01
+898,Customer-0898,Corporate,Shiraz,South,18-24,2025-06-09
+899,Customer-0899,Consumer,Tehran,Central,25-34,2023-06-25
+900,Customer-0900,Consumer,Isfahan,Central,25-34,2022-11-26
+901,Customer-0901,Corporate,Tabriz,Northwest,35-44,2024-02-24
+902,Customer-0902,Consumer,Tehran,Central,18-24,2023-04-01
+903,Customer-0903,Consumer,Ahvaz,Southwest,25-34,2025-06-01
+904,Customer-0904,Consumer,Tehran,Central,55+,2025-06-26
+905,Customer-0905,Corporate,Mashhad,Northeast,45-54,2023-03-05
+906,Customer-0906,Consumer,Mashhad,Northeast,25-34,2024-01-12
+907,Customer-0907,Corporate,Tehran,Central,25-34,2025-10-09
+908,Customer-0908,Consumer,Tabriz,Northwest,25-34,2024-11-05
+909,Customer-0909,Consumer,Ahvaz,Southwest,45-54,2022-10-29
+910,Customer-0910,Student,Karaj,Central,18-24,2024-04-07
+911,Customer-0911,Consumer,Isfahan,Central,45-54,2024-05-17
+912,Customer-0912,Corporate,Tehran,Central,18-24,2024-07-03
+913,Customer-0913,Corporate,Tehran,Central,25-34,2022-02-05
+914,Customer-0914,Consumer,Shiraz,South,35-44,2023-02-24
+915,Customer-0915,Home Office,Isfahan,Central,25-34,2025-04-11
+916,Customer-0916,Home Office,Ahvaz,Southwest,25-34,2022-12-04
+917,Customer-0917,Consumer,Tabriz,Northwest,25-34,2023-02-24
+918,Customer-0918,Home Office,Tehran,Central,45-54,2023-03-28
+919,Customer-0919,Consumer,Karaj,Central,35-44,2022-09-06
+920,Customer-0920,Corporate,Mashhad,Northeast,18-24,2022-08-06
+921,Customer-0921,Consumer,Isfahan,Central,25-34,2023-05-01
+922,Customer-0922,Student,Tabriz,Northwest,35-44,2025-05-09
+923,Customer-0923,Student,Tabriz,Northwest,45-54,2022-01-03
+924,Customer-0924,Corporate,Isfahan,Central,25-34,2023-02-01
+925,Customer-0925,Consumer,Karaj,Central,18-24,2022-03-26
+926,Customer-0926,Home Office,Tabriz,Northwest,18-24,2024-02-26
+927,Customer-0927,Consumer,Isfahan,Central,55+,2022-12-17
+928,Customer-0928,Consumer,Tehran,Central,25-34,2025-01-13
+929,Customer-0929,Corporate,Mashhad,Northeast,35-44,2024-03-30
+930,Customer-0930,Consumer,Tehran,Central,18-24,2025-01-02
+931,Customer-0931,Home Office,Tehran,Central,35-44,2024-06-07
+932,Customer-0932,Consumer,Tabriz,Northwest,25-34,2023-09-06
+933,Customer-0933,Consumer,Tehran,Central,55+,2025-04-20
+934,Customer-0934,Consumer,Tehran,Central,25-34,2023-10-29
+935,Customer-0935,Consumer,Tabriz,Northwest,35-44,2025-08-22
+936,Customer-0936,Corporate,Mashhad,Northeast,18-24,2025-10-24
+937,Customer-0937,Consumer,Mashhad,Northeast,18-24,2024-04-04
+938,Customer-0938,Consumer,Tehran,Central,25-34,2024-08-02
+939,Customer-0939,Consumer,Shiraz,South,55+,2022-12-24
+940,Customer-0940,Consumer,Tabriz,Northwest,25-34,2025-02-14
+941,Customer-0941,Consumer,Mashhad,Northeast,25-34,2024-07-29
+942,Customer-0942,Consumer,Mashhad,Northeast,18-24,2025-06-17
+943,Customer-0943,Student,Mashhad,Northeast,18-24,2023-01-09
+944,Customer-0944,Consumer,Mashhad,Northeast,35-44,2025-01-07
+945,Customer-0945,Corporate,Shiraz,South,25-34,2023-10-21
+946,Customer-0946,Consumer,Mashhad,Northeast,18-24,2022-09-17
+947,Customer-0947,Consumer,Ahvaz,Southwest,18-24,2022-08-28
+948,Customer-0948,Home Office,Ahvaz,Southwest,25-34,2024-02-27
+949,Customer-0949,Consumer,Tabriz,Northwest,18-24,2023-03-24
+950,Customer-0950,Home Office,Isfahan,Central,25-34,2022-05-23
+951,Customer-0951,Corporate,Tabriz,Northwest,18-24,2023-08-22
+952,Customer-0952,Consumer,Tehran,Central,25-34,2024-07-03
+953,Customer-0953,Consumer,Ahvaz,Southwest,35-44,2023-03-23
+954,Customer-0954,Consumer,Tehran,Central,25-34,2025-08-30
+955,Customer-0955,Consumer,Isfahan,Central,25-34,2024-12-27
+956,Customer-0956,Consumer,Tabriz,Northwest,45-54,2023-12-19
+957,Customer-0957,Corporate,Isfahan,Central,45-54,2025-08-01
+958,Customer-0958,Student,Mashhad,Northeast,45-54,2023-08-30
+959,Customer-0959,Consumer,Tehran,Central,25-34,2022-07-15
+960,Customer-0960,Consumer,Ahvaz,Southwest,25-34,2022-02-20
+961,Customer-0961,Consumer,Tehran,Central,25-34,2025-08-06
+962,Customer-0962,Home Office,Ahvaz,Southwest,18-24,2025-09-05
+963,Customer-0963,Consumer,Karaj,Central,35-44,2024-10-31
+964,Customer-0964,Student,Karaj,Central,18-24,2022-05-25
+965,Customer-0965,Consumer,Shiraz,South,45-54,2023-02-16
+966,Customer-0966,Consumer,Ahvaz,Southwest,55+,2022-02-27
+967,Customer-0967,Home Office,Tehran,Central,45-54,2022-03-13
+968,Customer-0968,Home Office,Tehran,Central,45-54,2022-12-11
+969,Customer-0969,Corporate,Tehran,Central,45-54,2024-03-11
+970,Customer-0970,Student,Shiraz,South,18-24,2022-04-02
+971,Customer-0971,Student,Shiraz,South,35-44,2025-10-10
+972,Customer-0972,Consumer,Isfahan,Central,55+,2023-09-30
+973,Customer-0973,Consumer,Ahvaz,Southwest,25-34,2023-01-05
+974,Customer-0974,Consumer,Isfahan,Central,25-34,2023-12-24
+975,Customer-0975,Consumer,Tehran,Central,18-24,2025-01-11
+976,Customer-0976,Consumer,Ahvaz,Southwest,18-24,2023-03-14
+977,Customer-0977,Student,Shiraz,South,45-54,2022-03-08
+978,Customer-0978,Consumer,Tehran,Central,35-44,2022-03-13
+979,Customer-0979,Home Office,Ahvaz,Southwest,45-54,2025-04-07
+980,Customer-0980,Student,Ahvaz,Southwest,25-34,2022-06-06
+981,Customer-0981,Consumer,Karaj,Central,18-24,2024-06-08
+982,Customer-0982,Consumer,Tehran,Central,18-24,2023-06-23
+983,Customer-0983,Home Office,Karaj,Central,55+,2024-12-24
+984,Customer-0984,Consumer,Shiraz,South,55+,2022-03-26
+985,Customer-0985,Student,Shiraz,South,45-54,2025-06-10
+986,Customer-0986,Corporate,Tehran,Central,18-24,2024-09-04
+987,Customer-0987,Corporate,Tehran,Central,18-24,2023-09-21
+988,Customer-0988,Student,Mashhad,Northeast,55+,2022-10-17
+989,Customer-0989,Student,Tehran,Central,55+,2025-09-29
+990,Customer-0990,Corporate,Tabriz,Northwest,55+,2023-02-27
+991,Customer-0991,Consumer,Karaj,Central,35-44,2023-11-18
+992,Customer-0992,Consumer,Ahvaz,Southwest,35-44,2023-07-06
+993,Customer-0993,Student,Tehran,Central,18-24,2022-11-19
+994,Customer-0994,Consumer,Ahvaz,Southwest,35-44,2023-08-07
+995,Customer-0995,Home Office,Shiraz,South,25-34,2022-08-01
+996,Customer-0996,Consumer,Tehran,Central,18-24,2022-01-03
+997,Customer-0997,Consumer,Tehran,Central,18-24,2023-02-10
+998,Customer-0998,Home Office,Tehran,Central,55+,2022-06-06
+999,Customer-0999,Consumer,Ahvaz,Southwest,25-34,2023-08-04
+1000,Customer-1000,Consumer,Isfahan,Central,25-34,2025-04-22
+1001,Customer-1001,Corporate,Ahvaz,Southwest,35-44,2022-08-16
+1002,Customer-1002,Consumer,Tehran,Central,45-54,2022-01-02
+1003,Customer-1003,Consumer,Tehran,Central,55+,2022-06-05
+1004,Customer-1004,Consumer,Tabriz,Northwest,25-34,2023-12-13
+1005,Customer-1005,Consumer,Mashhad,Northeast,45-54,2023-01-20
+1006,Customer-1006,Corporate,Tabriz,Northwest,35-44,2023-11-17
+1007,Customer-1007,Consumer,Isfahan,Central,55+,2022-02-10
+1008,Customer-1008,Home Office,Tehran,Central,18-24,2023-04-12
+1009,Customer-1009,Consumer,Tabriz,Northwest,25-34,2023-07-29
+1010,Customer-1010,Corporate,Shiraz,South,35-44,2023-08-27
+1011,Customer-1011,Consumer,Tehran,Central,25-34,2024-02-11
+1012,Customer-1012,Corporate,Tabriz,Northwest,45-54,2024-12-28
+1013,Customer-1013,Consumer,Tabriz,Northwest,25-34,2023-10-17
+1014,Customer-1014,Corporate,Tehran,Central,35-44,2025-03-23
+1015,Customer-1015,Consumer,Tehran,Central,18-24,2024-01-12
+1016,Customer-1016,Consumer,Tehran,Central,45-54,2022-12-31
+1017,Customer-1017,Consumer,Tehran,Central,25-34,2022-11-17
+1018,Customer-1018,Consumer,Shiraz,South,35-44,2023-03-28
+1019,Customer-1019,Home Office,Tehran,Central,25-34,2024-04-16
+1020,Customer-1020,Consumer,Tehran,Central,25-34,2022-12-06
+1021,Customer-1021,Consumer,Tehran,Central,18-24,2025-07-03
+1022,Customer-1022,Corporate,Mashhad,Northeast,18-24,2023-11-03
+1023,Customer-1023,Consumer,Tehran,Central,55+,2025-04-23
+1024,Customer-1024,Corporate,Isfahan,Central,45-54,2024-08-14
+1025,Customer-1025,Consumer,Mashhad,Northeast,35-44,2023-04-12
+1026,Customer-1026,Consumer,Ahvaz,Southwest,45-54,2022-11-16
+1027,Customer-1027,Consumer,Isfahan,Central,45-54,2024-11-07
+1028,Customer-1028,Consumer,Shiraz,South,45-54,2023-04-09
+1029,Customer-1029,Corporate,Mashhad,Northeast,35-44,2022-12-12
+1030,Customer-1030,Home Office,Tabriz,Northwest,18-24,2025-07-26
+1031,Customer-1031,Student,Karaj,Central,45-54,2023-11-07
+1032,Customer-1032,Consumer,Tabriz,Northwest,55+,2022-03-09
+1033,Customer-1033,Student,Tehran,Central,35-44,2023-11-24
+1034,Customer-1034,Consumer,Mashhad,Northeast,45-54,2023-10-08
+1035,Customer-1035,Consumer,Ahvaz,Southwest,25-34,2025-04-24
+1036,Customer-1036,Consumer,Tehran,Central,25-34,2024-09-23
+1037,Customer-1037,Home Office,Tehran,Central,45-54,2022-09-25
+1038,Customer-1038,Consumer,Shiraz,South,25-34,2022-07-30
+1039,Customer-1039,Consumer,Tehran,Central,35-44,2024-04-25
+1040,Customer-1040,Student,Mashhad,Northeast,55+,2022-03-08
+1041,Customer-1041,Consumer,Isfahan,Central,25-34,2023-03-23
+1042,Customer-1042,Consumer,Isfahan,Central,25-34,2022-07-13
+1043,Customer-1043,Consumer,Tehran,Central,35-44,2022-01-29
+1044,Customer-1044,Consumer,Tabriz,Northwest,18-24,2025-07-10
+1045,Customer-1045,Corporate,Shiraz,South,18-24,2022-05-06
+1046,Customer-1046,Consumer,Ahvaz,Southwest,25-34,2022-01-13
+1047,Customer-1047,Student,Mashhad,Northeast,45-54,2025-07-30
+1048,Customer-1048,Home Office,Tabriz,Northwest,25-34,2022-09-21
+1049,Customer-1049,Consumer,Tehran,Central,35-44,2025-02-17
+1050,Customer-1050,Home Office,Tabriz,Northwest,18-24,2022-02-13
+1051,Customer-1051,Consumer,Karaj,Central,45-54,2022-08-03
+1052,Customer-1052,Consumer,Tehran,Central,35-44,2022-06-04
+1053,Customer-1053,Consumer,Tehran,Central,45-54,2024-09-15
+1054,Customer-1054,Home Office,Mashhad,Northeast,45-54,2024-05-18
+1055,Customer-1055,Consumer,Mashhad,Northeast,18-24,2023-10-28
+1056,Customer-1056,Consumer,Tehran,Central,18-24,2022-12-05
+1057,Customer-1057,Home Office,Mashhad,Northeast,18-24,2022-05-05
+1058,Customer-1058,Home Office,Tehran,Central,45-54,2024-03-07
+1059,Customer-1059,Consumer,Tehran,Central,45-54,2022-11-20
+1060,Customer-1060,Consumer,Shiraz,South,45-54,2024-04-06
+1061,Customer-1061,Corporate,Isfahan,Central,18-24,2024-08-20
+1062,Customer-1062,Consumer,Tabriz,Northwest,35-44,2025-04-04
+1063,Customer-1063,Home Office,Tehran,Central,35-44,2023-11-23
+1064,Customer-1064,Consumer,Tehran,Central,45-54,2022-01-07
+1065,Customer-1065,Corporate,Mashhad,Northeast,25-34,2023-01-28
+1066,Customer-1066,Consumer,Tehran,Central,35-44,2025-04-09
+1067,Customer-1067,Home Office,Karaj,Central,35-44,2024-01-17
+1068,Customer-1068,Consumer,Shiraz,South,25-34,2024-05-16
+1069,Customer-1069,Home Office,Tabriz,Northwest,35-44,2023-10-03
+1070,Customer-1070,Student,Tabriz,Northwest,35-44,2022-08-16
+1071,Customer-1071,Consumer,Shiraz,South,25-34,2025-06-09
+1072,Customer-1072,Consumer,Mashhad,Northeast,55+,2024-12-18
+1073,Customer-1073,Consumer,Shiraz,South,25-34,2025-10-25
+1074,Customer-1074,Consumer,Tehran,Central,25-34,2025-04-12
+1075,Customer-1075,Home Office,Shiraz,South,25-34,2023-02-12
+1076,Customer-1076,Consumer,Tabriz,Northwest,35-44,2022-12-22
+1077,Customer-1077,Consumer,Mashhad,Northeast,35-44,2022-12-14
+1078,Customer-1078,Consumer,Shiraz,South,18-24,2025-07-10
+1079,Customer-1079,Student,Tabriz,Northwest,35-44,2024-02-19
+1080,Customer-1080,Consumer,Ahvaz,Southwest,35-44,2023-09-29
+1081,Customer-1081,Consumer,Ahvaz,Southwest,18-24,2025-09-17
+1082,Customer-1082,Home Office,Mashhad,Northeast,45-54,2024-04-24
+1083,Customer-1083,Corporate,Mashhad,Northeast,35-44,2025-06-27
+1084,Customer-1084,Corporate,Shiraz,South,35-44,2025-10-10
+1085,Customer-1085,Consumer,Karaj,Central,25-34,2022-04-22
+1086,Customer-1086,Consumer,Tehran,Central,35-44,2023-05-22
+1087,Customer-1087,Consumer,Isfahan,Central,35-44,2024-10-24
+1088,Customer-1088,Consumer,Tehran,Central,45-54,2025-02-12
+1089,Customer-1089,Corporate,Ahvaz,Southwest,25-34,2022-07-27
+1090,Customer-1090,Home Office,Mashhad,Northeast,45-54,2023-03-22
+1091,Customer-1091,Consumer,Tehran,Central,18-24,2024-02-07
+1092,Customer-1092,Home Office,Tehran,Central,35-44,2025-01-23
+1093,Customer-1093,Corporate,Tehran,Central,25-34,2022-06-08
+1094,Customer-1094,Consumer,Tabriz,Northwest,35-44,2024-04-21
+1095,Customer-1095,Home Office,Tehran,Central,25-34,2023-02-20
+1096,Customer-1096,Consumer,Tehran,Central,45-54,2022-10-30
+1097,Customer-1097,Home Office,Isfahan,Central,35-44,2023-12-23
+1098,Customer-1098,Consumer,Karaj,Central,45-54,2023-08-03
+1099,Customer-1099,Home Office,Isfahan,Central,25-34,2024-06-08
+1100,Customer-1100,Consumer,Tehran,Central,45-54,2023-03-21
+1101,Customer-1101,Consumer,Tabriz,Northwest,25-34,2025-02-26
+1102,Customer-1102,Student,Isfahan,Central,25-34,2022-04-20
+1103,Customer-1103,Corporate,Tehran,Central,35-44,2025-04-21
+1104,Customer-1104,Corporate,Isfahan,Central,18-24,2022-02-11
+1105,Customer-1105,Consumer,Shiraz,South,25-34,2024-10-27
+1106,Customer-1106,Consumer,Mashhad,Northeast,35-44,2023-05-01
+1107,Customer-1107,Home Office,Isfahan,Central,18-24,2023-06-21
+1108,Customer-1108,Corporate,Shiraz,South,25-34,2022-01-27
+1109,Customer-1109,Consumer,Karaj,Central,18-24,2024-09-09
+1110,Customer-1110,Consumer,Tehran,Central,18-24,2022-08-20
+1111,Customer-1111,Home Office,Tehran,Central,25-34,2024-07-11
+1112,Customer-1112,Corporate,Shiraz,South,25-34,2024-10-12
+1113,Customer-1113,Consumer,Shiraz,South,18-24,2025-03-29
+1114,Customer-1114,Corporate,Tehran,Central,18-24,2024-09-18
+1115,Customer-1115,Consumer,Mashhad,Northeast,25-34,2023-02-27
+1116,Customer-1116,Corporate,Mashhad,Northeast,25-34,2024-10-31
+1117,Customer-1117,Student,Ahvaz,Southwest,25-34,2025-03-02
+1118,Customer-1118,Consumer,Ahvaz,Southwest,25-34,2023-03-21
+1119,Customer-1119,Student,Karaj,Central,25-34,2022-06-23
+1120,Customer-1120,Corporate,Tehran,Central,18-24,2025-05-31
+1121,Customer-1121,Corporate,Mashhad,Northeast,18-24,2022-07-27
+1122,Customer-1122,Corporate,Tehran,Central,18-24,2024-04-11
+1123,Customer-1123,Consumer,Ahvaz,Southwest,35-44,2022-11-27
+1124,Customer-1124,Student,Tabriz,Northwest,35-44,2022-06-26
+1125,Customer-1125,Consumer,Shiraz,South,35-44,2024-12-22
+1126,Customer-1126,Consumer,Tehran,Central,35-44,2022-07-21
+1127,Customer-1127,Consumer,Isfahan,Central,35-44,2024-07-27
+1128,Customer-1128,Consumer,Shiraz,South,35-44,2024-08-28
+1129,Customer-1129,Consumer,Shiraz,South,35-44,2022-03-26
+1130,Customer-1130,Home Office,Tabriz,Northwest,18-24,2022-08-31
+1131,Customer-1131,Consumer,Shiraz,South,18-24,2025-01-17
+1132,Customer-1132,Consumer,Tabriz,Northwest,25-34,2023-12-12
+1133,Customer-1133,Consumer,Tehran,Central,25-34,2022-06-19
+1134,Customer-1134,Consumer,Shiraz,South,18-24,2025-10-20
+1135,Customer-1135,Consumer,Isfahan,Central,55+,2023-01-06
+1136,Customer-1136,Consumer,Tehran,Central,35-44,2022-01-06
+1137,Customer-1137,Home Office,Ahvaz,Southwest,35-44,2025-07-17
+1138,Customer-1138,Consumer,Tabriz,Northwest,25-34,2022-01-24
+1139,Customer-1139,Consumer,Mashhad,Northeast,25-34,2024-02-14
+1140,Customer-1140,Student,Tehran,Central,25-34,2025-10-22
+1141,Customer-1141,Consumer,Isfahan,Central,18-24,2024-03-19
+1142,Customer-1142,Consumer,Tabriz,Northwest,45-54,2024-03-29
+1143,Customer-1143,Home Office,Tehran,Central,18-24,2023-06-28
+1144,Customer-1144,Consumer,Mashhad,Northeast,45-54,2022-06-27
+1145,Customer-1145,Consumer,Shiraz,South,25-34,2024-03-12
+1146,Customer-1146,Corporate,Tehran,Central,45-54,2025-06-10
+1147,Customer-1147,Home Office,Tabriz,Northwest,25-34,2022-05-08
+1148,Customer-1148,Student,Tehran,Central,25-34,2025-05-17
+1149,Customer-1149,Home Office,Tehran,Central,45-54,2023-08-05
+1150,Customer-1150,Home Office,Shiraz,South,18-24,2024-01-21
+1151,Customer-1151,Consumer,Shiraz,South,55+,2022-08-20
+1152,Customer-1152,Consumer,Tabriz,Northwest,35-44,2024-05-20
+1153,Customer-1153,Corporate,Mashhad,Northeast,25-34,2022-09-13
+1154,Customer-1154,Consumer,Tehran,Central,18-24,2023-01-18
+1155,Customer-1155,Home Office,Shiraz,South,55+,2024-10-07
+1156,Customer-1156,Student,Tabriz,Northwest,18-24,2022-03-12
+1157,Customer-1157,Consumer,Tehran,Central,25-34,2023-09-19
+1158,Customer-1158,Corporate,Tehran,Central,35-44,2024-04-12
+1159,Customer-1159,Corporate,Mashhad,Northeast,35-44,2022-07-04
+1160,Customer-1160,Corporate,Karaj,Central,25-34,2023-02-17
+1161,Customer-1161,Corporate,Isfahan,Central,18-24,2023-04-26
+1162,Customer-1162,Consumer,Shiraz,South,25-34,2024-07-18
+1163,Customer-1163,Consumer,Shiraz,South,45-54,2025-09-29
+1164,Customer-1164,Student,Isfahan,Central,18-24,2025-03-16
+1165,Customer-1165,Consumer,Shiraz,South,45-54,2022-09-23
+1166,Customer-1166,Home Office,Mashhad,Northeast,18-24,2022-01-26
+1167,Customer-1167,Consumer,Isfahan,Central,55+,2022-03-14
+1168,Customer-1168,Consumer,Tabriz,Northwest,35-44,2024-04-13
+1169,Customer-1169,Consumer,Tehran,Central,25-34,2022-08-07
+1170,Customer-1170,Consumer,Mashhad,Northeast,45-54,2022-11-20
+1171,Customer-1171,Consumer,Tehran,Central,25-34,2025-04-01
+1172,Customer-1172,Consumer,Shiraz,South,25-34,2025-05-08
+1173,Customer-1173,Consumer,Isfahan,Central,18-24,2025-03-20
+1174,Customer-1174,Corporate,Shiraz,South,25-34,2022-12-22
+1175,Customer-1175,Consumer,Isfahan,Central,35-44,2024-05-17
+1176,Customer-1176,Consumer,Karaj,Central,18-24,2024-05-05
+1177,Customer-1177,Consumer,Tehran,Central,35-44,2022-09-17
+1178,Customer-1178,Consumer,Shiraz,South,35-44,2024-02-14
+1179,Customer-1179,Consumer,Shiraz,South,35-44,2024-01-06
+1180,Customer-1180,Consumer,Tehran,Central,45-54,2023-07-09
+1181,Customer-1181,Consumer,Karaj,Central,35-44,2024-11-18
+1182,Customer-1182,Consumer,Shiraz,South,18-24,2024-08-06
+1183,Customer-1183,Corporate,Tabriz,Northwest,35-44,2024-01-16
+1184,Customer-1184,Corporate,Tabriz,Northwest,25-34,2024-10-13
+1185,Customer-1185,Consumer,Ahvaz,Southwest,25-34,2024-12-04
+1186,Customer-1186,Corporate,Mashhad,Northeast,18-24,2024-03-04
+1187,Customer-1187,Student,Tehran,Central,45-54,2023-01-10
+1188,Customer-1188,Home Office,Isfahan,Central,25-34,2024-11-27
+1189,Customer-1189,Student,Shiraz,South,18-24,2024-10-01
+1190,Customer-1190,Consumer,Isfahan,Central,18-24,2025-10-08
+1191,Customer-1191,Home Office,Ahvaz,Southwest,25-34,2022-07-29
+1192,Customer-1192,Student,Isfahan,Central,18-24,2023-08-10
+1193,Customer-1193,Home Office,Isfahan,Central,18-24,2025-07-17
+1194,Customer-1194,Corporate,Tehran,Central,45-54,2023-12-22
+1195,Customer-1195,Consumer,Isfahan,Central,55+,2025-08-12
+1196,Customer-1196,Home Office,Ahvaz,Southwest,25-34,2022-01-18
+1197,Customer-1197,Student,Karaj,Central,25-34,2022-02-19
+1198,Customer-1198,Consumer,Tabriz,Northwest,35-44,2025-01-19
+1199,Customer-1199,Consumer,Mashhad,Northeast,35-44,2023-05-17
+1200,Customer-1200,Corporate,Ahvaz,Southwest,55+,2023-12-30
+1201,Customer-1201,Consumer,Shiraz,South,35-44,2023-08-23
+1202,Customer-1202,Consumer,Tehran,Central,35-44,2023-07-26
+1203,Customer-1203,Corporate,Karaj,Central,55+,2025-08-08
+1204,Customer-1204,Corporate,Isfahan,Central,25-34,2022-05-12
+1205,Customer-1205,Consumer,Tabriz,Northwest,25-34,2024-12-17
+1206,Customer-1206,Corporate,Isfahan,Central,25-34,2025-05-30
+1207,Customer-1207,Home Office,Mashhad,Northeast,25-34,2024-07-09
+1208,Customer-1208,Home Office,Mashhad,Northeast,35-44,2023-07-08
+1209,Customer-1209,Consumer,Tabriz,Northwest,35-44,2022-08-13
+1210,Customer-1210,Home Office,Tehran,Central,18-24,2024-08-13
+1211,Customer-1211,Consumer,Tehran,Central,45-54,2023-10-19
+1212,Customer-1212,Consumer,Shiraz,South,35-44,2022-07-29
+1213,Customer-1213,Home Office,Tabriz,Northwest,18-24,2023-05-19
+1214,Customer-1214,Home Office,Ahvaz,Southwest,45-54,2025-09-08
+1215,Customer-1215,Corporate,Mashhad,Northeast,25-34,2023-01-07
+1216,Customer-1216,Home Office,Mashhad,Northeast,25-34,2022-09-07
+1217,Customer-1217,Student,Shiraz,South,25-34,2024-08-12
+1218,Customer-1218,Student,Karaj,Central,25-34,2022-10-07
+1219,Customer-1219,Consumer,Isfahan,Central,25-34,2025-07-11
+1220,Customer-1220,Home Office,Shiraz,South,45-54,2025-04-17
+1221,Customer-1221,Student,Mashhad,Northeast,35-44,2025-10-08
+1222,Customer-1222,Home Office,Shiraz,South,35-44,2025-07-01
+1223,Customer-1223,Home Office,Shiraz,South,55+,2022-12-08
+1224,Customer-1224,Consumer,Tehran,Central,35-44,2022-10-25
+1225,Customer-1225,Consumer,Tehran,Central,25-34,2023-04-25
+1226,Customer-1226,Consumer,Tehran,Central,35-44,2023-10-20
+1227,Customer-1227,Corporate,Tabriz,Northwest,25-34,2025-05-16
+1228,Customer-1228,Corporate,Tehran,Central,18-24,2024-10-23
+1229,Customer-1229,Consumer,Tabriz,Northwest,18-24,2024-06-21
+1230,Customer-1230,Corporate,Ahvaz,Southwest,35-44,2025-05-14
+1231,Customer-1231,Corporate,Isfahan,Central,25-34,2024-06-23
+1232,Customer-1232,Consumer,Mashhad,Northeast,25-34,2023-06-15
+1233,Customer-1233,Consumer,Tehran,Central,25-34,2023-08-02
+1234,Customer-1234,Consumer,Tehran,Central,18-24,2023-12-25
+1235,Customer-1235,Consumer,Tehran,Central,25-34,2022-05-05
+1236,Customer-1236,Consumer,Tehran,Central,35-44,2024-11-04
+1237,Customer-1237,Student,Isfahan,Central,45-54,2024-07-02
+1238,Customer-1238,Consumer,Karaj,Central,35-44,2024-10-20
+1239,Customer-1239,Student,Tehran,Central,35-44,2024-01-18
+1240,Customer-1240,Student,Shiraz,South,35-44,2025-01-01
+1241,Customer-1241,Student,Tehran,Central,55+,2025-08-22
+1242,Customer-1242,Consumer,Tehran,Central,25-34,2024-03-08
+1243,Customer-1243,Home Office,Ahvaz,Southwest,25-34,2023-09-15
+1244,Customer-1244,Consumer,Mashhad,Northeast,18-24,2022-05-27
+1245,Customer-1245,Consumer,Ahvaz,Southwest,25-34,2024-12-26
+1246,Customer-1246,Consumer,Karaj,Central,55+,2025-06-19
+1247,Customer-1247,Consumer,Isfahan,Central,18-24,2024-09-06
+1248,Customer-1248,Home Office,Shiraz,South,45-54,2025-04-26
+1249,Customer-1249,Consumer,Tehran,Central,35-44,2025-04-20
+1250,Customer-1250,Student,Shiraz,South,35-44,2025-01-22
+1251,Customer-1251,Student,Shiraz,South,35-44,2023-12-06
+1252,Customer-1252,Consumer,Tabriz,Northwest,25-34,2022-05-20
+1253,Customer-1253,Consumer,Tabriz,Northwest,45-54,2022-01-05
+1254,Customer-1254,Corporate,Isfahan,Central,25-34,2022-10-14
+1255,Customer-1255,Consumer,Tehran,Central,35-44,2023-08-27
+1256,Customer-1256,Consumer,Tehran,Central,35-44,2024-11-07
+1257,Customer-1257,Corporate,Isfahan,Central,35-44,2023-10-01
+1258,Customer-1258,Corporate,Mashhad,Northeast,35-44,2022-02-02
+1259,Customer-1259,Student,Tabriz,Northwest,18-24,2022-10-22
+1260,Customer-1260,Consumer,Mashhad,Northeast,18-24,2025-10-02
+1261,Customer-1261,Consumer,Mashhad,Northeast,25-34,2025-10-15
+1262,Customer-1262,Consumer,Shiraz,South,35-44,2023-06-13
+1263,Customer-1263,Consumer,Tabriz,Northwest,45-54,2025-01-31
+1264,Customer-1264,Student,Isfahan,Central,18-24,2024-10-04
+1265,Customer-1265,Student,Shiraz,South,45-54,2025-07-27
+1266,Customer-1266,Consumer,Mashhad,Northeast,55+,2025-05-27
+1267,Customer-1267,Corporate,Isfahan,Central,18-24,2024-05-30
+1268,Customer-1268,Corporate,Tabriz,Northwest,35-44,2023-07-07
+1269,Customer-1269,Consumer,Karaj,Central,35-44,2024-05-27
+1270,Customer-1270,Consumer,Ahvaz,Southwest,25-34,2023-03-23
+1271,Customer-1271,Consumer,Shiraz,South,18-24,2023-05-03
+1272,Customer-1272,Home Office,Tehran,Central,25-34,2024-05-02
+1273,Customer-1273,Home Office,Tehran,Central,45-54,2024-03-10
+1274,Customer-1274,Student,Mashhad,Northeast,55+,2024-03-24
+1275,Customer-1275,Consumer,Isfahan,Central,25-34,2023-06-23
+1276,Customer-1276,Consumer,Tabriz,Northwest,35-44,2023-07-27
+1277,Customer-1277,Consumer,Isfahan,Central,18-24,2022-01-15
+1278,Customer-1278,Consumer,Shiraz,South,35-44,2024-04-22
+1279,Customer-1279,Consumer,Ahvaz,Southwest,25-34,2024-03-17
+1280,Customer-1280,Consumer,Shiraz,South,35-44,2025-08-02
+1281,Customer-1281,Consumer,Isfahan,Central,25-34,2023-12-07
+1282,Customer-1282,Consumer,Tehran,Central,25-34,2023-10-17
+1283,Customer-1283,Home Office,Tehran,Central,25-34,2022-04-05
+1284,Customer-1284,Consumer,Mashhad,Northeast,35-44,2022-10-03
+1285,Customer-1285,Consumer,Ahvaz,Southwest,25-34,2023-04-19
+1286,Customer-1286,Corporate,Tehran,Central,18-24,2023-06-13
+1287,Customer-1287,Home Office,Shiraz,South,45-54,2023-05-23
+1288,Customer-1288,Consumer,Tabriz,Northwest,25-34,2023-07-06
+1289,Customer-1289,Consumer,Ahvaz,Southwest,18-24,2024-12-12
+1290,Customer-1290,Consumer,Tabriz,Northwest,18-24,2022-07-03
+1291,Customer-1291,Consumer,Isfahan,Central,35-44,2023-04-11
+1292,Customer-1292,Corporate,Ahvaz,Southwest,35-44,2022-08-17
+1293,Customer-1293,Consumer,Karaj,Central,35-44,2023-03-07
+1294,Customer-1294,Consumer,Tehran,Central,35-44,2024-08-16
+1295,Customer-1295,Consumer,Mashhad,Northeast,25-34,2022-03-07
+1296,Customer-1296,Consumer,Isfahan,Central,25-34,2023-04-21
+1297,Customer-1297,Home Office,Shiraz,South,45-54,2022-02-03
+1298,Customer-1298,Consumer,Shiraz,South,25-34,2025-08-29
+1299,Customer-1299,Consumer,Tehran,Central,55+,2024-10-15
+1300,Customer-1300,Student,Shiraz,South,35-44,2022-12-08
+1301,Customer-1301,Consumer,Isfahan,Central,25-34,2022-10-05
+1302,Customer-1302,Consumer,Isfahan,Central,25-34,2022-05-19
+1303,Customer-1303,Consumer,Tabriz,Northwest,45-54,2023-10-25
+1304,Customer-1304,Consumer,Tehran,Central,25-34,2024-11-20
+1305,Customer-1305,Student,Tabriz,Northwest,25-34,2024-03-28
+1306,Customer-1306,Consumer,Shiraz,South,45-54,2025-05-18
+1307,Customer-1307,Consumer,Mashhad,Northeast,35-44,2023-04-27
+1308,Customer-1308,Corporate,Tehran,Central,25-34,2023-01-25
+1309,Customer-1309,Home Office,Shiraz,South,25-34,2023-11-01
+1310,Customer-1310,Student,Tehran,Central,25-34,2022-10-10
+1311,Customer-1311,Home Office,Tehran,Central,25-34,2025-09-27
+1312,Customer-1312,Corporate,Isfahan,Central,25-34,2022-09-18
+1313,Customer-1313,Consumer,Tabriz,Northwest,18-24,2023-11-02
+1314,Customer-1314,Consumer,Shiraz,South,25-34,2024-01-01
+1315,Customer-1315,Corporate,Tehran,Central,18-24,2022-03-21
+1316,Customer-1316,Home Office,Tehran,Central,35-44,2023-10-18
+1317,Customer-1317,Consumer,Isfahan,Central,25-34,2023-09-29
+1318,Customer-1318,Home Office,Tehran,Central,18-24,2022-12-30
+1319,Customer-1319,Corporate,Tabriz,Northwest,18-24,2022-06-29
+1320,Customer-1320,Consumer,Shiraz,South,35-44,2022-03-05
+1321,Customer-1321,Consumer,Tabriz,Northwest,25-34,2022-01-13
+1322,Customer-1322,Corporate,Karaj,Central,35-44,2023-11-06
+1323,Customer-1323,Corporate,Tabriz,Northwest,35-44,2022-05-06
+1324,Customer-1324,Consumer,Tehran,Central,25-34,2025-09-05
+1325,Customer-1325,Home Office,Karaj,Central,18-24,2022-12-09
+1326,Customer-1326,Corporate,Mashhad,Northeast,45-54,2024-07-02
+1327,Customer-1327,Consumer,Mashhad,Northeast,35-44,2024-07-31
+1328,Customer-1328,Corporate,Tehran,Central,25-34,2023-11-25
+1329,Customer-1329,Corporate,Tehran,Central,25-34,2025-05-22
+1330,Customer-1330,Consumer,Tehran,Central,25-34,2022-06-04
+1331,Customer-1331,Consumer,Mashhad,Northeast,25-34,2022-11-24
+1332,Customer-1332,Consumer,Tabriz,Northwest,25-34,2022-12-20
+1333,Customer-1333,Consumer,Shiraz,South,45-54,2022-07-09
+1334,Customer-1334,Consumer,Isfahan,Central,25-34,2023-02-17
+1335,Customer-1335,Corporate,Tabriz,Northwest,45-54,2023-03-14
+1336,Customer-1336,Home Office,Ahvaz,Southwest,35-44,2024-12-06
+1337,Customer-1337,Consumer,Isfahan,Central,18-24,2023-02-27
+1338,Customer-1338,Consumer,Isfahan,Central,45-54,2025-05-12
+1339,Customer-1339,Consumer,Mashhad,Northeast,35-44,2024-12-17
+1340,Customer-1340,Home Office,Mashhad,Northeast,35-44,2025-06-16
+1341,Customer-1341,Consumer,Tabriz,Northwest,25-34,2022-05-28
+1342,Customer-1342,Home Office,Tehran,Central,25-34,2025-10-10
+1343,Customer-1343,Consumer,Ahvaz,Southwest,25-34,2024-05-09
+1344,Customer-1344,Home Office,Shiraz,South,35-44,2025-10-07
+1345,Customer-1345,Consumer,Tabriz,Northwest,35-44,2023-05-12
+1346,Customer-1346,Consumer,Shiraz,South,25-34,2025-08-27
+1347,Customer-1347,Corporate,Tabriz,Northwest,25-34,2024-04-04
+1348,Customer-1348,Consumer,Mashhad,Northeast,25-34,2022-04-11
+1349,Customer-1349,Corporate,Tehran,Central,35-44,2023-07-29
+1350,Customer-1350,Home Office,Tehran,Central,25-34,2022-07-12
+1351,Customer-1351,Corporate,Tehran,Central,25-34,2025-08-10
+1352,Customer-1352,Consumer,Tehran,Central,35-44,2023-03-03
+1353,Customer-1353,Home Office,Mashhad,Northeast,35-44,2022-11-08
+1354,Customer-1354,Consumer,Mashhad,Northeast,35-44,2024-02-14
+1355,Customer-1355,Consumer,Tehran,Central,25-34,2023-08-19
+1356,Customer-1356,Corporate,Tehran,Central,35-44,2022-05-16
+1357,Customer-1357,Consumer,Shiraz,South,55+,2025-02-17
+1358,Customer-1358,Consumer,Tabriz,Northwest,18-24,2025-03-30
+1359,Customer-1359,Consumer,Ahvaz,Southwest,18-24,2024-11-06
+1360,Customer-1360,Consumer,Tehran,Central,18-24,2024-05-13
+1361,Customer-1361,Student,Tehran,Central,35-44,2023-07-18
+1362,Customer-1362,Corporate,Isfahan,Central,35-44,2024-01-30
+1363,Customer-1363,Home Office,Karaj,Central,35-44,2023-12-31
+1364,Customer-1364,Consumer,Tehran,Central,35-44,2022-08-20
+1365,Customer-1365,Consumer,Mashhad,Northeast,18-24,2022-04-25
+1366,Customer-1366,Consumer,Isfahan,Central,25-34,2022-12-21
+1367,Customer-1367,Consumer,Tehran,Central,25-34,2023-09-29
+1368,Customer-1368,Consumer,Tabriz,Northwest,55+,2022-08-13
+1369,Customer-1369,Consumer,Mashhad,Northeast,25-34,2022-05-30
+1370,Customer-1370,Consumer,Isfahan,Central,35-44,2025-04-07
+1371,Customer-1371,Consumer,Tabriz,Northwest,25-34,2023-06-09
+1372,Customer-1372,Student,Mashhad,Northeast,25-34,2024-03-28
+1373,Customer-1373,Consumer,Karaj,Central,35-44,2024-01-04
+1374,Customer-1374,Student,Tehran,Central,35-44,2024-10-26
+1375,Customer-1375,Consumer,Tehran,Central,18-24,2024-11-01
+1376,Customer-1376,Consumer,Tabriz,Northwest,55+,2023-02-19
+1377,Customer-1377,Student,Mashhad,Northeast,45-54,2025-04-02
+1378,Customer-1378,Corporate,Mashhad,Northeast,35-44,2023-06-04
+1379,Customer-1379,Corporate,Karaj,Central,35-44,2025-03-15
+1380,Customer-1380,Student,Mashhad,Northeast,25-34,2023-07-21
+1381,Customer-1381,Corporate,Isfahan,Central,18-24,2022-06-05
+1382,Customer-1382,Consumer,Tabriz,Northwest,35-44,2024-11-30
+1383,Customer-1383,Corporate,Karaj,Central,25-34,2022-02-12
+1384,Customer-1384,Student,Tehran,Central,25-34,2024-12-17
+1385,Customer-1385,Home Office,Tabriz,Northwest,25-34,2022-03-02
+1386,Customer-1386,Corporate,Tabriz,Northwest,45-54,2022-10-17
+1387,Customer-1387,Student,Tabriz,Northwest,25-34,2024-04-24
+1388,Customer-1388,Home Office,Tehran,Central,25-34,2025-08-11
+1389,Customer-1389,Corporate,Karaj,Central,45-54,2023-07-26
+1390,Customer-1390,Consumer,Isfahan,Central,35-44,2022-06-18
+1391,Customer-1391,Consumer,Ahvaz,Southwest,25-34,2022-11-23
+1392,Customer-1392,Corporate,Tehran,Central,18-24,2025-06-08
+1393,Customer-1393,Student,Tabriz,Northwest,35-44,2024-10-14
+1394,Customer-1394,Corporate,Shiraz,South,35-44,2022-05-21
+1395,Customer-1395,Consumer,Isfahan,Central,25-34,2023-06-23
+1396,Customer-1396,Consumer,Shiraz,South,55+,2023-01-06
+1397,Customer-1397,Home Office,Ahvaz,Southwest,25-34,2022-09-06
+1398,Customer-1398,Student,Karaj,Central,25-34,2025-03-31
+1399,Customer-1399,Corporate,Tehran,Central,18-24,2024-05-14
+1400,Customer-1400,Consumer,Mashhad,Northeast,35-44,2022-09-09
+1401,Customer-1401,Consumer,Isfahan,Central,35-44,2024-06-29
+1402,Customer-1402,Student,Tehran,Central,35-44,2023-08-02
+1403,Customer-1403,Corporate,Isfahan,Central,18-24,2022-03-28
+1404,Customer-1404,Corporate,Tehran,Central,25-34,2023-09-22
+1405,Customer-1405,Consumer,Shiraz,South,35-44,2022-09-17
+1406,Customer-1406,Consumer,Tehran,Central,35-44,2022-12-10
+1407,Customer-1407,Consumer,Tehran,Central,25-34,2025-05-15
+1408,Customer-1408,Consumer,Shiraz,South,45-54,2024-09-21
+1409,Customer-1409,Consumer,Tehran,Central,18-24,2022-07-07
+1410,Customer-1410,Consumer,Isfahan,Central,18-24,2025-04-06
+1411,Customer-1411,Consumer,Tehran,Central,25-34,2024-03-15
+1412,Customer-1412,Consumer,Tehran,Central,55+,2025-05-09
+1413,Customer-1413,Home Office,Tabriz,Northwest,18-24,2024-11-11
+1414,Customer-1414,Student,Isfahan,Central,45-54,2023-04-21
+1415,Customer-1415,Corporate,Isfahan,Central,45-54,2024-01-19
+1416,Customer-1416,Corporate,Tehran,Central,35-44,2024-01-14
+1417,Customer-1417,Corporate,Tehran,Central,18-24,2024-10-04
+1418,Customer-1418,Consumer,Mashhad,Northeast,35-44,2022-12-14
+1419,Customer-1419,Consumer,Tehran,Central,25-34,2023-04-12
+1420,Customer-1420,Student,Isfahan,Central,25-34,2022-12-09
+1421,Customer-1421,Consumer,Tabriz,Northwest,45-54,2023-02-19
+1422,Customer-1422,Consumer,Karaj,Central,35-44,2022-08-14
+1423,Customer-1423,Consumer,Shiraz,South,45-54,2022-02-21
+1424,Customer-1424,Corporate,Tehran,Central,25-34,2025-08-09
+1425,Customer-1425,Home Office,Mashhad,Northeast,25-34,2022-04-15
+1426,Customer-1426,Corporate,Tehran,Central,18-24,2025-05-28
+1427,Customer-1427,Home Office,Tehran,Central,25-34,2022-01-05
+1428,Customer-1428,Corporate,Shiraz,South,45-54,2024-12-24
+1429,Customer-1429,Consumer,Tabriz,Northwest,25-34,2023-04-05
+1430,Customer-1430,Consumer,Tehran,Central,25-34,2023-12-26
+1431,Customer-1431,Consumer,Shiraz,South,25-34,2023-01-31
+1432,Customer-1432,Consumer,Ahvaz,Southwest,35-44,2023-11-18
+1433,Customer-1433,Consumer,Karaj,Central,25-34,2023-09-25
+1434,Customer-1434,Corporate,Tabriz,Northwest,35-44,2024-01-12
+1435,Customer-1435,Corporate,Karaj,Central,18-24,2023-07-05
+1436,Customer-1436,Consumer,Tehran,Central,18-24,2024-01-22
+1437,Customer-1437,Consumer,Ahvaz,Southwest,18-24,2025-03-01
+1438,Customer-1438,Home Office,Tehran,Central,18-24,2023-09-01
+1439,Customer-1439,Consumer,Tehran,Central,35-44,2023-05-21
+1440,Customer-1440,Consumer,Ahvaz,Southwest,25-34,2022-07-04
+1441,Customer-1441,Corporate,Tehran,Central,18-24,2023-05-19
+1442,Customer-1442,Consumer,Mashhad,Northeast,35-44,2022-06-25
+1443,Customer-1443,Consumer,Ahvaz,Southwest,25-34,2022-09-13
+1444,Customer-1444,Consumer,Karaj,Central,25-34,2025-08-26
+1445,Customer-1445,Student,Tehran,Central,35-44,2022-05-06
+1446,Customer-1446,Corporate,Tehran,Central,35-44,2023-11-06
+1447,Customer-1447,Corporate,Shiraz,South,35-44,2025-03-14
+1448,Customer-1448,Consumer,Shiraz,South,25-34,2025-08-27
+1449,Customer-1449,Home Office,Isfahan,Central,25-34,2022-07-25
+1450,Customer-1450,Consumer,Tehran,Central,25-34,2022-08-18
+1451,Customer-1451,Home Office,Tabriz,Northwest,45-54,2023-06-06
+1452,Customer-1452,Consumer,Tehran,Central,18-24,2024-02-16
+1453,Customer-1453,Student,Ahvaz,Southwest,25-34,2025-09-05
+1454,Customer-1454,Consumer,Tabriz,Northwest,25-34,2022-10-18
+1455,Customer-1455,Consumer,Tehran,Central,25-34,2022-08-19
+1456,Customer-1456,Corporate,Tehran,Central,25-34,2022-12-21
+1457,Customer-1457,Home Office,Tehran,Central,25-34,2025-05-09
+1458,Customer-1458,Consumer,Tehran,Central,25-34,2022-02-12
+1459,Customer-1459,Home Office,Tehran,Central,45-54,2023-06-17
+1460,Customer-1460,Corporate,Mashhad,Northeast,25-34,2022-06-16
+1461,Customer-1461,Home Office,Mashhad,Northeast,25-34,2022-08-08
+1462,Customer-1462,Consumer,Mashhad,Northeast,25-34,2025-07-07
+1463,Customer-1463,Corporate,Shiraz,South,25-34,2022-01-03
+1464,Customer-1464,Consumer,Shiraz,South,18-24,2023-03-27
+1465,Customer-1465,Consumer,Tabriz,Northwest,25-34,2025-07-05
+1466,Customer-1466,Consumer,Tabriz,Northwest,35-44,2024-05-01
+1467,Customer-1467,Consumer,Mashhad,Northeast,18-24,2022-04-11
+1468,Customer-1468,Consumer,Isfahan,Central,25-34,2023-10-14
+1469,Customer-1469,Student,Mashhad,Northeast,25-34,2025-09-21
+1470,Customer-1470,Consumer,Mashhad,Northeast,45-54,2023-07-15
+1471,Customer-1471,Consumer,Karaj,Central,35-44,2024-01-11
+1472,Customer-1472,Consumer,Tabriz,Northwest,25-34,2024-01-15
+1473,Customer-1473,Home Office,Mashhad,Northeast,45-54,2024-07-13
+1474,Customer-1474,Home Office,Tabriz,Northwest,25-34,2022-09-20
+1475,Customer-1475,Consumer,Mashhad,Northeast,35-44,2025-03-21
+1476,Customer-1476,Consumer,Tabriz,Northwest,35-44,2025-10-16
+1477,Customer-1477,Student,Isfahan,Central,25-34,2022-07-19
+1478,Customer-1478,Consumer,Shiraz,South,25-34,2025-02-19
+1479,Customer-1479,Consumer,Shiraz,South,55+,2025-02-17
+1480,Customer-1480,Consumer,Isfahan,Central,35-44,2024-11-04
+1481,Customer-1481,Home Office,Tehran,Central,45-54,2023-06-04
+1482,Customer-1482,Consumer,Tehran,Central,35-44,2023-10-19
+1483,Customer-1483,Consumer,Tehran,Central,25-34,2025-03-20
+1484,Customer-1484,Home Office,Tabriz,Northwest,18-24,2022-08-03
+1485,Customer-1485,Home Office,Tabriz,Northwest,25-34,2025-03-06
+1486,Customer-1486,Consumer,Isfahan,Central,18-24,2025-07-12
+1487,Customer-1487,Consumer,Tabriz,Northwest,35-44,2024-08-12
+1488,Customer-1488,Student,Ahvaz,Southwest,35-44,2023-04-23
+1489,Customer-1489,Corporate,Tabriz,Northwest,35-44,2024-02-22
+1490,Customer-1490,Consumer,Mashhad,Northeast,25-34,2022-03-12
+1491,Customer-1491,Home Office,Karaj,Central,35-44,2025-07-28
+1492,Customer-1492,Consumer,Mashhad,Northeast,25-34,2023-04-25
+1493,Customer-1493,Consumer,Shiraz,South,18-24,2022-03-21
+1494,Customer-1494,Consumer,Ahvaz,Southwest,25-34,2025-01-17
+1495,Customer-1495,Corporate,Tehran,Central,25-34,2024-07-09
+1496,Customer-1496,Consumer,Tehran,Central,35-44,2024-05-21
+1497,Customer-1497,Home Office,Tehran,Central,45-54,2022-03-17
+1498,Customer-1498,Consumer,Isfahan,Central,18-24,2024-11-17
+1499,Customer-1499,Consumer,Tehran,Central,25-34,2024-06-11
+1500,Customer-1500,Corporate,Tabriz,Northwest,25-34,2025-01-16
+1501,Customer-1501,Consumer,Tehran,Central,45-54,2025-03-04
+1502,Customer-1502,Consumer,Mashhad,Northeast,35-44,2022-10-24
+1503,Customer-1503,Consumer,Shiraz,South,25-34,2022-10-22
+1504,Customer-1504,Consumer,Isfahan,Central,35-44,2025-07-17
+1505,Customer-1505,Consumer,Shiraz,South,35-44,2024-01-14
+1506,Customer-1506,Consumer,Tabriz,Northwest,18-24,2023-09-06
+1507,Customer-1507,Consumer,Mashhad,Northeast,45-54,2023-02-07
+1508,Customer-1508,Consumer,Tehran,Central,18-24,2024-06-13
+1509,Customer-1509,Home Office,Isfahan,Central,35-44,2024-11-21
+1510,Customer-1510,Corporate,Isfahan,Central,25-34,2022-01-04
+1511,Customer-1511,Corporate,Tehran,Central,18-24,2024-02-13
+1512,Customer-1512,Consumer,Ahvaz,Southwest,25-34,2025-10-22
+1513,Customer-1513,Consumer,Ahvaz,Southwest,45-54,2023-01-28
+1514,Customer-1514,Corporate,Tabriz,Northwest,55+,2023-01-29
+1515,Customer-1515,Consumer,Tehran,Central,35-44,2025-05-14
+1516,Customer-1516,Consumer,Mashhad,Northeast,18-24,2022-03-28
+1517,Customer-1517,Consumer,Tabriz,Northwest,55+,2023-07-11
+1518,Customer-1518,Consumer,Karaj,Central,35-44,2023-10-04
+1519,Customer-1519,Consumer,Isfahan,Central,35-44,2025-01-22
+1520,Customer-1520,Corporate,Tehran,Central,18-24,2022-06-30
+1521,Customer-1521,Consumer,Mashhad,Northeast,18-24,2023-08-31
+1522,Customer-1522,Consumer,Shiraz,South,25-34,2022-08-02
+1523,Customer-1523,Home Office,Shiraz,South,18-24,2025-01-07
+1524,Customer-1524,Consumer,Tehran,Central,25-34,2024-06-04
+1525,Customer-1525,Student,Tabriz,Northwest,25-34,2023-11-27
+1526,Customer-1526,Consumer,Tehran,Central,55+,2023-07-05
+1527,Customer-1527,Consumer,Tehran,Central,35-44,2022-08-03
+1528,Customer-1528,Corporate,Tehran,Central,35-44,2025-07-14
+1529,Customer-1529,Consumer,Isfahan,Central,35-44,2024-06-25
+1530,Customer-1530,Consumer,Ahvaz,Southwest,55+,2023-03-23
+1531,Customer-1531,Consumer,Tehran,Central,35-44,2023-08-03
+1532,Customer-1532,Corporate,Karaj,Central,25-34,2024-10-13
+1533,Customer-1533,Consumer,Karaj,Central,25-34,2024-10-04
+1534,Customer-1534,Home Office,Tehran,Central,18-24,2023-10-08
+1535,Customer-1535,Corporate,Mashhad,Northeast,25-34,2023-03-01
+1536,Customer-1536,Corporate,Isfahan,Central,55+,2024-07-12
+1537,Customer-1537,Consumer,Tabriz,Northwest,25-34,2024-07-10
+1538,Customer-1538,Consumer,Tabriz,Northwest,35-44,2024-04-19
+1539,Customer-1539,Home Office,Tehran,Central,18-24,2022-04-12
+1540,Customer-1540,Student,Tehran,Central,35-44,2023-10-24
+1541,Customer-1541,Home Office,Mashhad,Northeast,18-24,2024-05-09
+1542,Customer-1542,Corporate,Mashhad,Northeast,35-44,2025-08-23
+1543,Customer-1543,Corporate,Ahvaz,Southwest,25-34,2024-01-06
+1544,Customer-1544,Corporate,Mashhad,Northeast,18-24,2023-04-25
+1545,Customer-1545,Home Office,Tabriz,Northwest,25-34,2024-02-18
+1546,Customer-1546,Consumer,Mashhad,Northeast,45-54,2022-09-06
+1547,Customer-1547,Consumer,Ahvaz,Southwest,35-44,2022-05-07
+1548,Customer-1548,Consumer,Shiraz,South,35-44,2024-08-07
+1549,Customer-1549,Consumer,Tehran,Central,18-24,2025-10-12
+1550,Customer-1550,Consumer,Isfahan,Central,25-34,2025-03-30
+1551,Customer-1551,Consumer,Tehran,Central,35-44,2024-03-28
+1552,Customer-1552,Consumer,Tehran,Central,35-44,2022-02-26
+1553,Customer-1553,Consumer,Isfahan,Central,25-34,2025-10-15
+1554,Customer-1554,Consumer,Tehran,Central,18-24,2023-09-22
+1555,Customer-1555,Consumer,Isfahan,Central,25-34,2023-02-10
+1556,Customer-1556,Consumer,Tabriz,Northwest,35-44,2025-06-03
+1557,Customer-1557,Consumer,Tabriz,Northwest,35-44,2024-11-10
+1558,Customer-1558,Corporate,Isfahan,Central,25-34,2024-11-15
+1559,Customer-1559,Home Office,Shiraz,South,25-34,2023-01-24
+1560,Customer-1560,Home Office,Tabriz,Northwest,25-34,2025-10-20
+1561,Customer-1561,Consumer,Ahvaz,Southwest,35-44,2023-09-27
+1562,Customer-1562,Consumer,Tehran,Central,25-34,2024-01-14
+1563,Customer-1563,Consumer,Isfahan,Central,25-34,2024-11-17
+1564,Customer-1564,Corporate,Karaj,Central,55+,2024-07-12
+1565,Customer-1565,Consumer,Tehran,Central,18-24,2022-08-30
+1566,Customer-1566,Consumer,Mashhad,Northeast,25-34,2023-02-28
+1567,Customer-1567,Home Office,Mashhad,Northeast,18-24,2023-05-21
+1568,Customer-1568,Student,Tabriz,Northwest,55+,2025-08-19
+1569,Customer-1569,Home Office,Ahvaz,Southwest,18-24,2024-09-27
+1570,Customer-1570,Consumer,Shiraz,South,25-34,2023-05-28
+1571,Customer-1571,Consumer,Tabriz,Northwest,35-44,2024-10-25
+1572,Customer-1572,Consumer,Tehran,Central,25-34,2024-10-30
+1573,Customer-1573,Corporate,Isfahan,Central,18-24,2023-07-06
+1574,Customer-1574,Consumer,Shiraz,South,35-44,2023-07-19
+1575,Customer-1575,Consumer,Shiraz,South,18-24,2025-06-06
+1576,Customer-1576,Home Office,Tehran,Central,35-44,2024-02-26
+1577,Customer-1577,Corporate,Tabriz,Northwest,18-24,2022-07-29
+1578,Customer-1578,Consumer,Tehran,Central,45-54,2024-10-04
+1579,Customer-1579,Home Office,Shiraz,South,18-24,2024-04-05
+1580,Customer-1580,Corporate,Ahvaz,Southwest,25-34,2023-12-14
+1581,Customer-1581,Student,Tehran,Central,18-24,2024-10-12
+1582,Customer-1582,Home Office,Tehran,Central,35-44,2025-06-23
+1583,Customer-1583,Consumer,Tehran,Central,25-34,2023-04-08
+1584,Customer-1584,Consumer,Ahvaz,Southwest,25-34,2023-08-11
+1585,Customer-1585,Consumer,Isfahan,Central,25-34,2022-09-23
+1586,Customer-1586,Consumer,Tabriz,Northwest,25-34,2024-06-24
+1587,Customer-1587,Consumer,Shiraz,South,55+,2023-07-18
+1588,Customer-1588,Home Office,Isfahan,Central,35-44,2023-04-25
+1589,Customer-1589,Home Office,Ahvaz,Southwest,45-54,2024-09-02
+1590,Customer-1590,Corporate,Tabriz,Northwest,25-34,2023-07-26
+1591,Customer-1591,Home Office,Tabriz,Northwest,35-44,2023-10-13
+1592,Customer-1592,Consumer,Tabriz,Northwest,55+,2023-09-09
+1593,Customer-1593,Corporate,Shiraz,South,25-34,2022-12-28
+1594,Customer-1594,Consumer,Tehran,Central,55+,2022-06-26
+1595,Customer-1595,Consumer,Ahvaz,Southwest,35-44,2025-03-04
+1596,Customer-1596,Consumer,Tehran,Central,35-44,2022-05-09
+1597,Customer-1597,Home Office,Mashhad,Northeast,25-34,2023-03-31
+1598,Customer-1598,Consumer,Shiraz,South,18-24,2024-07-23
+1599,Customer-1599,Student,Karaj,Central,18-24,2022-07-03
+1600,Customer-1600,Student,Ahvaz,Southwest,25-34,2024-07-06
+1601,Customer-1601,Student,Isfahan,Central,18-24,2024-10-23
+1602,Customer-1602,Home Office,Tehran,Central,35-44,2024-07-17
+1603,Customer-1603,Home Office,Mashhad,Northeast,25-34,2023-03-04
+1604,Customer-1604,Consumer,Tehran,Central,55+,2022-01-28
+1605,Customer-1605,Student,Ahvaz,Southwest,25-34,2025-05-27
+1606,Customer-1606,Consumer,Mashhad,Northeast,25-34,2023-04-03
+1607,Customer-1607,Corporate,Mashhad,Northeast,25-34,2025-02-01
+1608,Customer-1608,Consumer,Isfahan,Central,25-34,2022-10-04
+1609,Customer-1609,Consumer,Shiraz,South,35-44,2022-08-16
+1610,Customer-1610,Consumer,Isfahan,Central,35-44,2024-12-25
+1611,Customer-1611,Consumer,Shiraz,South,45-54,2025-08-08
+1612,Customer-1612,Consumer,Isfahan,Central,25-34,2025-04-19
+1613,Customer-1613,Home Office,Tabriz,Northwest,18-24,2024-11-17
+1614,Customer-1614,Consumer,Tehran,Central,35-44,2022-12-12
+1615,Customer-1615,Home Office,Karaj,Central,18-24,2025-07-02
+1616,Customer-1616,Student,Ahvaz,Southwest,45-54,2024-07-23
+1617,Customer-1617,Consumer,Isfahan,Central,25-34,2022-08-30
+1618,Customer-1618,Consumer,Tehran,Central,18-24,2022-07-01
+1619,Customer-1619,Consumer,Mashhad,Northeast,25-34,2025-05-04
+1620,Customer-1620,Home Office,Shiraz,South,35-44,2023-01-21
+1621,Customer-1621,Home Office,Isfahan,Central,45-54,2024-12-08
+1622,Customer-1622,Consumer,Isfahan,Central,45-54,2022-07-14
+1623,Customer-1623,Student,Tabriz,Northwest,25-34,2023-01-28
+1624,Customer-1624,Home Office,Tehran,Central,35-44,2023-02-01
+1625,Customer-1625,Corporate,Isfahan,Central,18-24,2023-01-29
+1626,Customer-1626,Consumer,Tehran,Central,25-34,2024-08-02
+1627,Customer-1627,Consumer,Mashhad,Northeast,25-34,2025-07-04
+1628,Customer-1628,Consumer,Shiraz,South,25-34,2025-06-28
+1629,Customer-1629,Home Office,Tabriz,Northwest,25-34,2024-11-04
+1630,Customer-1630,Consumer,Mashhad,Northeast,35-44,2022-10-11
+1631,Customer-1631,Corporate,Ahvaz,Southwest,18-24,2025-09-06
+1632,Customer-1632,Consumer,Tehran,Central,18-24,2024-01-29
+1633,Customer-1633,Corporate,Isfahan,Central,25-34,2024-02-04
+1634,Customer-1634,Consumer,Tehran,Central,35-44,2024-09-08
+1635,Customer-1635,Home Office,Ahvaz,Southwest,35-44,2024-12-12
+1636,Customer-1636,Consumer,Tabriz,Northwest,25-34,2025-08-27
+1637,Customer-1637,Consumer,Tehran,Central,25-34,2024-03-26
+1638,Customer-1638,Consumer,Mashhad,Northeast,55+,2024-05-04
+1639,Customer-1639,Consumer,Tehran,Central,35-44,2024-11-09
+1640,Customer-1640,Corporate,Ahvaz,Southwest,35-44,2022-12-24
+1641,Customer-1641,Home Office,Tabriz,Northwest,18-24,2023-03-07
+1642,Customer-1642,Consumer,Shiraz,South,25-34,2024-05-25
+1643,Customer-1643,Consumer,Mashhad,Northeast,35-44,2022-03-31
+1644,Customer-1644,Consumer,Tabriz,Northwest,25-34,2023-03-25
+1645,Customer-1645,Consumer,Shiraz,South,25-34,2024-10-02
+1646,Customer-1646,Consumer,Mashhad,Northeast,18-24,2025-09-28
+1647,Customer-1647,Consumer,Ahvaz,Southwest,35-44,2023-12-29
+1648,Customer-1648,Consumer,Isfahan,Central,18-24,2023-07-14
+1649,Customer-1649,Consumer,Shiraz,South,35-44,2023-09-09
+1650,Customer-1650,Corporate,Shiraz,South,45-54,2024-08-17
+1651,Customer-1651,Consumer,Tabriz,Northwest,35-44,2024-02-02
+1652,Customer-1652,Home Office,Tabriz,Northwest,35-44,2022-02-02
+1653,Customer-1653,Consumer,Mashhad,Northeast,55+,2024-01-25
+1654,Customer-1654,Consumer,Tabriz,Northwest,18-24,2023-07-15
+1655,Customer-1655,Corporate,Shiraz,South,35-44,2024-09-08
+1656,Customer-1656,Home Office,Isfahan,Central,18-24,2025-05-10
+1657,Customer-1657,Corporate,Tehran,Central,55+,2025-09-09
+1658,Customer-1658,Consumer,Tabriz,Northwest,25-34,2024-05-04
+1659,Customer-1659,Consumer,Tehran,Central,25-34,2023-05-23
+1660,Customer-1660,Consumer,Isfahan,Central,18-24,2023-09-14
+1661,Customer-1661,Consumer,Shiraz,South,35-44,2022-09-05
+1662,Customer-1662,Corporate,Isfahan,Central,35-44,2025-08-03
+1663,Customer-1663,Corporate,Tabriz,Northwest,35-44,2025-04-01
+1664,Customer-1664,Consumer,Karaj,Central,35-44,2025-04-10
+1665,Customer-1665,Student,Ahvaz,Southwest,25-34,2023-04-05
+1666,Customer-1666,Consumer,Shiraz,South,35-44,2023-03-28
+1667,Customer-1667,Consumer,Karaj,Central,18-24,2025-04-14
+1668,Customer-1668,Consumer,Isfahan,Central,35-44,2024-02-02
+1669,Customer-1669,Consumer,Isfahan,Central,35-44,2024-09-13
+1670,Customer-1670,Student,Shiraz,South,18-24,2023-11-17
+1671,Customer-1671,Corporate,Tabriz,Northwest,18-24,2023-09-12
+1672,Customer-1672,Home Office,Mashhad,Northeast,55+,2024-06-04
+1673,Customer-1673,Consumer,Tehran,Central,35-44,2025-02-12
+1674,Customer-1674,Consumer,Shiraz,South,25-34,2023-04-13
+1675,Customer-1675,Home Office,Tehran,Central,25-34,2025-02-06
+1676,Customer-1676,Consumer,Isfahan,Central,18-24,2022-12-08
+1677,Customer-1677,Consumer,Shiraz,South,35-44,2023-07-18
+1678,Customer-1678,Consumer,Shiraz,South,18-24,2025-07-01
+1679,Customer-1679,Consumer,Tehran,Central,35-44,2025-08-29
+1680,Customer-1680,Home Office,Ahvaz,Southwest,35-44,2025-07-17
+1681,Customer-1681,Corporate,Isfahan,Central,45-54,2023-03-19
+1682,Customer-1682,Consumer,Isfahan,Central,45-54,2025-03-26
+1683,Customer-1683,Home Office,Tehran,Central,45-54,2025-08-03
+1684,Customer-1684,Corporate,Tehran,Central,25-34,2025-10-01
+1685,Customer-1685,Consumer,Isfahan,Central,35-44,2022-01-30
+1686,Customer-1686,Home Office,Mashhad,Northeast,25-34,2024-11-08
+1687,Customer-1687,Consumer,Karaj,Central,18-24,2025-10-27
+1688,Customer-1688,Corporate,Karaj,Central,45-54,2024-12-06
+1689,Customer-1689,Consumer,Isfahan,Central,35-44,2022-11-23
+1690,Customer-1690,Home Office,Ahvaz,Southwest,35-44,2024-12-03
+1691,Customer-1691,Consumer,Tehran,Central,25-34,2022-05-28
+1692,Customer-1692,Consumer,Isfahan,Central,25-34,2023-11-04
+1693,Customer-1693,Consumer,Karaj,Central,25-34,2024-05-26
+1694,Customer-1694,Home Office,Tabriz,Northwest,35-44,2023-10-02
+1695,Customer-1695,Consumer,Ahvaz,Southwest,18-24,2024-09-06
+1696,Customer-1696,Consumer,Isfahan,Central,25-34,2022-12-03
+1697,Customer-1697,Home Office,Ahvaz,Southwest,35-44,2024-04-28
+1698,Customer-1698,Consumer,Mashhad,Northeast,45-54,2024-06-21
+1699,Customer-1699,Student,Mashhad,Northeast,35-44,2024-06-06
+1700,Customer-1700,Corporate,Tabriz,Northwest,25-34,2023-02-10
+1701,Customer-1701,Consumer,Shiraz,South,18-24,2023-03-04
+1702,Customer-1702,Corporate,Ahvaz,Southwest,35-44,2022-12-27
+1703,Customer-1703,Consumer,Tabriz,Northwest,18-24,2023-10-09
+1704,Customer-1704,Corporate,Isfahan,Central,25-34,2024-03-31
+1705,Customer-1705,Consumer,Isfahan,Central,45-54,2023-05-23
+1706,Customer-1706,Consumer,Tehran,Central,25-34,2023-07-28
+1707,Customer-1707,Consumer,Tehran,Central,18-24,2023-02-05
+1708,Customer-1708,Consumer,Tabriz,Northwest,18-24,2022-11-03
+1709,Customer-1709,Consumer,Shiraz,South,25-34,2024-07-09
+1710,Customer-1710,Consumer,Tehran,Central,18-24,2025-02-16
+1711,Customer-1711,Consumer,Shiraz,South,25-34,2023-02-11
+1712,Customer-1712,Corporate,Tabriz,Northwest,25-34,2025-04-19
+1713,Customer-1713,Consumer,Tehran,Central,25-34,2024-03-10
+1714,Customer-1714,Consumer,Shiraz,South,18-24,2022-08-23
+1715,Customer-1715,Consumer,Tehran,Central,35-44,2023-05-28
+1716,Customer-1716,Home Office,Isfahan,Central,35-44,2022-01-11
+1717,Customer-1717,Consumer,Shiraz,South,45-54,2022-02-24
+1718,Customer-1718,Corporate,Shiraz,South,35-44,2023-04-16
+1719,Customer-1719,Home Office,Karaj,Central,25-34,2023-09-29
+1720,Customer-1720,Home Office,Tabriz,Northwest,45-54,2025-01-21
+1721,Customer-1721,Consumer,Isfahan,Central,35-44,2022-07-08
+1722,Customer-1722,Consumer,Shiraz,South,25-34,2025-03-20
+1723,Customer-1723,Home Office,Tehran,Central,35-44,2022-11-25
+1724,Customer-1724,Consumer,Ahvaz,Southwest,35-44,2022-07-13
+1725,Customer-1725,Home Office,Shiraz,South,45-54,2024-09-06
+1726,Customer-1726,Consumer,Tehran,Central,25-34,2024-12-20
+1727,Customer-1727,Consumer,Tehran,Central,18-24,2024-04-26
+1728,Customer-1728,Corporate,Mashhad,Northeast,18-24,2022-06-11
+1729,Customer-1729,Home Office,Tabriz,Northwest,45-54,2022-06-11
+1730,Customer-1730,Corporate,Tehran,Central,45-54,2023-07-01
+1731,Customer-1731,Consumer,Isfahan,Central,25-34,2023-09-23
+1732,Customer-1732,Consumer,Shiraz,South,55+,2025-10-30
+1733,Customer-1733,Consumer,Tehran,Central,45-54,2023-02-06
+1734,Customer-1734,Home Office,Isfahan,Central,25-34,2022-09-27
+1735,Customer-1735,Consumer,Mashhad,Northeast,25-34,2025-08-17
+1736,Customer-1736,Consumer,Shiraz,South,55+,2022-08-04
+1737,Customer-1737,Consumer,Isfahan,Central,35-44,2022-02-06
+1738,Customer-1738,Corporate,Isfahan,Central,45-54,2023-08-15
+1739,Customer-1739,Student,Tehran,Central,18-24,2023-07-16
+1740,Customer-1740,Home Office,Tabriz,Northwest,35-44,2024-05-17
+1741,Customer-1741,Consumer,Tehran,Central,35-44,2025-05-13
+1742,Customer-1742,Home Office,Tabriz,Northwest,45-54,2025-07-30
+1743,Customer-1743,Corporate,Ahvaz,Southwest,18-24,2023-02-10
+1744,Customer-1744,Consumer,Tabriz,Northwest,35-44,2025-10-05
+1745,Customer-1745,Corporate,Tehran,Central,25-34,2024-06-04
+1746,Customer-1746,Consumer,Shiraz,South,35-44,2022-04-08
+1747,Customer-1747,Consumer,Ahvaz,Southwest,55+,2025-08-06
+1748,Customer-1748,Student,Tehran,Central,25-34,2022-07-13
+1749,Customer-1749,Consumer,Tabriz,Northwest,55+,2024-04-04
+1750,Customer-1750,Consumer,Tehran,Central,25-34,2025-01-12
+1751,Customer-1751,Consumer,Tehran,Central,18-24,2022-12-16
+1752,Customer-1752,Home Office,Shiraz,South,25-34,2023-01-14
+1753,Customer-1753,Home Office,Ahvaz,Southwest,25-34,2023-10-29
+1754,Customer-1754,Consumer,Shiraz,South,25-34,2025-05-23
+1755,Customer-1755,Consumer,Tehran,Central,35-44,2022-11-10
+1756,Customer-1756,Consumer,Shiraz,South,25-34,2024-07-17
+1757,Customer-1757,Student,Tehran,Central,45-54,2023-09-26
+1758,Customer-1758,Student,Tabriz,Northwest,35-44,2022-06-06
+1759,Customer-1759,Consumer,Tabriz,Northwest,18-24,2024-09-22
+1760,Customer-1760,Consumer,Mashhad,Northeast,25-34,2025-03-11
+1761,Customer-1761,Consumer,Karaj,Central,35-44,2024-03-16
+1762,Customer-1762,Consumer,Tehran,Central,45-54,2022-09-04
+1763,Customer-1763,Consumer,Shiraz,South,18-24,2022-08-07
+1764,Customer-1764,Corporate,Isfahan,Central,25-34,2023-08-16
+1765,Customer-1765,Consumer,Tehran,Central,35-44,2023-12-10
+1766,Customer-1766,Home Office,Isfahan,Central,25-34,2024-02-13
+1767,Customer-1767,Consumer,Isfahan,Central,35-44,2022-12-08
+1768,Customer-1768,Student,Tehran,Central,35-44,2023-12-03
+1769,Customer-1769,Consumer,Shiraz,South,25-34,2023-02-18
+1770,Customer-1770,Consumer,Shiraz,South,35-44,2024-08-18
+1771,Customer-1771,Student,Karaj,Central,35-44,2025-01-20
+1772,Customer-1772,Consumer,Isfahan,Central,45-54,2024-07-02
+1773,Customer-1773,Consumer,Tabriz,Northwest,35-44,2022-01-02
+1774,Customer-1774,Consumer,Karaj,Central,35-44,2025-10-20
+1775,Customer-1775,Consumer,Mashhad,Northeast,18-24,2022-02-03
+1776,Customer-1776,Home Office,Tehran,Central,25-34,2025-10-31
+1777,Customer-1777,Consumer,Isfahan,Central,35-44,2022-02-14
+1778,Customer-1778,Student,Tehran,Central,45-54,2023-12-25
+1779,Customer-1779,Consumer,Tehran,Central,55+,2022-05-29
+1780,Customer-1780,Corporate,Mashhad,Northeast,35-44,2022-05-14
+1781,Customer-1781,Consumer,Tabriz,Northwest,18-24,2024-08-14
+1782,Customer-1782,Student,Tabriz,Northwest,45-54,2024-10-15
+1783,Customer-1783,Consumer,Shiraz,South,18-24,2022-06-15
+1784,Customer-1784,Home Office,Isfahan,Central,25-34,2025-09-29
+1785,Customer-1785,Consumer,Tabriz,Northwest,45-54,2023-03-25
+1786,Customer-1786,Consumer,Tabriz,Northwest,18-24,2023-03-22
+1787,Customer-1787,Consumer,Isfahan,Central,25-34,2023-02-20
+1788,Customer-1788,Consumer,Mashhad,Northeast,35-44,2023-10-08
+1789,Customer-1789,Home Office,Isfahan,Central,45-54,2022-09-06
+1790,Customer-1790,Consumer,Tehran,Central,18-24,2023-08-18
+1791,Customer-1791,Consumer,Ahvaz,Southwest,25-34,2022-10-21
+1792,Customer-1792,Home Office,Karaj,Central,25-34,2022-03-13
+1793,Customer-1793,Corporate,Tehran,Central,25-34,2023-06-01
+1794,Customer-1794,Consumer,Mashhad,Northeast,35-44,2024-07-30
+1795,Customer-1795,Consumer,Mashhad,Northeast,18-24,2024-12-04
+1796,Customer-1796,Consumer,Tehran,Central,35-44,2023-05-10
+1797,Customer-1797,Consumer,Mashhad,Northeast,25-34,2023-03-30
+1798,Customer-1798,Consumer,Shiraz,South,18-24,2025-01-07
+1799,Customer-1799,Consumer,Ahvaz,Southwest,55+,2024-08-11
+1800,Customer-1800,Corporate,Tehran,Central,55+,2025-03-10
+1801,Customer-1801,Consumer,Shiraz,South,45-54,2025-06-22
+1802,Customer-1802,Student,Shiraz,South,25-34,2025-02-23
+1803,Customer-1803,Home Office,Ahvaz,Southwest,25-34,2025-08-04
+1804,Customer-1804,Consumer,Tehran,Central,35-44,2023-08-07
+1805,Customer-1805,Home Office,Tehran,Central,35-44,2023-07-07
+1806,Customer-1806,Corporate,Mashhad,Northeast,25-34,2023-03-27
+1807,Customer-1807,Corporate,Tehran,Central,18-24,2022-11-26
+1808,Customer-1808,Corporate,Isfahan,Central,45-54,2024-11-14
+1809,Customer-1809,Consumer,Tabriz,Northwest,18-24,2024-09-27
+1810,Customer-1810,Consumer,Tehran,Central,25-34,2025-01-26
+1811,Customer-1811,Consumer,Tehran,Central,18-24,2022-08-23
+1812,Customer-1812,Corporate,Ahvaz,Southwest,45-54,2023-11-19
+1813,Customer-1813,Corporate,Karaj,Central,35-44,2022-11-07
+1814,Customer-1814,Home Office,Tabriz,Northwest,18-24,2025-06-04
+1815,Customer-1815,Home Office,Shiraz,South,35-44,2023-01-10
+1816,Customer-1816,Home Office,Karaj,Central,35-44,2022-07-21
+1817,Customer-1817,Consumer,Tehran,Central,55+,2024-03-08
+1818,Customer-1818,Student,Shiraz,South,25-34,2025-05-15
+1819,Customer-1819,Student,Tehran,Central,35-44,2025-07-06
+1820,Customer-1820,Consumer,Tehran,Central,18-24,2022-05-15
+1821,Customer-1821,Consumer,Mashhad,Northeast,25-34,2023-04-02
+1822,Customer-1822,Student,Tabriz,Northwest,25-34,2022-08-03
+1823,Customer-1823,Consumer,Tehran,Central,55+,2023-03-08
+1824,Customer-1824,Consumer,Shiraz,South,25-34,2024-01-18
+1825,Customer-1825,Home Office,Tabriz,Northwest,25-34,2023-01-28
+1826,Customer-1826,Student,Shiraz,South,35-44,2022-04-05
+1827,Customer-1827,Consumer,Tabriz,Northwest,35-44,2023-12-16
+1828,Customer-1828,Consumer,Tehran,Central,45-54,2022-03-15
+1829,Customer-1829,Corporate,Tabriz,Northwest,55+,2022-11-14
+1830,Customer-1830,Consumer,Shiraz,South,35-44,2022-01-01
+1831,Customer-1831,Corporate,Ahvaz,Southwest,25-34,2022-05-02
+1832,Customer-1832,Consumer,Ahvaz,Southwest,25-34,2023-09-03
+1833,Customer-1833,Home Office,Mashhad,Northeast,45-54,2025-04-05
+1834,Customer-1834,Consumer,Isfahan,Central,55+,2024-12-20
+1835,Customer-1835,Consumer,Mashhad,Northeast,35-44,2022-05-19
+1836,Customer-1836,Consumer,Ahvaz,Southwest,35-44,2022-02-18
+1837,Customer-1837,Corporate,Tehran,Central,55+,2023-04-19
+1838,Customer-1838,Consumer,Tabriz,Northwest,55+,2024-07-02
+1839,Customer-1839,Consumer,Tabriz,Northwest,35-44,2024-11-11
+1840,Customer-1840,Consumer,Shiraz,South,18-24,2025-02-26
+1841,Customer-1841,Consumer,Tehran,Central,35-44,2023-04-25
+1842,Customer-1842,Corporate,Ahvaz,Southwest,25-34,2022-08-24
+1843,Customer-1843,Corporate,Tabriz,Northwest,35-44,2022-02-06
+1844,Customer-1844,Consumer,Tabriz,Northwest,35-44,2022-07-25
+1845,Customer-1845,Consumer,Isfahan,Central,18-24,2022-04-02
+1846,Customer-1846,Consumer,Isfahan,Central,35-44,2025-04-20
+1847,Customer-1847,Consumer,Mashhad,Northeast,55+,2023-01-11
+1848,Customer-1848,Consumer,Tabriz,Northwest,45-54,2025-02-26
+1849,Customer-1849,Consumer,Tabriz,Northwest,45-54,2024-02-14
+1850,Customer-1850,Consumer,Shiraz,South,35-44,2024-01-25
+1851,Customer-1851,Consumer,Ahvaz,Southwest,35-44,2023-09-29
+1852,Customer-1852,Consumer,Ahvaz,Southwest,18-24,2025-02-20
+1853,Customer-1853,Consumer,Shiraz,South,45-54,2022-03-02
+1854,Customer-1854,Corporate,Tabriz,Northwest,18-24,2022-05-10
+1855,Customer-1855,Consumer,Tehran,Central,25-34,2023-08-16
+1856,Customer-1856,Consumer,Mashhad,Northeast,18-24,2023-07-07
+1857,Customer-1857,Home Office,Isfahan,Central,18-24,2024-02-03
+1858,Customer-1858,Home Office,Isfahan,Central,25-34,2024-10-29
+1859,Customer-1859,Consumer,Mashhad,Northeast,45-54,2024-04-02
+1860,Customer-1860,Corporate,Karaj,Central,25-34,2022-12-27
+1861,Customer-1861,Corporate,Karaj,Central,18-24,2023-04-04
+1862,Customer-1862,Home Office,Mashhad,Northeast,35-44,2024-11-19
+1863,Customer-1863,Consumer,Isfahan,Central,18-24,2022-10-10
+1864,Customer-1864,Consumer,Tabriz,Northwest,35-44,2023-12-07
+1865,Customer-1865,Consumer,Isfahan,Central,55+,2024-01-25
+1866,Customer-1866,Consumer,Tabriz,Northwest,45-54,2024-11-16
+1867,Customer-1867,Home Office,Shiraz,South,18-24,2024-09-27
+1868,Customer-1868,Consumer,Isfahan,Central,18-24,2023-10-13
+1869,Customer-1869,Corporate,Tabriz,Northwest,45-54,2023-03-09
+1870,Customer-1870,Home Office,Tehran,Central,35-44,2023-05-31
+1871,Customer-1871,Consumer,Shiraz,South,35-44,2023-07-31
+1872,Customer-1872,Consumer,Isfahan,Central,55+,2022-11-03
+1873,Customer-1873,Consumer,Shiraz,South,25-34,2024-05-25
+1874,Customer-1874,Student,Isfahan,Central,35-44,2022-10-19
+1875,Customer-1875,Consumer,Mashhad,Northeast,18-24,2024-06-27
+1876,Customer-1876,Consumer,Tehran,Central,35-44,2024-11-18
+1877,Customer-1877,Consumer,Tabriz,Northwest,35-44,2025-09-08
+1878,Customer-1878,Consumer,Isfahan,Central,35-44,2022-06-16
+1879,Customer-1879,Consumer,Shiraz,South,25-34,2024-11-29
+1880,Customer-1880,Corporate,Mashhad,Northeast,55+,2022-05-01
+1881,Customer-1881,Consumer,Isfahan,Central,35-44,2023-04-18
+1882,Customer-1882,Corporate,Tabriz,Northwest,25-34,2022-09-04
+1883,Customer-1883,Consumer,Tehran,Central,45-54,2022-08-16
+1884,Customer-1884,Consumer,Mashhad,Northeast,35-44,2022-09-03
+1885,Customer-1885,Consumer,Ahvaz,Southwest,45-54,2022-03-03
+1886,Customer-1886,Consumer,Isfahan,Central,45-54,2025-02-26
+1887,Customer-1887,Corporate,Mashhad,Northeast,25-34,2022-03-27
+1888,Customer-1888,Corporate,Tehran,Central,25-34,2023-07-12
+1889,Customer-1889,Consumer,Mashhad,Northeast,18-24,2024-09-05
+1890,Customer-1890,Home Office,Mashhad,Northeast,25-34,2025-10-18
+1891,Customer-1891,Consumer,Tehran,Central,25-34,2025-04-10
+1892,Customer-1892,Consumer,Ahvaz,Southwest,55+,2022-07-12
+1893,Customer-1893,Consumer,Tehran,Central,18-24,2025-10-14
+1894,Customer-1894,Corporate,Shiraz,South,55+,2024-07-03
+1895,Customer-1895,Consumer,Tehran,Central,35-44,2022-09-09
+1896,Customer-1896,Consumer,Tabriz,Northwest,45-54,2023-09-21
+1897,Customer-1897,Consumer,Tehran,Central,25-34,2025-07-09
+1898,Customer-1898,Corporate,Ahvaz,Southwest,45-54,2023-07-05
+1899,Customer-1899,Corporate,Shiraz,South,18-24,2022-09-15
+1900,Customer-1900,Home Office,Karaj,Central,18-24,2025-05-10
+1901,Customer-1901,Consumer,Mashhad,Northeast,55+,2025-08-27
+1902,Customer-1902,Home Office,Isfahan,Central,25-34,2025-09-27
+1903,Customer-1903,Home Office,Mashhad,Northeast,25-34,2025-08-30
+1904,Customer-1904,Corporate,Tehran,Central,45-54,2025-05-07
+1905,Customer-1905,Consumer,Isfahan,Central,35-44,2023-09-29
+1906,Customer-1906,Student,Tabriz,Northwest,18-24,2022-09-27
+1907,Customer-1907,Home Office,Isfahan,Central,18-24,2024-05-14
+1908,Customer-1908,Consumer,Isfahan,Central,45-54,2022-11-06
+1909,Customer-1909,Consumer,Mashhad,Northeast,25-34,2023-10-25
+1910,Customer-1910,Consumer,Isfahan,Central,35-44,2024-07-07
+1911,Customer-1911,Consumer,Karaj,Central,25-34,2025-08-18
+1912,Customer-1912,Consumer,Shiraz,South,25-34,2023-02-09
+1913,Customer-1913,Corporate,Tehran,Central,45-54,2022-12-19
+1914,Customer-1914,Consumer,Mashhad,Northeast,25-34,2024-10-25
+1915,Customer-1915,Home Office,Mashhad,Northeast,25-34,2022-01-10
+1916,Customer-1916,Consumer,Mashhad,Northeast,25-34,2024-03-03
+1917,Customer-1917,Home Office,Shiraz,South,18-24,2024-11-10
+1918,Customer-1918,Consumer,Ahvaz,Southwest,18-24,2024-02-11
+1919,Customer-1919,Consumer,Tehran,Central,55+,2023-06-22
+1920,Customer-1920,Home Office,Isfahan,Central,45-54,2025-03-05
+1921,Customer-1921,Home Office,Tabriz,Northwest,35-44,2023-06-04
+1922,Customer-1922,Student,Tabriz,Northwest,35-44,2024-09-21
+1923,Customer-1923,Consumer,Ahvaz,Southwest,25-34,2023-10-12
+1924,Customer-1924,Consumer,Shiraz,South,18-24,2022-02-07
+1925,Customer-1925,Consumer,Isfahan,Central,35-44,2024-01-13
+1926,Customer-1926,Student,Tehran,Central,25-34,2022-03-11
+1927,Customer-1927,Consumer,Tabriz,Northwest,55+,2025-07-27
+1928,Customer-1928,Student,Isfahan,Central,25-34,2024-04-22
+1929,Customer-1929,Consumer,Mashhad,Northeast,25-34,2023-06-05
+1930,Customer-1930,Corporate,Tehran,Central,25-34,2023-11-12
+1931,Customer-1931,Consumer,Tabriz,Northwest,25-34,2024-05-16
+1932,Customer-1932,Consumer,Isfahan,Central,35-44,2022-12-31
+1933,Customer-1933,Consumer,Shiraz,South,25-34,2023-02-08
+1934,Customer-1934,Home Office,Shiraz,South,55+,2023-08-10
+1935,Customer-1935,Student,Mashhad,Northeast,18-24,2022-12-29
+1936,Customer-1936,Consumer,Ahvaz,Southwest,18-24,2024-11-27
+1937,Customer-1937,Consumer,Ahvaz,Southwest,55+,2022-05-26
+1938,Customer-1938,Consumer,Tabriz,Northwest,35-44,2025-03-03
+1939,Customer-1939,Home Office,Isfahan,Central,35-44,2023-05-03
+1940,Customer-1940,Consumer,Shiraz,South,55+,2024-02-25
+1941,Customer-1941,Consumer,Isfahan,Central,25-34,2022-08-09
+1942,Customer-1942,Corporate,Tehran,Central,25-34,2023-06-24
+1943,Customer-1943,Home Office,Tabriz,Northwest,25-34,2024-11-22
+1944,Customer-1944,Corporate,Karaj,Central,25-34,2023-01-14
+1945,Customer-1945,Corporate,Tehran,Central,25-34,2022-07-05
+1946,Customer-1946,Corporate,Isfahan,Central,45-54,2024-01-01
+1947,Customer-1947,Consumer,Tehran,Central,18-24,2022-08-16
+1948,Customer-1948,Consumer,Mashhad,Northeast,25-34,2023-03-17
+1949,Customer-1949,Student,Isfahan,Central,35-44,2023-09-23
+1950,Customer-1950,Consumer,Tabriz,Northwest,25-34,2024-02-29
+1951,Customer-1951,Student,Tehran,Central,35-44,2024-06-14
+1952,Customer-1952,Student,Tehran,Central,45-54,2024-08-05
+1953,Customer-1953,Corporate,Shiraz,South,18-24,2025-03-28
+1954,Customer-1954,Consumer,Tehran,Central,25-34,2022-04-03
+1955,Customer-1955,Consumer,Tabriz,Northwest,25-34,2023-05-23
+1956,Customer-1956,Consumer,Isfahan,Central,25-34,2022-01-02
+1957,Customer-1957,Consumer,Tehran,Central,35-44,2022-01-14
+1958,Customer-1958,Consumer,Tehran,Central,55+,2022-10-25
+1959,Customer-1959,Consumer,Tehran,Central,18-24,2024-04-17
+1960,Customer-1960,Consumer,Tehran,Central,18-24,2025-06-06
+1961,Customer-1961,Student,Mashhad,Northeast,25-34,2024-12-18
+1962,Customer-1962,Consumer,Shiraz,South,25-34,2024-06-23
+1963,Customer-1963,Student,Karaj,Central,35-44,2024-12-25
+1964,Customer-1964,Corporate,Tabriz,Northwest,45-54,2022-08-29
+1965,Customer-1965,Corporate,Tehran,Central,35-44,2025-03-21
+1966,Customer-1966,Consumer,Ahvaz,Southwest,35-44,2025-05-31
+1967,Customer-1967,Consumer,Tehran,Central,45-54,2022-05-14
+1968,Customer-1968,Consumer,Tehran,Central,18-24,2023-10-20
+1969,Customer-1969,Corporate,Shiraz,South,25-34,2025-03-08
+1970,Customer-1970,Consumer,Ahvaz,Southwest,18-24,2023-10-29
+1971,Customer-1971,Consumer,Isfahan,Central,35-44,2025-03-22
+1972,Customer-1972,Consumer,Tabriz,Northwest,25-34,2025-08-02
+1973,Customer-1973,Corporate,Tehran,Central,55+,2023-10-27
+1974,Customer-1974,Consumer,Ahvaz,Southwest,18-24,2022-03-25
+1975,Customer-1975,Consumer,Mashhad,Northeast,25-34,2023-04-22
+1976,Customer-1976,Consumer,Tehran,Central,55+,2022-10-29
+1977,Customer-1977,Consumer,Ahvaz,Southwest,35-44,2023-10-26
+1978,Customer-1978,Student,Tehran,Central,45-54,2024-03-31
+1979,Customer-1979,Home Office,Tehran,Central,55+,2023-10-12
+1980,Customer-1980,Home Office,Tehran,Central,18-24,2022-10-01
+1981,Customer-1981,Consumer,Isfahan,Central,25-34,2023-02-26
+1982,Customer-1982,Home Office,Isfahan,Central,55+,2024-08-09
+1983,Customer-1983,Student,Tabriz,Northwest,35-44,2022-02-07
+1984,Customer-1984,Consumer,Tabriz,Northwest,45-54,2022-10-27
+1985,Customer-1985,Corporate,Tehran,Central,35-44,2025-06-03
+1986,Customer-1986,Consumer,Mashhad,Northeast,25-34,2022-05-19
+1987,Customer-1987,Corporate,Tehran,Central,18-24,2023-08-04
+1988,Customer-1988,Home Office,Mashhad,Northeast,25-34,2022-10-17
+1989,Customer-1989,Consumer,Isfahan,Central,18-24,2022-05-27
+1990,Customer-1990,Consumer,Tabriz,Northwest,55+,2023-08-15
+1991,Customer-1991,Consumer,Mashhad,Northeast,35-44,2024-01-01
+1992,Customer-1992,Consumer,Ahvaz,Southwest,25-34,2022-09-04
+1993,Customer-1993,Consumer,Shiraz,South,18-24,2022-04-19
+1994,Customer-1994,Student,Tehran,Central,18-24,2022-07-08
+1995,Customer-1995,Corporate,Mashhad,Northeast,35-44,2024-07-01
+1996,Customer-1996,Corporate,Ahvaz,Southwest,25-34,2025-04-19
+1997,Customer-1997,Consumer,Shiraz,South,25-34,2022-09-10
+1998,Customer-1998,Home Office,Isfahan,Central,18-24,2023-03-25
+1999,Customer-1999,Consumer,Tabriz,Northwest,45-54,2023-04-27
+2000,Customer-2000,Consumer,Tabriz,Northwest,25-34,2023-05-21
+2001,Customer-2001,Student,Tehran,Central,25-34,2022-12-09
+2002,Customer-2002,Consumer,Tehran,Central,55+,2022-03-19
+2003,Customer-2003,Home Office,Isfahan,Central,25-34,2024-01-06
+2004,Customer-2004,Home Office,Tabriz,Northwest,35-44,2023-05-16
+2005,Customer-2005,Home Office,Ahvaz,Southwest,35-44,2023-04-25
+2006,Customer-2006,Corporate,Tehran,Central,35-44,2023-01-06
+2007,Customer-2007,Corporate,Tabriz,Northwest,45-54,2025-07-25
+2008,Customer-2008,Consumer,Tabriz,Northwest,25-34,2024-05-04
+2009,Customer-2009,Consumer,Isfahan,Central,45-54,2023-08-10
+2010,Customer-2010,Consumer,Tabriz,Northwest,25-34,2022-10-15
+2011,Customer-2011,Home Office,Tehran,Central,35-44,2025-01-26
+2012,Customer-2012,Consumer,Mashhad,Northeast,35-44,2025-05-28
+2013,Customer-2013,Home Office,Isfahan,Central,18-24,2022-02-15
+2014,Customer-2014,Consumer,Isfahan,Central,45-54,2025-07-25
+2015,Customer-2015,Consumer,Ahvaz,Southwest,25-34,2024-09-06
+2016,Customer-2016,Home Office,Tehran,Central,45-54,2022-05-20
+2017,Customer-2017,Home Office,Isfahan,Central,25-34,2024-11-20
+2018,Customer-2018,Consumer,Shiraz,South,45-54,2022-05-31
+2019,Customer-2019,Home Office,Tehran,Central,18-24,2022-03-13
+2020,Customer-2020,Consumer,Tehran,Central,18-24,2022-06-11
+2021,Customer-2021,Corporate,Tabriz,Northwest,45-54,2023-10-06
+2022,Customer-2022,Home Office,Tabriz,Northwest,35-44,2024-05-17
+2023,Customer-2023,Consumer,Tabriz,Northwest,45-54,2023-07-25
+2024,Customer-2024,Consumer,Isfahan,Central,18-24,2022-06-20
+2025,Customer-2025,Consumer,Tehran,Central,35-44,2022-10-06
+2026,Customer-2026,Home Office,Mashhad,Northeast,55+,2025-04-08
+2027,Customer-2027,Student,Tehran,Central,25-34,2025-09-09
+2028,Customer-2028,Consumer,Tehran,Central,45-54,2024-11-21
+2029,Customer-2029,Student,Karaj,Central,25-34,2022-05-25
+2030,Customer-2030,Consumer,Tehran,Central,35-44,2025-02-21
+2031,Customer-2031,Corporate,Tehran,Central,18-24,2024-08-26
+2032,Customer-2032,Consumer,Isfahan,Central,25-34,2024-01-07
+2033,Customer-2033,Consumer,Tehran,Central,45-54,2022-07-20
+2034,Customer-2034,Student,Isfahan,Central,18-24,2025-10-27
+2035,Customer-2035,Consumer,Tehran,Central,35-44,2023-09-12
+2036,Customer-2036,Corporate,Tehran,Central,25-34,2022-03-03
+2037,Customer-2037,Consumer,Karaj,Central,25-34,2022-10-21
+2038,Customer-2038,Consumer,Tehran,Central,25-34,2023-07-16
+2039,Customer-2039,Student,Tabriz,Northwest,18-24,2022-03-29
+2040,Customer-2040,Consumer,Tabriz,Northwest,35-44,2023-03-30
+2041,Customer-2041,Corporate,Shiraz,South,18-24,2023-10-18
+2042,Customer-2042,Consumer,Tehran,Central,25-34,2025-08-21
+2043,Customer-2043,Consumer,Shiraz,South,55+,2022-05-01
+2044,Customer-2044,Corporate,Tehran,Central,25-34,2024-03-18
+2045,Customer-2045,Consumer,Mashhad,Northeast,18-24,2025-07-06
+2046,Customer-2046,Consumer,Mashhad,Northeast,35-44,2025-02-02
+2047,Customer-2047,Student,Tehran,Central,25-34,2025-07-18
+2048,Customer-2048,Consumer,Tabriz,Northwest,35-44,2022-08-27
+2049,Customer-2049,Consumer,Tabriz,Northwest,25-34,2025-01-26
+2050,Customer-2050,Consumer,Isfahan,Central,55+,2025-10-02
+2051,Customer-2051,Consumer,Karaj,Central,55+,2023-04-02
+2052,Customer-2052,Corporate,Tehran,Central,55+,2023-11-30
+2053,Customer-2053,Home Office,Tabriz,Northwest,35-44,2024-01-14
+2054,Customer-2054,Corporate,Tehran,Central,35-44,2023-11-23
+2055,Customer-2055,Home Office,Tehran,Central,35-44,2023-02-10
+2056,Customer-2056,Consumer,Tehran,Central,35-44,2025-09-21
+2057,Customer-2057,Consumer,Tehran,Central,25-34,2025-09-01
+2058,Customer-2058,Consumer,Mashhad,Northeast,25-34,2023-06-18
+2059,Customer-2059,Corporate,Isfahan,Central,18-24,2025-02-01
+2060,Customer-2060,Consumer,Tabriz,Northwest,18-24,2023-07-11
+2061,Customer-2061,Student,Shiraz,South,25-34,2025-01-17
+2062,Customer-2062,Consumer,Shiraz,South,35-44,2024-03-29
+2063,Customer-2063,Consumer,Tabriz,Northwest,35-44,2023-10-21
+2064,Customer-2064,Home Office,Mashhad,Northeast,25-34,2022-06-29
+2065,Customer-2065,Consumer,Shiraz,South,25-34,2024-07-05
+2066,Customer-2066,Home Office,Tehran,Central,35-44,2023-03-26
+2067,Customer-2067,Consumer,Karaj,Central,25-34,2022-10-31
+2068,Customer-2068,Consumer,Ahvaz,Southwest,25-34,2022-09-28
+2069,Customer-2069,Consumer,Tehran,Central,18-24,2025-10-06
+2070,Customer-2070,Home Office,Isfahan,Central,25-34,2022-05-25
+2071,Customer-2071,Consumer,Shiraz,South,18-24,2025-01-22
+2072,Customer-2072,Consumer,Shiraz,South,18-24,2025-04-27
+2073,Customer-2073,Corporate,Shiraz,South,35-44,2022-02-13
+2074,Customer-2074,Consumer,Isfahan,Central,45-54,2024-04-05
+2075,Customer-2075,Consumer,Isfahan,Central,25-34,2024-03-19
+2076,Customer-2076,Corporate,Karaj,Central,25-34,2023-05-18
+2077,Customer-2077,Consumer,Karaj,Central,18-24,2024-07-22
+2078,Customer-2078,Home Office,Tabriz,Northwest,25-34,2023-07-27
+2079,Customer-2079,Consumer,Mashhad,Northeast,45-54,2023-09-08
+2080,Customer-2080,Consumer,Tehran,Central,25-34,2023-08-28
+2081,Customer-2081,Consumer,Tehran,Central,35-44,2025-01-25
+2082,Customer-2082,Corporate,Tehran,Central,35-44,2024-06-05
+2083,Customer-2083,Consumer,Ahvaz,Southwest,25-34,2023-06-15
+2084,Customer-2084,Consumer,Tehran,Central,25-34,2025-07-21
+2085,Customer-2085,Home Office,Isfahan,Central,35-44,2025-01-27
+2086,Customer-2086,Consumer,Ahvaz,Southwest,35-44,2025-07-29
+2087,Customer-2087,Student,Isfahan,Central,25-34,2024-10-19
+2088,Customer-2088,Corporate,Tehran,Central,45-54,2023-07-03
+2089,Customer-2089,Corporate,Tabriz,Northwest,25-34,2024-12-18
+2090,Customer-2090,Home Office,Isfahan,Central,25-34,2023-04-06
+2091,Customer-2091,Consumer,Shiraz,South,25-34,2023-01-15
+2092,Customer-2092,Home Office,Isfahan,Central,45-54,2023-09-24
+2093,Customer-2093,Consumer,Mashhad,Northeast,25-34,2025-09-19
+2094,Customer-2094,Student,Tabriz,Northwest,25-34,2024-03-06
+2095,Customer-2095,Home Office,Tehran,Central,18-24,2023-06-22
+2096,Customer-2096,Consumer,Mashhad,Northeast,25-34,2023-10-09
+2097,Customer-2097,Home Office,Tabriz,Northwest,25-34,2023-02-12
+2098,Customer-2098,Home Office,Tehran,Central,35-44,2024-07-11
+2099,Customer-2099,Home Office,Tehran,Central,25-34,2023-05-06
+2100,Customer-2100,Consumer,Isfahan,Central,25-34,2024-02-16
+2101,Customer-2101,Consumer,Shiraz,South,35-44,2023-06-02
+2102,Customer-2102,Consumer,Tehran,Central,35-44,2023-03-26
+2103,Customer-2103,Corporate,Ahvaz,Southwest,25-34,2025-09-20
+2104,Customer-2104,Home Office,Karaj,Central,25-34,2023-04-30
+2105,Customer-2105,Consumer,Ahvaz,Southwest,35-44,2022-04-09
+2106,Customer-2106,Consumer,Mashhad,Northeast,35-44,2023-06-15
+2107,Customer-2107,Consumer,Shiraz,South,25-34,2024-01-16
+2108,Customer-2108,Consumer,Tabriz,Northwest,35-44,2022-05-13
+2109,Customer-2109,Consumer,Tehran,Central,25-34,2023-03-04
+2110,Customer-2110,Consumer,Mashhad,Northeast,25-34,2022-08-21
+2111,Customer-2111,Home Office,Tehran,Central,35-44,2023-12-02
+2112,Customer-2112,Corporate,Tehran,Central,25-34,2024-10-09
+2113,Customer-2113,Consumer,Tabriz,Northwest,25-34,2025-09-17
+2114,Customer-2114,Consumer,Mashhad,Northeast,35-44,2023-06-29
+2115,Customer-2115,Corporate,Tehran,Central,18-24,2025-04-23
+2116,Customer-2116,Consumer,Tabriz,Northwest,25-34,2022-10-28
+2117,Customer-2117,Corporate,Mashhad,Northeast,18-24,2024-12-28
+2118,Customer-2118,Student,Mashhad,Northeast,25-34,2024-02-27
+2119,Customer-2119,Home Office,Tabriz,Northwest,18-24,2024-11-27
+2120,Customer-2120,Home Office,Shiraz,South,45-54,2024-11-23
+2121,Customer-2121,Consumer,Tehran,Central,35-44,2024-01-16
+2122,Customer-2122,Student,Tabriz,Northwest,35-44,2022-12-27
+2123,Customer-2123,Consumer,Tabriz,Northwest,35-44,2024-01-07
+2124,Customer-2124,Consumer,Ahvaz,Southwest,45-54,2025-03-03
+2125,Customer-2125,Student,Karaj,Central,25-34,2025-09-20
+2126,Customer-2126,Consumer,Ahvaz,Southwest,18-24,2025-07-22
+2127,Customer-2127,Consumer,Mashhad,Northeast,35-44,2022-09-12
+2128,Customer-2128,Home Office,Tehran,Central,25-34,2024-04-16
+2129,Customer-2129,Consumer,Tehran,Central,18-24,2022-05-27
+2130,Customer-2130,Consumer,Karaj,Central,25-34,2024-07-25
+2131,Customer-2131,Consumer,Isfahan,Central,25-34,2025-10-21
+2132,Customer-2132,Consumer,Karaj,Central,25-34,2022-03-15
+2133,Customer-2133,Student,Shiraz,South,45-54,2024-07-08
+2134,Customer-2134,Consumer,Ahvaz,Southwest,35-44,2025-08-16
+2135,Customer-2135,Consumer,Mashhad,Northeast,55+,2025-04-01
+2136,Customer-2136,Home Office,Shiraz,South,35-44,2023-07-04
+2137,Customer-2137,Corporate,Karaj,Central,45-54,2022-05-26
+2138,Customer-2138,Corporate,Tehran,Central,25-34,2025-07-17
+2139,Customer-2139,Consumer,Karaj,Central,45-54,2025-07-13
+2140,Customer-2140,Home Office,Tabriz,Northwest,45-54,2024-03-21
+2141,Customer-2141,Student,Tehran,Central,25-34,2025-10-02
+2142,Customer-2142,Consumer,Karaj,Central,18-24,2022-01-07
+2143,Customer-2143,Consumer,Mashhad,Northeast,25-34,2024-05-13
+2144,Customer-2144,Student,Ahvaz,Southwest,35-44,2022-02-23
+2145,Customer-2145,Home Office,Ahvaz,Southwest,25-34,2025-08-02
+2146,Customer-2146,Home Office,Tabriz,Northwest,45-54,2024-08-10
+2147,Customer-2147,Consumer,Karaj,Central,25-34,2025-07-02
+2148,Customer-2148,Corporate,Mashhad,Northeast,45-54,2024-02-27
+2149,Customer-2149,Home Office,Mashhad,Northeast,35-44,2022-04-27
+2150,Customer-2150,Consumer,Isfahan,Central,35-44,2022-02-07
+2151,Customer-2151,Home Office,Mashhad,Northeast,25-34,2023-04-15
+2152,Customer-2152,Consumer,Tabriz,Northwest,35-44,2024-11-06
+2153,Customer-2153,Home Office,Shiraz,South,18-24,2022-07-31
+2154,Customer-2154,Corporate,Tehran,Central,25-34,2025-04-08
+2155,Customer-2155,Consumer,Tabriz,Northwest,25-34,2022-12-02
+2156,Customer-2156,Home Office,Karaj,Central,35-44,2023-11-26
+2157,Customer-2157,Corporate,Mashhad,Northeast,45-54,2022-10-12
+2158,Customer-2158,Consumer,Tehran,Central,35-44,2023-10-15
+2159,Customer-2159,Corporate,Tehran,Central,45-54,2023-09-26
+2160,Customer-2160,Consumer,Mashhad,Northeast,25-34,2022-01-08
+2161,Customer-2161,Home Office,Tehran,Central,55+,2024-03-05
+2162,Customer-2162,Consumer,Ahvaz,Southwest,55+,2025-01-06
+2163,Customer-2163,Corporate,Ahvaz,Southwest,35-44,2025-08-03
+2164,Customer-2164,Student,Ahvaz,Southwest,25-34,2023-04-09
+2165,Customer-2165,Consumer,Shiraz,South,25-34,2025-05-17
+2166,Customer-2166,Consumer,Tehran,Central,18-24,2025-05-15
+2167,Customer-2167,Student,Tehran,Central,18-24,2025-10-15
+2168,Customer-2168,Consumer,Shiraz,South,45-54,2023-06-07
+2169,Customer-2169,Corporate,Tehran,Central,18-24,2025-04-06
+2170,Customer-2170,Consumer,Shiraz,South,45-54,2024-03-02
+2171,Customer-2171,Consumer,Mashhad,Northeast,25-34,2022-03-23
+2172,Customer-2172,Home Office,Tabriz,Northwest,35-44,2023-01-14
+2173,Customer-2173,Consumer,Karaj,Central,35-44,2024-07-29
+2174,Customer-2174,Consumer,Tehran,Central,18-24,2022-08-13
+2175,Customer-2175,Consumer,Tehran,Central,35-44,2023-09-01
+2176,Customer-2176,Consumer,Ahvaz,Southwest,35-44,2024-12-20
+2177,Customer-2177,Consumer,Tehran,Central,18-24,2022-07-29
+2178,Customer-2178,Corporate,Tehran,Central,35-44,2023-11-27
+2179,Customer-2179,Corporate,Shiraz,South,35-44,2022-10-28
+2180,Customer-2180,Consumer,Tehran,Central,18-24,2024-01-22
+2181,Customer-2181,Consumer,Tehran,Central,45-54,2022-12-03
+2182,Customer-2182,Student,Karaj,Central,55+,2025-09-13
+2183,Customer-2183,Home Office,Isfahan,Central,18-24,2022-04-18
+2184,Customer-2184,Corporate,Tehran,Central,25-34,2025-09-11
+2185,Customer-2185,Consumer,Tehran,Central,55+,2025-01-13
+2186,Customer-2186,Corporate,Isfahan,Central,25-34,2025-04-12
+2187,Customer-2187,Student,Isfahan,Central,45-54,2025-04-07
+2188,Customer-2188,Consumer,Tabriz,Northwest,35-44,2022-09-20
+2189,Customer-2189,Consumer,Tabriz,Northwest,18-24,2025-07-27
+2190,Customer-2190,Home Office,Tabriz,Northwest,45-54,2024-04-11
+2191,Customer-2191,Student,Mashhad,Northeast,25-34,2025-09-09
+2192,Customer-2192,Corporate,Ahvaz,Southwest,35-44,2025-05-14
+2193,Customer-2193,Consumer,Tehran,Central,45-54,2024-03-22
+2194,Customer-2194,Student,Tehran,Central,35-44,2023-06-09
+2195,Customer-2195,Home Office,Tabriz,Northwest,35-44,2022-06-14
+2196,Customer-2196,Consumer,Mashhad,Northeast,18-24,2022-05-22
+2197,Customer-2197,Consumer,Tehran,Central,25-34,2023-06-30
+2198,Customer-2198,Consumer,Shiraz,South,55+,2025-02-09
+2199,Customer-2199,Consumer,Ahvaz,Southwest,25-34,2023-12-09
+2200,Customer-2200,Consumer,Shiraz,South,25-34,2023-11-06
+2201,Customer-2201,Home Office,Mashhad,Northeast,18-24,2022-12-09
+2202,Customer-2202,Home Office,Tabriz,Northwest,25-34,2024-03-01
+2203,Customer-2203,Consumer,Tehran,Central,25-34,2024-06-12
+2204,Customer-2204,Corporate,Ahvaz,Southwest,35-44,2025-10-07
+2205,Customer-2205,Consumer,Karaj,Central,35-44,2024-10-18
+2206,Customer-2206,Consumer,Tehran,Central,35-44,2024-04-30
+2207,Customer-2207,Home Office,Shiraz,South,18-24,2025-06-28
+2208,Customer-2208,Corporate,Shiraz,South,25-34,2023-08-18
+2209,Customer-2209,Student,Isfahan,Central,45-54,2025-08-01
+2210,Customer-2210,Consumer,Tabriz,Northwest,45-54,2023-06-02
+2211,Customer-2211,Consumer,Shiraz,South,55+,2022-06-28
+2212,Customer-2212,Consumer,Isfahan,Central,55+,2023-08-08
+2213,Customer-2213,Student,Shiraz,South,25-34,2022-06-30
+2214,Customer-2214,Home Office,Mashhad,Northeast,55+,2022-06-15
+2215,Customer-2215,Consumer,Isfahan,Central,18-24,2025-05-18
+2216,Customer-2216,Consumer,Shiraz,South,18-24,2025-01-17
+2217,Customer-2217,Student,Tabriz,Northwest,25-34,2022-11-06
+2218,Customer-2218,Consumer,Tehran,Central,55+,2025-03-18
+2219,Customer-2219,Consumer,Ahvaz,Southwest,45-54,2022-04-07
+2220,Customer-2220,Home Office,Tehran,Central,25-34,2023-02-03
+2221,Customer-2221,Corporate,Mashhad,Northeast,18-24,2024-09-15
+2222,Customer-2222,Consumer,Isfahan,Central,45-54,2023-03-02
+2223,Customer-2223,Corporate,Tehran,Central,18-24,2024-10-19
+2224,Customer-2224,Home Office,Shiraz,South,25-34,2025-05-09
+2225,Customer-2225,Home Office,Isfahan,Central,25-34,2022-04-03
+2226,Customer-2226,Consumer,Isfahan,Central,35-44,2022-02-03
+2227,Customer-2227,Corporate,Mashhad,Northeast,25-34,2025-08-09
+2228,Customer-2228,Consumer,Tehran,Central,25-34,2023-12-30
+2229,Customer-2229,Consumer,Isfahan,Central,35-44,2023-12-11
+2230,Customer-2230,Consumer,Tabriz,Northwest,35-44,2023-10-12
+2231,Customer-2231,Consumer,Isfahan,Central,25-34,2023-08-31
+2232,Customer-2232,Consumer,Ahvaz,Southwest,18-24,2024-08-24
+2233,Customer-2233,Student,Tabriz,Northwest,45-54,2024-03-22
+2234,Customer-2234,Consumer,Isfahan,Central,18-24,2022-08-17
+2235,Customer-2235,Consumer,Tabriz,Northwest,18-24,2024-05-27
+2236,Customer-2236,Consumer,Tehran,Central,35-44,2024-07-24
+2237,Customer-2237,Consumer,Isfahan,Central,25-34,2022-06-09
+2238,Customer-2238,Consumer,Tabriz,Northwest,18-24,2023-06-12
+2239,Customer-2239,Consumer,Shiraz,South,25-34,2025-01-11
+2240,Customer-2240,Consumer,Tehran,Central,45-54,2024-05-16
+2241,Customer-2241,Corporate,Tehran,Central,25-34,2022-07-10
+2242,Customer-2242,Corporate,Shiraz,South,25-34,2022-02-26
+2243,Customer-2243,Home Office,Karaj,Central,25-34,2024-03-24
+2244,Customer-2244,Home Office,Tehran,Central,35-44,2023-10-09
+2245,Customer-2245,Consumer,Ahvaz,Southwest,35-44,2025-09-07
+2246,Customer-2246,Consumer,Tabriz,Northwest,18-24,2024-01-02
+2247,Customer-2247,Corporate,Isfahan,Central,45-54,2025-07-28
+2248,Customer-2248,Corporate,Karaj,Central,25-34,2022-10-28
+2249,Customer-2249,Student,Shiraz,South,25-34,2023-09-19
+2250,Customer-2250,Corporate,Shiraz,South,25-34,2022-07-15
+2251,Customer-2251,Consumer,Tehran,Central,18-24,2024-03-14
+2252,Customer-2252,Consumer,Tabriz,Northwest,55+,2022-09-21
+2253,Customer-2253,Consumer,Mashhad,Northeast,35-44,2023-11-21
+2254,Customer-2254,Consumer,Shiraz,South,35-44,2023-04-27
+2255,Customer-2255,Consumer,Mashhad,Northeast,25-34,2022-09-18
+2256,Customer-2256,Consumer,Isfahan,Central,18-24,2022-05-16
+2257,Customer-2257,Consumer,Tehran,Central,35-44,2023-12-18
+2258,Customer-2258,Consumer,Karaj,Central,45-54,2025-08-19
+2259,Customer-2259,Consumer,Isfahan,Central,35-44,2022-10-06
+2260,Customer-2260,Consumer,Mashhad,Northeast,18-24,2023-07-21
+2261,Customer-2261,Corporate,Shiraz,South,55+,2022-11-11
+2262,Customer-2262,Home Office,Mashhad,Northeast,35-44,2025-02-06
+2263,Customer-2263,Consumer,Isfahan,Central,25-34,2023-08-04
+2264,Customer-2264,Corporate,Isfahan,Central,35-44,2025-09-26
+2265,Customer-2265,Home Office,Shiraz,South,25-34,2022-12-10
+2266,Customer-2266,Consumer,Shiraz,South,25-34,2022-04-24
+2267,Customer-2267,Consumer,Tehran,Central,45-54,2024-03-26
+2268,Customer-2268,Consumer,Tehran,Central,25-34,2024-07-01
+2269,Customer-2269,Consumer,Ahvaz,Southwest,35-44,2025-10-19
+2270,Customer-2270,Consumer,Tabriz,Northwest,25-34,2025-05-04
+2271,Customer-2271,Consumer,Tehran,Central,25-34,2025-05-22
+2272,Customer-2272,Consumer,Ahvaz,Southwest,35-44,2024-06-06
+2273,Customer-2273,Corporate,Mashhad,Northeast,18-24,2023-05-19
+2274,Customer-2274,Corporate,Tehran,Central,55+,2023-08-24
+2275,Customer-2275,Corporate,Mashhad,Northeast,35-44,2022-07-07
+2276,Customer-2276,Home Office,Mashhad,Northeast,45-54,2023-08-27
+2277,Customer-2277,Consumer,Shiraz,South,35-44,2023-05-26
+2278,Customer-2278,Consumer,Shiraz,South,25-34,2022-02-20
+2279,Customer-2279,Consumer,Shiraz,South,25-34,2022-10-14
+2280,Customer-2280,Consumer,Karaj,Central,25-34,2024-01-19
+2281,Customer-2281,Consumer,Tabriz,Northwest,45-54,2023-06-02
+2282,Customer-2282,Consumer,Tehran,Central,45-54,2025-10-22
+2283,Customer-2283,Consumer,Ahvaz,Southwest,18-24,2023-11-01
+2284,Customer-2284,Corporate,Tehran,Central,18-24,2025-09-04
+2285,Customer-2285,Consumer,Tehran,Central,25-34,2024-07-13
+2286,Customer-2286,Consumer,Tehran,Central,45-54,2022-02-26
+2287,Customer-2287,Consumer,Tehran,Central,35-44,2022-10-12
+2288,Customer-2288,Corporate,Isfahan,Central,35-44,2024-09-15
+2289,Customer-2289,Consumer,Ahvaz,Southwest,25-34,2024-02-03
+2290,Customer-2290,Consumer,Mashhad,Northeast,18-24,2023-02-27
+2291,Customer-2291,Home Office,Shiraz,South,55+,2024-01-01
+2292,Customer-2292,Consumer,Mashhad,Northeast,18-24,2025-06-18
+2293,Customer-2293,Home Office,Shiraz,South,45-54,2023-06-29
+2294,Customer-2294,Consumer,Tabriz,Northwest,25-34,2022-03-05
+2295,Customer-2295,Home Office,Isfahan,Central,18-24,2023-03-12
+2296,Customer-2296,Consumer,Shiraz,South,18-24,2025-08-03
+2297,Customer-2297,Consumer,Mashhad,Northeast,25-34,2024-12-02
+2298,Customer-2298,Consumer,Mashhad,Northeast,45-54,2025-03-18
+2299,Customer-2299,Consumer,Tehran,Central,18-24,2025-06-30
+2300,Customer-2300,Home Office,Tehran,Central,25-34,2022-06-14
+2301,Customer-2301,Consumer,Shiraz,South,35-44,2023-01-31
+2302,Customer-2302,Consumer,Tehran,Central,45-54,2022-03-25
+2303,Customer-2303,Consumer,Tehran,Central,25-34,2022-01-07
+2304,Customer-2304,Home Office,Mashhad,Northeast,25-34,2025-03-14
+2305,Customer-2305,Consumer,Tabriz,Northwest,18-24,2025-08-04
+2306,Customer-2306,Student,Mashhad,Northeast,18-24,2022-08-07
+2307,Customer-2307,Student,Tehran,Central,18-24,2024-10-08
+2308,Customer-2308,Home Office,Tabriz,Northwest,35-44,2024-01-19
+2309,Customer-2309,Student,Shiraz,South,18-24,2022-04-07
+2310,Customer-2310,Corporate,Shiraz,South,35-44,2025-07-06
+2311,Customer-2311,Consumer,Isfahan,Central,25-34,2025-05-04
+2312,Customer-2312,Corporate,Shiraz,South,25-34,2024-03-05
+2313,Customer-2313,Student,Mashhad,Northeast,18-24,2024-09-18
+2314,Customer-2314,Consumer,Tehran,Central,55+,2023-07-11
+2315,Customer-2315,Consumer,Shiraz,South,25-34,2025-01-14
+2316,Customer-2316,Home Office,Isfahan,Central,35-44,2023-09-16
+2317,Customer-2317,Home Office,Shiraz,South,45-54,2025-10-16
+2318,Customer-2318,Consumer,Tehran,Central,25-34,2022-03-30
+2319,Customer-2319,Consumer,Tabriz,Northwest,35-44,2022-08-30
+2320,Customer-2320,Consumer,Mashhad,Northeast,55+,2025-09-18
+2321,Customer-2321,Consumer,Tehran,Central,35-44,2023-02-09
+2322,Customer-2322,Home Office,Isfahan,Central,18-24,2023-03-11
+2323,Customer-2323,Home Office,Tabriz,Northwest,35-44,2025-01-12
+2324,Customer-2324,Home Office,Tehran,Central,35-44,2022-09-23
+2325,Customer-2325,Consumer,Karaj,Central,18-24,2023-12-20
+2326,Customer-2326,Corporate,Tehran,Central,25-34,2023-02-05
+2327,Customer-2327,Corporate,Tabriz,Northwest,18-24,2022-10-05
+2328,Customer-2328,Home Office,Tehran,Central,25-34,2025-09-12
+2329,Customer-2329,Home Office,Karaj,Central,55+,2022-10-07
+2330,Customer-2330,Home Office,Isfahan,Central,35-44,2022-05-13
+2331,Customer-2331,Corporate,Isfahan,Central,25-34,2024-08-01
+2332,Customer-2332,Home Office,Tehran,Central,35-44,2025-04-29
+2333,Customer-2333,Corporate,Shiraz,South,25-34,2022-06-28
+2334,Customer-2334,Consumer,Tehran,Central,35-44,2024-09-17
+2335,Customer-2335,Consumer,Mashhad,Northeast,18-24,2024-01-28
+2336,Customer-2336,Home Office,Shiraz,South,18-24,2025-03-08
+2337,Customer-2337,Home Office,Tabriz,Northwest,25-34,2022-06-27
+2338,Customer-2338,Consumer,Tehran,Central,35-44,2025-09-28
+2339,Customer-2339,Consumer,Isfahan,Central,25-34,2024-05-16
+2340,Customer-2340,Consumer,Tehran,Central,25-34,2025-03-25
+2341,Customer-2341,Student,Tehran,Central,25-34,2023-05-22
+2342,Customer-2342,Home Office,Karaj,Central,18-24,2025-08-13
+2343,Customer-2343,Corporate,Tabriz,Northwest,18-24,2024-05-26
+2344,Customer-2344,Home Office,Shiraz,South,18-24,2022-06-27
+2345,Customer-2345,Consumer,Tehran,Central,35-44,2025-07-16
+2346,Customer-2346,Consumer,Karaj,Central,55+,2025-01-19
+2347,Customer-2347,Consumer,Shiraz,South,18-24,2023-02-25
+2348,Customer-2348,Consumer,Isfahan,Central,18-24,2024-02-03
+2349,Customer-2349,Student,Tehran,Central,25-34,2023-06-28
+2350,Customer-2350,Home Office,Isfahan,Central,18-24,2024-01-31
+2351,Customer-2351,Consumer,Isfahan,Central,45-54,2025-09-13
+2352,Customer-2352,Consumer,Ahvaz,Southwest,45-54,2025-06-12
+2353,Customer-2353,Consumer,Isfahan,Central,25-34,2022-10-29
+2354,Customer-2354,Consumer,Ahvaz,Southwest,35-44,2025-09-22
+2355,Customer-2355,Student,Isfahan,Central,45-54,2023-09-06
+2356,Customer-2356,Corporate,Isfahan,Central,35-44,2024-09-13
+2357,Customer-2357,Consumer,Mashhad,Northeast,25-34,2024-12-05
+2358,Customer-2358,Consumer,Tehran,Central,45-54,2023-11-08
+2359,Customer-2359,Home Office,Tehran,Central,35-44,2023-10-02
+2360,Customer-2360,Consumer,Tehran,Central,25-34,2023-10-01
+2361,Customer-2361,Student,Isfahan,Central,45-54,2025-04-22
+2362,Customer-2362,Corporate,Mashhad,Northeast,45-54,2023-06-25
+2363,Customer-2363,Corporate,Shiraz,South,45-54,2023-01-27
+2364,Customer-2364,Corporate,Shiraz,South,18-24,2023-05-22
+2365,Customer-2365,Consumer,Isfahan,Central,35-44,2022-09-30
+2366,Customer-2366,Consumer,Isfahan,Central,35-44,2023-07-03
+2367,Customer-2367,Consumer,Tehran,Central,45-54,2022-06-09
+2368,Customer-2368,Student,Tabriz,Northwest,18-24,2022-05-06
+2369,Customer-2369,Home Office,Tabriz,Northwest,25-34,2024-10-10
+2370,Customer-2370,Home Office,Shiraz,South,25-34,2022-04-19
+2371,Customer-2371,Corporate,Mashhad,Northeast,25-34,2024-03-06
+2372,Customer-2372,Home Office,Tabriz,Northwest,18-24,2024-12-27
+2373,Customer-2373,Consumer,Tehran,Central,45-54,2024-10-11
+2374,Customer-2374,Consumer,Tehran,Central,18-24,2023-09-17
+2375,Customer-2375,Consumer,Tabriz,Northwest,18-24,2022-09-29
+2376,Customer-2376,Consumer,Tehran,Central,25-34,2025-07-26
+2377,Customer-2377,Consumer,Tehran,Central,35-44,2025-03-15
+2378,Customer-2378,Consumer,Tehran,Central,18-24,2024-05-07
+2379,Customer-2379,Consumer,Tehran,Central,25-34,2022-05-02
+2380,Customer-2380,Consumer,Tehran,Central,45-54,2022-02-19
+2381,Customer-2381,Consumer,Tabriz,Northwest,35-44,2023-03-18
+2382,Customer-2382,Consumer,Isfahan,Central,35-44,2022-08-09
+2383,Customer-2383,Consumer,Tehran,Central,18-24,2025-04-19
+2384,Customer-2384,Consumer,Isfahan,Central,25-34,2022-10-16
+2385,Customer-2385,Consumer,Tehran,Central,45-54,2023-01-31
+2386,Customer-2386,Student,Tehran,Central,35-44,2025-09-28
+2387,Customer-2387,Corporate,Tehran,Central,45-54,2025-02-19
+2388,Customer-2388,Consumer,Tehran,Central,18-24,2022-11-03
+2389,Customer-2389,Consumer,Shiraz,South,55+,2023-06-21
+2390,Customer-2390,Student,Tehran,Central,45-54,2023-12-24
+2391,Customer-2391,Consumer,Isfahan,Central,45-54,2024-07-18
+2392,Customer-2392,Consumer,Tehran,Central,25-34,2025-08-03
+2393,Customer-2393,Consumer,Mashhad,Northeast,55+,2025-05-04
+2394,Customer-2394,Student,Tabriz,Northwest,25-34,2025-09-30
+2395,Customer-2395,Home Office,Isfahan,Central,25-34,2022-02-26
+2396,Customer-2396,Corporate,Tehran,Central,35-44,2022-11-27
+2397,Customer-2397,Consumer,Isfahan,Central,35-44,2024-02-28
+2398,Customer-2398,Consumer,Isfahan,Central,25-34,2022-03-10
+2399,Customer-2399,Consumer,Tabriz,Northwest,35-44,2023-05-13
+2400,Customer-2400,Consumer,Tehran,Central,35-44,2022-08-04
+2401,Customer-2401,Consumer,Karaj,Central,35-44,2025-07-30
+2402,Customer-2402,Consumer,Tehran,Central,35-44,2022-03-30
+2403,Customer-2403,Consumer,Tehran,Central,55+,2022-07-27
+2404,Customer-2404,Consumer,Tehran,Central,35-44,2022-10-01
+2405,Customer-2405,Corporate,Tabriz,Northwest,35-44,2022-07-28
+2406,Customer-2406,Consumer,Tabriz,Northwest,45-54,2024-03-06
+2407,Customer-2407,Consumer,Shiraz,South,45-54,2023-05-26
+2408,Customer-2408,Home Office,Shiraz,South,35-44,2025-07-01
+2409,Customer-2409,Corporate,Mashhad,Northeast,18-24,2023-01-01
+2410,Customer-2410,Home Office,Tabriz,Northwest,35-44,2024-01-23
+2411,Customer-2411,Consumer,Shiraz,South,45-54,2024-07-13
+2412,Customer-2412,Consumer,Mashhad,Northeast,18-24,2024-05-26
+2413,Customer-2413,Corporate,Mashhad,Northeast,18-24,2025-01-19
+2414,Customer-2414,Student,Isfahan,Central,25-34,2022-10-10
+2415,Customer-2415,Consumer,Tehran,Central,25-34,2023-12-12
+2416,Customer-2416,Consumer,Ahvaz,Southwest,18-24,2025-01-25
+2417,Customer-2417,Consumer,Shiraz,South,35-44,2025-04-23
+2418,Customer-2418,Consumer,Tehran,Central,25-34,2024-05-14
+2419,Customer-2419,Student,Tehran,Central,35-44,2024-07-01
+2420,Customer-2420,Consumer,Tehran,Central,45-54,2025-04-24
+2421,Customer-2421,Home Office,Tehran,Central,35-44,2024-05-24
+2422,Customer-2422,Corporate,Isfahan,Central,35-44,2025-08-21
+2423,Customer-2423,Corporate,Isfahan,Central,35-44,2022-06-28
+2424,Customer-2424,Consumer,Tabriz,Northwest,18-24,2023-05-03
+2425,Customer-2425,Corporate,Tehran,Central,25-34,2022-06-07
+2426,Customer-2426,Home Office,Isfahan,Central,25-34,2022-05-07
+2427,Customer-2427,Student,Shiraz,South,35-44,2023-10-23
+2428,Customer-2428,Consumer,Isfahan,Central,35-44,2022-11-13
+2429,Customer-2429,Student,Tehran,Central,35-44,2023-07-25
+2430,Customer-2430,Consumer,Karaj,Central,55+,2023-09-05
+2431,Customer-2431,Student,Tehran,Central,25-34,2024-05-19
+2432,Customer-2432,Consumer,Shiraz,South,25-34,2025-08-16
+2433,Customer-2433,Home Office,Mashhad,Northeast,25-34,2025-04-04
+2434,Customer-2434,Consumer,Tehran,Central,25-34,2023-06-14
+2435,Customer-2435,Consumer,Tabriz,Northwest,18-24,2023-04-01
+2436,Customer-2436,Consumer,Isfahan,Central,35-44,2024-12-15
+2437,Customer-2437,Consumer,Karaj,Central,18-24,2022-06-23
+2438,Customer-2438,Consumer,Tehran,Central,25-34,2024-01-27
+2439,Customer-2439,Consumer,Shiraz,South,25-34,2023-08-16
+2440,Customer-2440,Corporate,Mashhad,Northeast,35-44,2022-09-13
+2441,Customer-2441,Consumer,Tehran,Central,18-24,2024-05-13
+2442,Customer-2442,Consumer,Tehran,Central,18-24,2023-03-26
+2443,Customer-2443,Home Office,Tehran,Central,55+,2022-09-17
+2444,Customer-2444,Corporate,Mashhad,Northeast,35-44,2024-07-03
+2445,Customer-2445,Corporate,Shiraz,South,18-24,2022-09-01
+2446,Customer-2446,Consumer,Tabriz,Northwest,25-34,2024-07-30
+2447,Customer-2447,Consumer,Mashhad,Northeast,18-24,2022-08-15
+2448,Customer-2448,Consumer,Ahvaz,Southwest,25-34,2023-09-01
+2449,Customer-2449,Consumer,Shiraz,South,35-44,2025-02-05
+2450,Customer-2450,Consumer,Isfahan,Central,25-34,2022-11-17
+2451,Customer-2451,Home Office,Tabriz,Northwest,25-34,2024-12-10
+2452,Customer-2452,Corporate,Isfahan,Central,18-24,2024-10-07
+2453,Customer-2453,Home Office,Tehran,Central,45-54,2025-06-17
+2454,Customer-2454,Consumer,Shiraz,South,55+,2022-08-25
+2455,Customer-2455,Consumer,Mashhad,Northeast,25-34,2024-09-28
+2456,Customer-2456,Consumer,Tehran,Central,35-44,2025-08-04
+2457,Customer-2457,Home Office,Tabriz,Northwest,25-34,2024-12-04
+2458,Customer-2458,Corporate,Isfahan,Central,25-34,2022-09-21
+2459,Customer-2459,Corporate,Tehran,Central,25-34,2025-02-25
+2460,Customer-2460,Home Office,Tehran,Central,18-24,2022-05-31
+2461,Customer-2461,Consumer,Tehran,Central,55+,2024-04-04
+2462,Customer-2462,Consumer,Mashhad,Northeast,45-54,2023-11-28
+2463,Customer-2463,Consumer,Mashhad,Northeast,25-34,2024-01-14
+2464,Customer-2464,Consumer,Tehran,Central,18-24,2023-12-29
+2465,Customer-2465,Corporate,Isfahan,Central,18-24,2022-02-14
+2466,Customer-2466,Home Office,Isfahan,Central,45-54,2023-12-13
+2467,Customer-2467,Consumer,Tehran,Central,25-34,2025-08-04
+2468,Customer-2468,Home Office,Ahvaz,Southwest,25-34,2023-09-04
+2469,Customer-2469,Corporate,Shiraz,South,55+,2023-01-23
+2470,Customer-2470,Consumer,Isfahan,Central,35-44,2025-10-24
+2471,Customer-2471,Corporate,Karaj,Central,25-34,2022-05-19
+2472,Customer-2472,Consumer,Tehran,Central,45-54,2023-11-12
+2473,Customer-2473,Consumer,Tabriz,Northwest,18-24,2023-12-19
+2474,Customer-2474,Consumer,Tehran,Central,35-44,2023-11-01
+2475,Customer-2475,Home Office,Tehran,Central,55+,2025-07-14
+2476,Customer-2476,Home Office,Tehran,Central,25-34,2023-08-14
+2477,Customer-2477,Student,Tehran,Central,25-34,2025-09-24
+2478,Customer-2478,Consumer,Tabriz,Northwest,18-24,2022-04-04
+2479,Customer-2479,Consumer,Tehran,Central,35-44,2024-10-24
+2480,Customer-2480,Consumer,Mashhad,Northeast,18-24,2024-04-10
+2481,Customer-2481,Consumer,Tehran,Central,45-54,2022-12-03
+2482,Customer-2482,Consumer,Shiraz,South,35-44,2022-11-16
+2483,Customer-2483,Consumer,Tehran,Central,45-54,2024-10-04
+2484,Customer-2484,Consumer,Ahvaz,Southwest,35-44,2024-06-11
+2485,Customer-2485,Home Office,Tehran,Central,18-24,2024-05-05
+2486,Customer-2486,Consumer,Ahvaz,Southwest,25-34,2022-03-13
+2487,Customer-2487,Corporate,Mashhad,Northeast,55+,2024-04-17
+2488,Customer-2488,Student,Karaj,Central,45-54,2025-10-05
+2489,Customer-2489,Consumer,Ahvaz,Southwest,18-24,2022-01-25
+2490,Customer-2490,Home Office,Ahvaz,Southwest,25-34,2023-10-19
+2491,Customer-2491,Consumer,Tehran,Central,35-44,2023-11-24
+2492,Customer-2492,Consumer,Karaj,Central,18-24,2025-06-09
+2493,Customer-2493,Consumer,Shiraz,South,35-44,2023-01-31
+2494,Customer-2494,Consumer,Mashhad,Northeast,18-24,2023-10-28
+2495,Customer-2495,Home Office,Mashhad,Northeast,45-54,2024-10-01
+2496,Customer-2496,Home Office,Karaj,Central,25-34,2022-03-26
+2497,Customer-2497,Consumer,Tabriz,Northwest,35-44,2025-01-26
+2498,Customer-2498,Consumer,Tabriz,Northwest,35-44,2025-02-25
+2499,Customer-2499,Consumer,Shiraz,South,25-34,2024-10-04
+2500,Customer-2500,Consumer,Isfahan,Central,25-34,2024-06-26
