@@ -55,7 +55,21 @@ The [`deep-learning/`](deep-learning/) folder contains executed TensorFlow/Keras
 
 See the [deep-learning README](deep-learning/README.md) for architectures, dataset notes, and how to run the notebooks. The full gender-recognition image set (58,658 images) is distributed as `cnn.zip` in the [GitHub Release](https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0).
 
-### 3. Bandit algorithms and association-rule mining
+### 3. Computer Vision (OpenCV)
+
+The [`computer-vision/`](computer-vision/) folder contains seven executed OpenCV notebooks. Images come from the `scikit-image` sample bundle or are generated in-notebook (synthetic scenes labelled, with ground truth), so everything runs from the repository alone:
+
+- [Image fundamentals and color spaces](computer-vision/01-image-fundamentals-and-color-spaces.ipynb) — channels, BGR/RGB/HSV, alpha compositing, bitwise masking, blending and gamma
+- [Binary processing and contours](computer-vision/02-binary-processing-and-contours.ipynb) — global/Otsu/adaptive thresholding, morphology, contour geometry, Sudoku grid recovery (morphology error 1.03% → 0.19% vs ground truth)
+- [Coin counting and color segmentation](computer-vision/03-coin-counting-and-color-segmentation.ipynb) — synthetic coins counted 18/18, real-photo contour vs blob comparison, HSV pepper segmentation at IoU 1.000 vs ground truth
+- [License plate detection](computer-vision/04-license-plate-detection.ipynb) — Canny → morphology → geometric filtering pipeline (plate IoU 0.823 vs ground truth, OCR-ready character segmentation)
+- [Filtering, enhancement and denoising](computer-vision/05-filtering-enhancement-and-denoising.ipynb) — blur family, CLAHE, PSNR denoising benchmark (NL-means 28.55 dB Gaussian noise; median 27.90 dB salt-and-pepper)
+- [Edge detection and Hough transform](computer-vision/06-edge-detection-and-hough-transform.ipynb) — Sobel/Laplacian/Canny, Hough lane lines and coin circles with threshold sensitivity
+- [Feature detection and matching](computer-vision/07-feature-detection-and-matching.ipynb) — Shi-Tomasi/Harris corners, ORB/SIFT, RANSAC homography (98.3% inliers, rotation/scale recovered), template matching at 0 px error
+
+See the [computer-vision README](computer-vision/README.md) for techniques, measured results, and how to run the notebooks.
+
+### 4. Bandit algorithms and association-rule mining
 
 The `DEP Learning/` folder contains notebooks for:
 
@@ -66,11 +80,11 @@ The `DEP Learning/` folder contains notebooks for:
 - Binary and weighted Market Basket analysis
 - ECLAT frequent-itemset mining
 
-### 4. Natural Language Processing
+### 5. Natural Language Processing
 
 - NLP fundamentals, text cleaning, and a Bag-of-Words workflow in `NLP/natural_language_processing.ipynb`.
 
-### 5. Data preprocessing
+### 6. Data preprocessing
 
 The [`preprocessing/`](preprocessing/) folder contains leakage-safe preprocessing workflows built with sklearn `Pipeline` and `ColumnTransformer`, each ending in an evaluated baseline model:
 
@@ -80,7 +94,7 @@ The [`preprocessing/`](preprocessing/) folder contains leakage-safe preprocessin
 
 See the [preprocessing README](preprocessing/README.md) for techniques, results, and how to run the notebooks.
 
-### 6. Included CSV datasets
+### 7. Included CSV datasets
 
 | File | Description |
 |---|---|
@@ -99,6 +113,19 @@ See the [preprocessing README](preprocessing/README.md) for techniques, results,
 - `machine-learning/04-decision-tree-play-tennis.ipynb`
 - `machine-learning/05-gradient-descent-and-svr.ipynb`
 - `machine-learning/06-clustering-and-pca.ipynb`
+
+</details>
+
+<details>
+<summary><strong>Computer Vision — computer-vision/</strong></summary>
+
+- `computer-vision/01-image-fundamentals-and-color-spaces.ipynb`
+- `computer-vision/02-binary-processing-and-contours.ipynb`
+- `computer-vision/03-coin-counting-and-color-segmentation.ipynb`
+- `computer-vision/04-license-plate-detection.ipynb`
+- `computer-vision/05-filtering-enhancement-and-denoising.ipynb`
+- `computer-vision/06-edge-detection-and-hough-transform.ipynb`
+- `computer-vision/07-feature-detection-and-matching.ipynb`
 
 </details>
 
