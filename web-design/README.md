@@ -1,27 +1,30 @@
 # Web Design & Development
 
-Responsive, Persian RTL websites with distinct visual identities and real interactive logic — built alongside my AI/computer-vision work. Every demo below is a single self-contained HTML file (HTML/CSS/JavaScript, no external images; visuals are CSS/SVG), fully responsive, with SEO meta, accessibility basics (ARIA, keyboard support, `prefers-reduced-motion`) and tested client-side logic.
+Responsive, Persian RTL websites with distinct visual identities and real interactive logic — built alongside my AI/computer-vision work. Each website below lives in its **own standalone GitHub repository** with two versions: a self-contained HTML/CSS/JavaScript live site (no external images; visuals are CSS/SVG) and a full Django backend. All are fully responsive Persian RTL, with SEO meta, accessibility basics (ARIA, keyboard support, `prefers-reduced-motion`), tested client-side logic and Django tests in CI.
 
 ## Live demo websites
 
-| Website | Design | Key features | Live |
-|---|---|---|---|
-| **آوا مارکت — E-commerce store** | Warm cream/terracotta editorial | 15 products with SVG illustrations, live search/filter/sort, quick-view modal, cart drawer with quantities, `DEMO10` discount code, free-shipping threshold, wishlist, checkout validation + order confirmation | [Open shop](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/shop.html) |
-| **زرّین — Fine-dining restaurant** | Dark charcoal/gold, candlelit | 29-item tabbed menu, chef specials, CSS-art gallery, chefs, auto testimonials slider, reservation form with full validation + confirmation code, hours/location, FAQ | [Open restaurant](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/restaurant.html) |
-| **آشیان‌یار — Real-estate platform** | Modern blue/white proptech | 12 listings across 4 cities, search + city/type/price/rooms filters, details modal with tour-request validation, favorites, live mortgage calculator, agents, animated stats | [Open real estate](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/real-estate.html) |
+| Website | Design | Key features | Live | Repository |
+|---|---|---|---|---|
+| **آوا مارکت — E-commerce store** | Warm cream/terracotta editorial | 15 products with SVG illustrations, live search/filter/sort, quick-view modal, cart drawer with quantities, `DEMO10` discount code, free-shipping threshold, separate wishlist & special-offers pages, checkout validation + order confirmation | [Open shop](https://amirmzvj.github.io/ava-market-ecommerce/) | [ava-market-ecommerce](https://github.com/amirmzvj/ava-market-ecommerce) |
+| **زرّین — Fine-dining restaurant** | Dark charcoal/gold, candlelit | 29-item tabbed menu, chef specials, CSS-art gallery, chefs, auto testimonials slider, reservation form with full validation + confirmation code, hours/location, FAQ | [Open restaurant](https://amirmzvj.github.io/zarrin-restaurant/) | [zarrin-restaurant](https://github.com/amirmzvj/zarrin-restaurant) |
+| **آشیان‌یار — Real-estate platform** | Modern blue/white proptech | 12 listings across 4 cities, search + city/type/price/rooms filters, details modal with tour-request validation, favorites, separate submit-listing & mortgage-calculator pages, agents, animated stats | [Open real estate](https://amirmzvj.github.io/ashianyar-real-estate/) | [ashianyar-real-estate](https://github.com/amirmzvj/ashianyar-real-estate) |
 
-All three brands are fictional demos, clearly labelled as such on each page. Source: [`docs/shop.html`](../docs/shop.html), [`docs/restaurant.html`](../docs/restaurant.html), [`docs/real-estate.html`](../docs/real-estate.html).
+All three brands are fictional portfolio demo projects (noted in each repo's README). Each repo contains the live static site at its root (`index.html`) and the Django backend under `django/`.
 
 ## Django versions (HTML/CSS/JavaScript + Django)
 
-The same three websites also exist as a complete, runnable **Django** project in [`django-sites/`](django-sites/): three apps (`shop`, `restaurant`, `real_estate`) with models (Product/Order, MenuItem/Reservation, Listing/Agent), migrations, admin, session cart, reservation and checkout forms, favorites, a mortgage-calculator JSON API, distinct templates/static CSS/JS per site, an idempotent `seed_demo` command, and 21 Django tests. The static Pages versions above are the public live demos; the Django version runs locally (or deploys to any Django host):
+Each standalone repo contains a complete, runnable **Django** backend under `django/` (models Product/Order, MenuItem/Reservation, Listing/Agent; migrations, admin, session cart/wishlist/favorites, validated forms, a mortgage-calculator JSON API, an idempotent `seed_demo` command, and tests — 12 + 4 + 10 = 26 across the three repos, run in CI). The static Pages versions above are the public live sites; the Django versions run locally (or deploy to any Django host):
 
 ```bash
-cd web-design/django-sites
+git clone https://github.com/amirmzvj/ava-market-ecommerce.git
+cd ava-market-ecommerce/django
 pip install -r requirements.txt
 python manage.py migrate && python manage.py seed_demo
 python manage.py runserver
 ```
+
+A combined three-app Django project is also kept in [`django-sites/`](django-sites/) in this portfolio.
 
 ## Client website
 
