@@ -3,6 +3,7 @@
 A practical portfolio of Python and Jupyter Notebook work across **Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, data preprocessing, interactive Dash dashboards, Power BI business intelligence, gradient boosting (XGBoost/LightGBM), multi-armed bandits, association-rule mining, and SHAP explainability**.
 
 <p align="left">
+  <a href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/actions/workflows/ci.yml"><img src="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0"><img src="https://img.shields.io/github/v/release/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-?label=GitHub%20Release&color=181717" alt="Latest GitHub release"></a>
   <a href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-"><img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white" alt="GitHub repository"></a>
 </p>
@@ -11,7 +12,7 @@ A practical portfolio of Python and Jupyter Notebook work across **Machine Learn
 
 | Resource | What you will find |
 |---|---|
-| [Live demos](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/) | Four interactive pages in [`docs/`](docs/): housing dashboard, [Vision Lab](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/vision-lab.html), [Power BI Retail Intelligence](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/power-bi.html), [Football Intelligence](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/football.html) |
+| [Live demos](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/) | Five interactive pages in [`docs/`](docs/): housing dashboard, [Vision Lab](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/vision-lab.html), [Power BI Retail Intelligence](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/power-bi.html), [Football Intelligence](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/football.html), [Titanic — Who Survived?](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/titanic.html) |
 | Section folders below | 35 executed notebooks across nine numbered sections, each with its own README, results, and `requirements.txt` where applicable |
 | [GitHub Release v1.0.0](https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0) | Archived ZIP assets, including the full CNN gender-recognition image set (`cnn.zip`) |
 
@@ -23,7 +24,8 @@ A practical portfolio of Python and Jupyter Notebook work across **Machine Learn
 |---|---:|
 | Jupyter notebooks | 35 |
 | Numbered sections | 9 |
-| Live interactive demos | 4 |
+| Live interactive demos | 5 |
+| Automated tests (CI) | 86 |
 | CNN image files (in Release `cnn.zip`) | 58,658 |
 
 ## Areas of work
@@ -105,6 +107,8 @@ See the [preprocessing README](preprocessing/README.md) for techniques, results,
 
 **[▶ Live demo — housing dashboard](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/)** (static in-browser version, no install needed).
 
+**[▶ Live demo — Titanic: Who Survived?](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/titanic.html)** — filter all 891 passengers by class, sex and age group; survival KPIs and charts recompute live (women 74.2% vs men 18.9%; 1st class 63.0% vs 3rd 24.2%).
+
 **[▶ Live demo — Vision Lab](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/vision-lab.html)** — an interactive computer-vision playground (Sobel edges, Otsu/adaptive thresholding, morphology, HSV segmentation, histogram equalization) implemented in JavaScript on Canvas; upload your own image, processed locally in the browser.
 
 The [`dash/`](dash/) folder contains two runnable interactive web apps plus an executed fundamentals notebook, reusing datasets already in this repository:
@@ -125,7 +129,13 @@ See the [power-bi README](power-bi/README.md) for the model diagram, data dictio
 
 **Second Power BI project — Football Intelligence:** **[▶ Live preview](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/football.html)** — sports analytics over a synthetic 16-team league (720 matches): Elo ratings, xG over-performance, player percentile radars, style clusters, an Elo–Poisson prediction backtest (59.2% accuracy) and a 10,000-run Monte Carlo title simulation. Model, Power Query, DAX and notebook in [`power-bi/football/`](power-bi/football/).
 
-### 9. Included CSV datasets
+### 9. Model API, tests and CI
+
+The [`api/`](api/) folder serves the California housing model as a production-style **FastAPI** service: `GET /health`, `POST /predict` with Pydantic validation, interactive OpenAPI docs at `/docs`, and a `Dockerfile` (build from the repo root). The HistGradientBoosting model trains at startup on the included dataset — held-out test **MAE $29,720, R² 0.846**. See the [api README](api/README.md) for run/Docker instructions and a `curl` example.
+
+Quality gates: **86 pytest tests** in [`tests/`](tests/) (notebook validity with no error outputs, dataset/KPI integrity, Dash app imports, API contract, live-demo pages) run on every push and pull request via [GitHub Actions](.github/workflows/ci.yml). Heavy TensorFlow/OpenCV notebooks are validated rather than executed in CI to keep it fast and reliable. MIT licensed — see [`LICENSE`](LICENSE).
+
+### 10. Included CSV datasets
 
 | File | Description |
 |---|---|

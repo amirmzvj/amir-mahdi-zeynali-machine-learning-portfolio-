@@ -8,6 +8,8 @@ Interactive web dashboards built with [Plotly Dash](https://dash.plotly.com/) �
 
 **[Open the Vision Lab live](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/vision-lab.html)** — a second live demo on the same GitHub Pages site: an interactive computer-vision playground (edge detection, Otsu/adaptive thresholding, morphology, HSV segmentation, before/after wipe, own-image upload processed locally), implemented in pure JavaScript/Canvas with no server.
 
+**[Open the Titanic dashboard live](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/titanic.html)** — a third live demo on the same GitHub Pages site: the static in-browser version of the Titanic data-exploration app below (all 891 passengers embedded, class/sex/age-group filters, live KPI cards and Plotly survival charts, no install needed).
+
 ## Apps
 
 | App | What it does | Data | Port |
