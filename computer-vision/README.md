@@ -4,6 +4,8 @@ Classical computer-vision projects built with **OpenCV**: color spaces and maski
 
 > **Reproducibility:** no local image files are needed. Images come from the `scikit-image` sample-data bundle (astronaut, coffee, coins, camera, page, chelsea) or are generated programmatically in the notebook — synthetic scenes are labelled as such and carry known ground truth, so counts, IoU and PSNR are measured, not asserted.
 
+> **▶ [Try it live — Vision Lab](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/vision-lab.html):** these techniques (Sobel/Laplacian edges, Otsu & adaptive thresholding, erosion/dilation, HSV `inRange` segmentation, histogram equalization) reimplemented in JavaScript on Canvas, with a draggable before/after wipe and local-only image upload.
+
 ## Projects
 
 | Notebook | Task | Data | Key techniques | Result |

@@ -67,7 +67,7 @@ The [`computer-vision/`](computer-vision/) folder contains seven executed OpenCV
 - [Edge detection and Hough transform](computer-vision/06-edge-detection-and-hough-transform.ipynb) — Sobel/Laplacian/Canny, Hough lane lines and coin circles with threshold sensitivity
 - [Feature detection and matching](computer-vision/07-feature-detection-and-matching.ipynb) — Shi-Tomasi/Harris corners, ORB/SIFT, RANSAC homography (98.3% inliers, rotation/scale recovered), template matching at 0 px error
 
-See the [computer-vision README](computer-vision/README.md) for techniques, measured results, and how to run the notebooks.
+See the [computer-vision README](computer-vision/README.md) for techniques, measured results, and how to run the notebooks. Try the techniques live in the **[Vision Lab](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/vision-lab.html)**.
 
 ### 4. Bandit algorithms and association-rule mining
 
@@ -105,6 +105,8 @@ See the [preprocessing README](preprocessing/README.md) for techniques, results,
 ### 7. Dash dashboards (Plotly)
 
 **[▶ Live demo — housing dashboard](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/)** (static in-browser version, no install needed).
+
+**[▶ Live demo — Vision Lab](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/vision-lab.html)** — an interactive computer-vision playground (Sobel edges, Otsu/adaptive thresholding, morphology, HSV segmentation, histogram equalization) implemented in JavaScript on Canvas; upload your own image, processed locally in the browser.
 
 The [`dash/`](dash/) folder contains two runnable interactive web apps plus an executed fundamentals notebook, reusing datasets already in this repository:
 

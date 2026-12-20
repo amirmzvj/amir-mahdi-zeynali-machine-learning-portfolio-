@@ -6,6 +6,8 @@ Interactive web dashboards built with [Plotly Dash](https://dash.plotly.com/) �
 
 **[Open the housing dashboard live](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/)** — a redesigned static in-browser version of the housing app (dark map, filters, regional insights, district table and ML prediction with presets, no install needed), published with GitHub Pages from `docs/`. Its in-browser Gradient Boosting model (test R² = 0.776, MAE = $37.2k) is lighter than the Dash app's server-side HistGradientBoosting model below.
 
+**[Open the Vision Lab live](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/vision-lab.html)** — a second live demo on the same GitHub Pages site: an interactive computer-vision playground (edge detection, Otsu/adaptive thresholding, morphology, HSV segmentation, before/after wipe, own-image upload processed locally), implemented in pure JavaScript/Canvas with no server.
+
 ## Apps
 
 | App | What it does | Data | Port |

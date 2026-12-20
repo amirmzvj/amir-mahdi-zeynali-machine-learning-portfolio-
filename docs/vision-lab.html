@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vision Lab — Interactive Computer Vision Playground · Amir Mahdi Zeynali</title>
+<meta name="description" content="A real in-browser computer-vision lab by Amir Mahdi Zeynali: Sobel edges, Otsu thresholding, morphology, HSV segmentation, histogram equalization — implemented in JavaScript on Canvas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07060d;--panel:rgba(20,16,38,.78);--line:rgba(167,139,250,.22);--ink:#f2efff;--muted:#a79fd0;--violet:#8b5cf6;--cyan:#22d3ee;--pink:#f472b6;--lime:#a3e635}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:
+radial-gradient(900px 520px at 88% -6%,rgba(139,92,246,.28),transparent 60%),
+radial-gradient(820px 480px at -8% 12%,rgba(34,211,238,.16),transparent 55%),
+radial-gradient(700px 500px at 55% 110%,rgba(244,114,182,.12),transparent 60%),
+linear-gradient(180deg,#080613,#05040a 60%,#070512)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;
+background-image:linear-gradient(rgba(167,139,250,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(167,139,250,.06) 1px,transparent 1px);
+background-size:44px 44px;mask-image:radial-gradient(80% 60% at 50% 0%,#000,transparent)}
+.wrap{max-width:1280px;margin:0 auto;padding:30px 18px 56px;position:relative}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:16px}
+nav .brand{font-family:"JetBrains Mono",monospace;font-weight:700;letter-spacing:.08em}
+nav .brand b{color:var(--cyan)}
+.navlinks{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:999px;border:1px solid var(--line);
+background:rgba(139,92,246,.10);color:var(--ink);text-decoration:none;font-weight:600;font-size:.9rem;cursor:pointer;transition:.18s}
+.btn:hover{border-color:var(--cyan);transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(90deg,var(--violet),#6d28d9);border-color:transparent;color:#fff}
+.btn.cy{background:linear-gradient(90deg,#0e7490,var(--cyan));border-color:transparent;color:#04222b}
+.hero{border:1px solid var(--line);border-radius:26px;padding:36px;position:relative;overflow:hidden;
+background:linear-gradient(120deg,rgba(139,92,246,.22),rgba(20,16,38,.55) 48%,rgba(34,211,238,.14));backdrop-filter:blur(8px)}
+.hero:after{content:"";position:absolute;right:-70px;top:-120px;width:400px;height:400px;border-radius:50%;
+background:radial-gradient(circle,rgba(34,211,238,.35),transparent 65%);filter:blur(8px)}
+.badge{display:inline-flex;gap:8px;align-items:center;font-family:"JetBrains Mono",monospace;font-size:.74rem;font-weight:700;
+letter-spacing:.14em;text-transform:uppercase;color:#0b0618;background:linear-gradient(90deg,var(--cyan),#a5f3fc);padding:6px 12px;border-radius:999px}
+h1{font-size:clamp(2.3rem,5.6vw,4rem);line-height:1.02;margin:16px 0 10px;letter-spacing:-.02em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--violet),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{color:#d6d0f5;font-size:1.06rem;line-height:1.75;max-width:820px;position:relative;z-index:1}
+.hero-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;position:relative;z-index:1}
+.lab{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);gap:16px;margin-top:16px;align-items:start}
+.card{border:1px solid var(--line);border-radius:22px;padding:20px;background:var(--panel);backdrop-filter:blur(8px)}
+.card h2{margin:0 0 4px;font-size:1.12rem}.card h2 span{color:var(--muted);font-weight:500}
+.sub{color:var(--muted);font-size:.9rem;line-height:1.6;margin:0 0 14px}
+.stage{position:relative;border-radius:16px;overflow:hidden;background:#0a0817;border:1px solid var(--line);touch-action:none;user-select:none}
+.stage canvas{display:block;width:100%;height:auto}
+#afterCanvas{position:absolute;inset:0}
+.wipe{position:absolute;top:0;bottom:0;width:2px;background:var(--cyan);box-shadow:0 0 14px rgba(34,211,238,.9);cursor:ew-resize;z-index:3}
+.wipe:after{content:"◂ ▸";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;
+background:var(--cyan);color:#04222b;font-weight:800;font-size:.72rem;padding:5px 9px;border-radius:999px}
+.tag{position:absolute;top:10px;z-index:2;font-family:"JetBrains Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.1em;
+padding:4px 9px;border-radius:999px;background:rgba(5,4,12,.72);border:1px solid var(--line)}
+.tag.l{left:10px;color:var(--cyan)}.tag.r{right:10px;color:var(--pink)}
+.drop{outline:2px dashed var(--cyan);outline-offset:-8px}
+.srcrow{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:rgba(34,211,238,.07);color:var(--ink);
+font-weight:600;font-size:.86rem;cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--cyan)}.chip.on{background:linear-gradient(90deg,var(--violet),#6d28d9);border-color:transparent;color:#fff}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.preset{padding:9px 14px;border-radius:12px;border:1px solid var(--line);cursor:pointer;font-weight:700;font-size:.88rem;color:var(--ink);
+background:linear-gradient(135deg,rgba(139,92,246,.25),rgba(34,211,238,.12));transition:.15s}
+.preset:hover{transform:translateY(-1px);border-color:var(--cyan)}
+.ctl{margin:13px 0}
+.ctl label{display:flex;justify-content:space-between;font-size:.86rem;font-weight:600;color:#ddd6fe;margin-bottom:6px}
+.ctl label b{font-family:"JetBrains Mono",monospace;color:var(--cyan);font-weight:700}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:99px;outline:none;
+background:linear-gradient(90deg,var(--violet),var(--cyan))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:#fff;
+border:3px solid var(--violet);box-shadow:0 2px 10px rgba(139,92,246,.7);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--violet);cursor:pointer}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 4px}
+.mode{padding:10px 6px;border-radius:12px;border:1px solid var(--line);background:rgba(139,92,246,.08);color:var(--ink);
+font-weight:600;font-size:.82rem;cursor:pointer;text-align:center;transition:.15s}
+.mode small{display:block;font-family:"JetBrains Mono",monospace;color:var(--muted);font-size:.66rem;margin-top:3px}
+.mode:hover{border-color:var(--cyan)}
+.mode.on{background:linear-gradient(135deg,var(--violet),#4c1d95);border-color:var(--cyan);color:#fff}
+.mode.on small{color:#c4b5fd}
+h3.sec{font-family:"JetBrains Mono",monospace;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin:20px 0 4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.stat{border:1px solid var(--line);border-radius:16px;padding:14px;background:rgba(139,92,246,.07)}
+.stat .k{font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.stat .v{font-size:1.35rem;font-weight:800;margin-top:4px}.stat .v small{font-size:.8rem;color:var(--muted);font-weight:600}
+.palette{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.sw{width:64px;text-align:center;font-family:"JetBrains Mono",monospace;font-size:.66rem;color:var(--muted)}
+.sw i{display:block;height:38px;border-radius:10px;border:1px solid var(--line);margin-bottom:4px}
+#histCanvas{width:100%;height:auto;display:block;border-radius:12px;background:rgba(5,4,12,.55);border:1px solid var(--line)}
+table.map{width:100%;border-collapse:collapse;font-size:.92rem}
+table.map td,table.map th{padding:9px 10px;border-bottom:1px solid rgba(167,139,250,.14);text-align:left;vertical-align:top}
+table.map th{color:var(--cyan);font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+code{font-family:"JetBrains Mono",monospace;color:#a5f3fc;font-size:.86em}
+footer{color:var(--muted);line-height:1.75;font-size:.9rem;margin-top:26px}
+footer a{color:var(--cyan)}
+.reveal{animation:rise .7s ease both}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:980px){.lab{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.hero{padding:26px 20px}}
+</style></head><body><div class="wrap">
+
+<nav><div class="brand">◉ VISION<b>LAB</b> <span style="color:var(--muted)">/ amir-mahdi-zeynali</span></div>
+<div class="navlinks">
+<a class="btn" href="index.html">← Housing dashboard</a>
+<a class="btn" href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/tree/main/computer-vision">OpenCV notebooks</a>
+<a class="btn" href="https://github.com/amirmzvj">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/amir-mahdi-zeynali">LinkedIn</a>
+</div></nav>
+
+<header class="hero reveal">
+<span class="badge">● Live lab · real algorithms in your browser</span>
+<h1>Vision Lab — <em>computer vision, hands-on.</em></h1>
+<p class="lede">An interactive image-processing playground by <b>Amir Mahdi Zeynali</b>. Every operation below is a real
+algorithm implemented in JavaScript on Canvas <span class="mono">ImageData</span> — Sobel gradients, Otsu thresholding,
+morphology, HSV segmentation, histogram equalization — the same techniques as my OpenCV portfolio, reimplemented for the browser.
+Drag the wipe to compare before/after, or drop in your own photo: it is processed <b>locally and never uploaded</b>.</p>
+<div class="hero-links">
+<a class="btn primary" href="#lab">Open the lab ↓</a>
+<a class="btn" href="index.html">Housing dashboard</a>
+<a class="btn" href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-">GitHub portfolio</a>
+</div></header>
+
+<div class="lab" id="lab">
+<section class="card reveal">
+<h2>Image <span>— drag the cyan wipe</span></h2>
+<p class="sub" id="srcNote">Built-in synthetic scene (generated on canvas, works offline). Processing is capped at 900&nbsp;px wide for speed.</p>
+<div class="stage" id="stage">
+<canvas id="beforeCanvas"></canvas>
+<canvas id="afterCanvas"></canvas>
+<span class="tag l">BEFORE</span><span class="tag r">AFTER</span>
+<div class="wipe" id="wipe"></div>
+</div>
+<div class="srcrow">
+<button class="chip on" data-scene="shapes">⬤ Coins &amp; shapes</button>
+<button class="chip" data-scene="landscape">▲ Landscape</button>
+<button class="chip" data-scene="document">▤ Document &amp; plate</button>
+<button class="chip" id="uploadBtn">⤒ Upload image</button>
+<button class="chip" id="webcamBtn">◎ Webcam snapshot</button>
+<input type="file" id="fileInput" accept="image/*" hidden>
+</div>
+<p class="sub" style="margin-top:8px">…or drag &amp; drop an image anywhere on the picture. Uploads stay on your device.</p>
+<div class="stats">
+<div class="stat"><div class="k">Dimensions</div><div class="v" id="stDims">—</div></div>
+<div class="stat"><div class="k">Edge density</div><div class="v" id="stEdge">—</div></div>
+<div class="stat"><div class="k">Otsu threshold</div><div class="v" id="stOtsu">—</div></div>
+<div class="stat"><div class="k">Processing</div><div class="v" id="stMs">—</div></div>
+</div>
+<h3 class="sec">RGB histogram — processed image</h3>
+<canvas id="histCanvas" width="760" height="190"></canvas>
+<p class="sub" id="chanStats" style="margin-top:10px"></p>
+<h3 class="sec">Dominant colours</h3>
+<div class="palette" id="palette"></div>
+</section>
+
+<aside class="card reveal">
+<h2>Pipeline <span>— presets</span></h2>
+<div class="presets">
+<button class="preset" data-preset="edges">Edge Detection</button>
+<button class="preset" data-preset="scan">Document Scan</button>
+<button class="preset" data-preset="colorpop">Color Pop</button>
+<button class="preset" data-preset="vintage">Vintage</button>
+<button class="preset" data-preset="reset">Reset</button>
+</div>
+
+<h3 class="sec">Mode</h3>
+<div class="modes" id="modes">
+<button class="mode on" data-mode="none">Original<small>passthrough</small></button>
+<button class="mode" data-mode="gray">Grayscale<small>cvtColor</small></button>
+<button class="mode" data-mode="invert">Invert<small>bitwise_not</small></button>
+<button class="mode" data-mode="sepia">Sepia<small>colour matrix</small></button>
+<button class="mode" data-mode="edges">Sobel edges<small>Sobel</small></button>
+<button class="mode" data-mode="laplacian">Laplacian<small>Laplacian</small></button>
+<button class="mode" data-mode="otsu">Otsu binary<small>threshold+OTSU</small></button>
+<button class="mode" data-mode="adaptive">Adaptive<small>adaptiveThreshold</small></button>
+<button class="mode" data-mode="hsv">HSV segment<small>inRange</small></button>
+<button class="mode" data-mode="equalize">Equalize<small>equalizeHist</small></button>
+</div>
+
+<h3 class="sec">Adjust</h3>
+<div class="ctl"><label>Brightness <b id="vBright">0</b></label><input type="range" id="bright" min="-100" max="100" value="0"></div>
+<div class="ctl"><label>Contrast <b id="vContrast">0</b></label><input type="range" id="contrast" min="-100" max="100" value="0"></div>
+<div class="ctl"><label>Gamma <b id="vGamma">1.00</b></label><input type="range" id="gamma" min="20" max="300" value="100"></div>
+<div class="ctl"><label>Blur radius <b id="vBlur">0</b></label><input type="range" id="blur" min="0" max="10" value="0"></div>
+<div class="ctl"><label>Sharpen <b id="vSharp">0.0</b></label><input type="range" id="sharp" min="0" max="30" value="0"></div>
+
+<h3 class="sec">Edges · morphology · colour</h3>
+<div class="ctl"><label>Edge threshold <b id="vEdgeT">60</b></label><input type="range" id="edgeT" min="0" max="255" value="60"></div>
+<div class="ctl"><label>Morphology (erode ⟷ dilate) <b id="vMorph">0</b></label><input type="range" id="morph" min="-3" max="3" value="0"></div>
+<div class="ctl"><label>Hue min <b id="vHueMin">0°</b></label><input type="range" id="hueMin" min="0" max="360" value="0"></div>
+<div class="ctl"><label>Hue max <b id="vHueMax">45°</b></label><input type="range" id="hueMax" min="0" max="360" value="45"></div>
+<div class="ctl"><label>Min saturation <b id="vSatMin">35%</b></label><input type="range" id="satMin" min="0" max="100" value="35"></div>
+
+<button class="btn cy" id="downloadBtn" style="width:100%;justify-content:center;margin-top:10px">⤓ Download processed PNG</button>
+<p class="sub" style="margin-top:12px">Pipeline order: brightness/contrast/gamma → blur → sharpen → mode → morphology.
+Sliders update live; heavy kernels run on a ≤900&nbsp;px working copy.</p>
+</aside>
+</div>
+
+<section class="card reveal" style="margin-top:16px">
+<h2>How it works <span>— OpenCV mapping</span></h2>
+<p class="sub">Honest note: this page is a JavaScript reimplementation for the browser — the same algorithms, not OpenCV itself.
+The measured OpenCV work (coin counting 18/18, HSV pepper segmentation IoU 1.000, plate IoU 0.823, ORB/SIFT matching 98.3% RANSAC inliers)
+lives in the <a href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/tree/main/computer-vision" style="color:var(--cyan)">computer-vision notebooks</a>.</p>
+<table class="map">
+<tr><th>Here</th><th>OpenCV equivalent</th><th>What it does</th></tr>
+<tr><td>Grayscale / Sepia</td><td><code>cv2.cvtColor</code> · colour matrix</td><td>Luma weights 0.299/0.587/0.114; sepia via a 3×3 transform</td></tr>
+<tr><td>Sobel / Laplacian</td><td><code>cv2.Sobel</code> · <code>cv2.Laplacian</code> (cf. <code>cv2.Canny</code>)</td><td>Gradient magnitude from 3×3 kernels, thresholded</td></tr>
+<tr><td>Otsu / Adaptive</td><td><code>cv2.threshold(..., THRESH_OTSU)</code> · <code>cv2.adaptiveThreshold</code></td><td>Otsu picks the threshold maximising between-class variance; adaptive uses a local mean (integral image)</td></tr>
+<tr><td>Erode / Dilate</td><td><code>cv2.erode</code> · <code>cv2.dilate</code></td><td>Separable min/max filter — cleans binary masks, joins broken strokes</td></tr>
+<tr><td>HSV segment</td><td><code>cv2.cvtColor(HSV)</code> + <code>cv2.inRange</code></td><td>Keeps pixels inside a hue/saturation window, dims the rest</td></tr>
+<tr><td>Equalize</td><td><code>cv2.equalizeHist</code></td><td>Remaps grey levels through the cumulative histogram</td></tr>
+<tr><td>Blur / Sharpen</td><td><code>cv2.GaussianBlur</code> · convolution kernel</td><td>Separable box blur (Gaussian approximation); unsharp-style kernel</td></tr>
+</table>
+</section>
+
+<footer>
+Vision Lab by <b>Amir Mahdi Zeynali</b> — AI &amp; Computer Vision developer, Tabriz / remote.
+<a href="index.html">Housing dashboard</a> ·
+<a href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-">full portfolio on GitHub</a> ·
+<a href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/tree/main/computer-vision">OpenCV notebooks</a> ·
+<a href="https://www.linkedin.com/in/amir-mahdi-zeynali">LinkedIn</a>
+</footer>
+</div>
+
+<script>
+"use strict";
+/* ============ pure image functions (unit-tested in Node) ============ */
+function clamp255(v){return v<0?0:v>255?255:v;}
+function grayValue(r,g,b){return 0.299*r+0.587*g+0.114*b;}
+function toGray(data){var out=new Float32Array(data.length/4);
+  for(var i=0,j=0;i<data.length;i+=4,j++)out[j]=grayValue(data[i],data[i+1],data[i+2]);return out;}
+function histogram(gray){var h=new Float64Array(256);
+  for(var i=0;i<gray.length;i++)h[clamp255(Math.round(gray[i]))]++;return h;}
+function otsuThreshold(hist){
+  var total=0,sum=0,i;for(i=0;i<256;i++){total+=hist[i];sum+=i*hist[i];}
+  if(!total)return 0;
+  var sumB=0,wB=0,maxVar=-1,best=0;
+  for(i=0;i<256;i++){wB+=hist[i];if(!wB)continue;var wF=total-wB;if(!wF)break;
+    sumB+=i*hist[i];var mB=sumB/wB,mF=(sum-sumB)/wF;
+    var between=wB*wF*(mB-mF)*(mB-mF);
+    if(between>maxVar){maxVar=between;best=i;}}
+  return best;}
+function sobelMagnitude(gray,w,h){var out=new Float32Array(w*h);
+  for(var y=1;y<h-1;y++)for(var x=1;x<w-1;x++){var i=y*w+x;
+    var gx=-gray[i-w-1]-2*gray[i-1]-gray[i+w-1]+gray[i-w+1]+2*gray[i+1]+gray[i+w+1];
+    var gy=-gray[i-w-1]-2*gray[i-w]-gray[i-w+1]+gray[i+w-1]+2*gray[i+w]+gray[i+w+1];
+    out[i]=Math.sqrt(gx*gx+gy*gy)/4;}
+  return out;}
+function laplacianAbs(gray,w,h){var out=new Float32Array(w*h);
+  for(var y=1;y<h-1;y++)for(var x=1;x<w-1;x++){var i=y*w+x;
+    out[i]=Math.abs(gray[i-w]+gray[i+w]+gray[i-1]+gray[i+1]-4*gray[i]);}
+  return out;}
+function morphGray(gray,w,h,radius,erode){ /* separable min/max filter */
+  if(radius<=0)return gray;
+  var tmp=new Float32Array(w*h),out=new Float32Array(w*h),x,y,k,i;
+  for(y=0;y<h;y++)for(x=0;x<w;x++){var best=erode?1e9:-1e9;
+    for(k=-radius;k<=radius;k++){var xx=Math.min(w-1,Math.max(0,x+k));var v=gray[y*w+xx];
+      if(erode?v<best:v>best)best=v;}
+    tmp[y*w+x]=best;}
+  for(y=0;y<h;y++)for(x=0;x<w;x++){var b2=erode?1e9:-1e9;
+    for(k=-radius;k<=radius;k++){var yy=Math.min(h-1,Math.max(0,y+k));var v2=tmp[yy*w+x];
+      if(erode?v2<b2:v2>b2)b2=v2;}
+    out[y*w+x]=b2;}
+  return out;}
+function rgbToHsv(r,g,b){r/=255;g/=255;b/=255;
+  var mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn,h=0;
+  if(d){if(mx===r)h=((g-b)/d)%6;else if(mx===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60;if(h<0)h+=360;}
+  return [h,mx?d/mx:0,mx];}
+function equalizeGray(gray){var hist=histogram(gray),cdf=new Float64Array(256),run=0,i;
+  for(i=0;i<256;i++){run+=hist[i];cdf[i]=run;}
+  var cdfMin=0;for(i=0;i<256;i++)if(cdf[i]){cdfMin=cdf[i];break;}
+  var denom=Math.max(1,gray.length-cdfMin),lut=new Uint8ClampedArray(256);
+  for(i=0;i<256;i++)lut[i]=clamp255(Math.round((cdf[i]-cdfMin)/denom*255));
+  var out=new Float32Array(gray.length);
+  for(i=0;i<gray.length;i++)out[i]=lut[clamp255(Math.round(gray[i]))];
+  return out;}
+if(typeof module!=="undefined"&&module.exports){
+  module.exports={grayValue:grayValue,otsuThreshold:otsuThreshold,histogram:histogram,
+    sobelMagnitude:sobelMagnitude,morphGray:morphGray,rgbToHsv:rgbToHsv,equalizeGray:equalizeGray,toGray:toGray};}
+
+/* ============ browser app ============ */
+if(typeof document!=="undefined"){
+var $=function(id){return document.getElementById(id);};
+var MAXW=900;
+var srcCanvas=document.createElement("canvas");
+var state={mode:"none",bright:0,contrast:0,gamma:1,blur:0,sharp:0,edgeT:60,morph:0,hueMin:0,hueMax:45,satMin:35};
+var wipePos=0.5,rafPending=false;
+
+function seededRand(seed){var s=seed;return function(){s=(s*1103515245+12345)%2147483648;return s/2147483648;};}
+function sceneShapes(ctx,w,h){var rnd=seededRand(42);
+  var g=ctx.createLinearGradient(0,0,w,h);g.addColorStop(0,"#1e1b4b");g.addColorStop(1,"#0f766e");
+  ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+  var cols=["#f59e0b","#ef4444","#22d3ee","#a3e635","#f472b6","#facc15","#fb923c","#38bdf8"];
+  for(var i=0;i<26;i++){var x=rnd()*w,y=rnd()*h,r=18+rnd()*58,c=cols[i%cols.length];
+    var rg=ctx.createRadialGradient(x-r*.35,y-r*.35,r*.1,x,y,r);
+    rg.addColorStop(0,"#ffffff");rg.addColorStop(.25,c);rg.addColorStop(1,"rgba(0,0,0,.45)");
+    ctx.fillStyle=rg;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();
+    ctx.strokeStyle="rgba(255,255,255,.55)";ctx.lineWidth=2;ctx.stroke();
+    ctx.fillStyle="rgba(0,0,0,.35)";ctx.font="700 "+Math.round(r*.7)+"px Inter,sans-serif";
+    ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillText(String(1+i%9),x,y);}
+  for(var j=0;j<7;j++){ctx.save();ctx.translate(rnd()*w,rnd()*h);ctx.rotate(rnd()*3);
+    ctx.fillStyle=cols[(j+3)%cols.length]+"cc";ctx.fillRect(-46,-26,92,52);
+    ctx.strokeStyle="#fff";ctx.strokeRect(-46,-26,92,52);ctx.restore();}}
+function sceneLandscape(ctx,w,h){var rnd=seededRand(7);
+  var sky=ctx.createLinearGradient(0,0,0,h*.65);sky.addColorStop(0,"#312e81");sky.addColorStop(.55,"#db2777");sky.addColorStop(1,"#f59e0b");
+  ctx.fillStyle=sky;ctx.fillRect(0,0,w,h*.68);
+  var sun=ctx.createRadialGradient(w*.72,h*.34,8,w*.72,h*.34,120);
+  sun.addColorStop(0,"#fff7cc");sun.addColorStop(.35,"#fde68a");sun.addColorStop(1,"rgba(245,158,11,0)");
+  ctx.fillStyle=sun;ctx.beginPath();ctx.arc(w*.72,h*.34,120,0,7);ctx.fill();
+  ctx.fillStyle="#fef3c7";ctx.beginPath();ctx.arc(w*.72,h*.34,44,0,7);ctx.fill();
+  function ridge(base,amp,col,seed){var r=seededRand(seed);ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(0,h);
+    for(var x=0;x<=w;x+=22)ctx.lineTo(x,base-Math.abs(Math.sin(x*.011+seed))*amp-r()*26);
+    ctx.lineTo(w,h);ctx.closePath();ctx.fill();}
+  ridge(h*.62,150,"#4c1d95",3);ridge(h*.74,110,"#14532d",5);ridge(h*.88,64,"#052e16",9);
+  var lake=ctx.createLinearGradient(0,h*.86,0,h);lake.addColorStop(0,"#0e7490");lake.addColorStop(1,"#082f49");
+  ctx.fillStyle=lake;ctx.fillRect(0,h*.9,w,h*.1);
+  ctx.fillStyle="rgba(255,255,255,.85)";
+  for(var i=0;i<130;i++){ctx.globalAlpha=.25+rnd()*.75;ctx.fillRect(rnd()*w,rnd()*h*.4,2,2);}
+  ctx.globalAlpha=1;}
+function sceneDocument(ctx,w,h){var rnd=seededRand(11);
+  var g=ctx.createLinearGradient(0,0,w,h);g.addColorStop(0,"#f8fafc");g.addColorStop(.6,"#e2e8f0");g.addColorStop(1,"#94a3b8");
+  ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+  ctx.fillStyle="#0f172a";ctx.font="800 40px Inter,sans-serif";ctx.textAlign="left";
+  ctx.fillText("VISION LAB — DOCUMENT",48,66);
+  ctx.fillStyle="#334155";ctx.font="500 19px Inter,sans-serif";
+  var lines=["Adaptive thresholding recovers text under uneven lighting,",
+    "where a single global threshold fails. Morphology then cleans",
+    "broken strokes before contour detection and OCR.","","Order of operations: grayscale → blur → threshold → erode/dilate."];
+  lines.forEach(function(t,i){ctx.fillText(t,48,112+i*30);});
+  /* plate-like panel */
+  var px=48,py=h-196,pw=Math.min(560,w-96),ph=132;
+  ctx.fillStyle="#facc15";ctx.strokeStyle="#0f172a";ctx.lineWidth=6;
+  ctx.beginPath();ctx.roundRect(px,py,pw,ph,16);ctx.fill();ctx.stroke();
+  ctx.fillStyle="#1d4ed8";ctx.fillRect(px,py,64,ph);
+  ctx.fillStyle="#fff";ctx.font="800 20px Inter,sans-serif";ctx.textAlign="center";
+  ctx.fillText("IR",px+32,py+ph/2+7);
+  ctx.fillStyle="#0f172a";ctx.font="900 72px 'JetBrains Mono',monospace";
+  ctx.fillText("42 B 715",px+pw/2+30,py+ph/2+26);
+  for(var i=0;i<2600;i++){ctx.fillStyle="rgba(15,23,42,"+(rnd()*.16)+")";
+    ctx.fillRect(rnd()*w,rnd()*h,2,2);}}
+var SCENES={shapes:sceneShapes,landscape:sceneLandscape,document:sceneDocument};
+
+function setSource(draw,w,h,note){
+  srcCanvas.width=w;srcCanvas.height=h;
+  draw(srcCanvas.getContext("2d"),w,h);
+  $("srcNote").textContent=note;
+  syncStage();schedule();}
+function syncStage(){
+  var b=$("beforeCanvas"),a=$("afterCanvas");
+  b.width=a.width=srcCanvas.width;b.height=a.height=srcCanvas.height;
+  b.getContext("2d").drawImage(srcCanvas,0,0);
+  layoutWipe();}
+function layoutWipe(){
+  var stage=$("stage"),pct=(wipePos*100)+"%";
+  $("afterCanvas").style.clipPath="inset(0 0 0 "+pct+")";
+  $("wipe").style.left=pct;}
+function schedule(){if(rafPending)return;rafPending=true;
+  requestAnimationFrame(function(){rafPending=false;process();});}
+
+function boxBlurData(data,w,h,radius){ /* separable, per channel */
+  if(radius<=0)return data;
+  var tmp=new Uint8ClampedArray(data.length),out=new Uint8ClampedArray(data.length),x,y,k,c;
+  for(y=0;y<h;y++)for(x=0;x<w;x++)for(c=0;c<3;c++){var s=0,n=0;
+    for(k=-radius;k<=radius;k++){var xx=Math.min(w-1,Math.max(0,x+k));s+=data[(y*w+xx)*4+c];n++;}
+    tmp[(y*w+x)*4+c]=s/n;}
+  for(y=0;y<h;y++)for(x=0;x<w;x++)for(c=0;c<4;c++){if(c===3){out[(y*w+x)*4+3]=255;continue;}
+    var s2=0,n2=0;
+    for(k=-radius;k<=radius;k++){var yy=Math.min(h-1,Math.max(0,y+k));s2+=tmp[(yy*w+x)*4+c];n2++;}
+    out[(y*w+x)*4+c]=s2/n2;}
+  return out;}
+function sharpenData(data,w,h,amt){
+  if(amt<=0)return data;
+  var src=new Uint8ClampedArray(data),x,y,c;
+  for(y=1;y<h-1;y++)for(x=1;x<w-1;x++){var i=(y*w+x)*4;
+    for(c=0;c<3;c++){var v=src[i+c]*(1+4*amt)-amt*(src[i-w*4+c]+src[i+w*4+c]+src[i-4+c]+src[i+4+c]);
+      data[i+c]=clamp255(v);}}
+  return data;}
+function adaptiveBinary(gray,w,h){
+  var integral=new Float64Array((w+1)*(h+1)),x,y;
+  for(y=0;y<h;y++){var row=0;
+    for(x=0;x<w;x++){row+=gray[y*w+x];integral[(y+1)*(w+1)+x+1]=integral[y*(w+1)+x+1]+row;}}
+  var out=new Float32Array(w*h),R=16,C=8;
+  for(y=0;y<h;y++)for(x=0;x<w;x++){
+    var x1=Math.max(0,x-R),x2=Math.min(w-1,x+R),y1=Math.max(0,y-R),y2=Math.min(h-1,y+R);
+    var sum=integral[(y2+1)*(w+1)+x2+1]-integral[y1*(w+1)+x2+1]-integral[(y2+1)*(w+1)+x1]+integral[y1*(w+1)+x1];
+    var mean=sum/((x2-x1+1)*(y2-y1+1));
+    out[y*w+x]=gray[y*w+x]>mean-C?255:0;}
+  return out;}
+
+function process(){
+  var t0=performance.now();
+  var w=srcCanvas.width,h=srcCanvas.height;
+  var sctx=srcCanvas.getContext("2d");
+  var img=sctx.getImageData(0,0,w,h),data=img.data;
+  /* adjust: brightness/contrast/gamma via LUT */
+  var lut=new Uint8ClampedArray(256),cf=(259*(state.contrast+255))/(255*(259-state.contrast));
+  for(var i=0;i<256;i++){var v=cf*(i-128)+128+state.bright;
+    v=255*Math.pow(clamp255(v)/255,state.gamma);lut[i]=clamp255(v);}
+  for(i=0;i<data.length;i+=4){data[i]=lut[data[i]];data[i+1]=lut[data[i+1]];data[i+2]=lut[data[i+2]];}
+  data=boxBlurData(data,w,h,state.blur);
+  data=sharpenData(data,w,h,state.sharp);
+  var gray=toGray(data),otsu=otsuThreshold(histogram(gray));
+  var mode=state.mode,outGray=null;
+  if(mode==="gray")outGray=gray;
+  else if(mode==="invert"){for(i=0;i<data.length;i+=4){data[i]=255-data[i];data[i+1]=255-data[i+1];data[i+2]=255-data[i+2];}}
+  else if(mode==="sepia"){for(i=0;i<data.length;i+=4){var r=data[i],g=data[i+1],b=data[i+2];
+    data[i]=clamp255(.393*r+.769*g+.189*b);data[i+1]=clamp255(.349*r+.686*g+.168*b);data[i+2]=clamp255(.272*r+.534*g+.131*b);}}
+  else if(mode==="edges"||mode==="laplacian"){
+    var mag=mode==="edges"?sobelMagnitude(gray,w,h):laplacianAbs(gray,w,h);
+    outGray=new Float32Array(w*h);
+    for(i=0;i<w*h;i++)outGray[i]=mag[i]>=state.edgeT?255:Math.min(90,mag[i]*.6);}
+  else if(mode==="otsu"){outGray=new Float32Array(w*h);
+    for(i=0;i<w*h;i++)outGray[i]=gray[i]>otsu?255:0;}
+  else if(mode==="adaptive")outGray=adaptiveBinary(gray,w,h);
+  else if(mode==="equalize")outGray=equalizeGray(gray);
+  else if(mode==="hsv"){
+    for(i=0;i<data.length;i+=4){var hsv=rgbToHsv(data[i],data[i+1],data[i+2]);
+      var inHue=state.hueMin<=state.hueMax
+        ?(hsv[0]>=state.hueMin&&hsv[0]<=state.hueMax)
+        :(hsv[0]>=state.hueMin||hsv[0]<=state.hueMax);
+      if(!(inHue&&hsv[1]*100>=state.satMin)){
+        var gv=gray[i/4]*.35;data[i]=data[i+1]=data[i+2]=gv;}}}
+  if(outGray){
+    if(state.morph!==0)outGray=morphGray(outGray,w,h,Math.abs(state.morph),state.morph<0);
+    for(i=0;i<w*h;i++){var v2=clamp255(outGray[i]);
+      data[i*4]=data[i*4+1]=data[i*4+2]=v2;data[i*4+3]=255;}
+  }else if(state.morph!==0){
+    var mg=morphGray(toGray(data),w,h,Math.abs(state.morph),state.morph<0);
+    var base=toGray(data);
+    for(i=0;i<w*h;i++){var d=mg[i]-base[i];
+      data[i*4]=clamp255(data[i*4]+d);data[i*4+1]=clamp255(data[i*4+1]+d);data[i*4+2]=clamp255(data[i*4+2]+d);}}
+  var actx=$("afterCanvas").getContext("2d");
+  actx.putImageData(new ImageData(data,w,h),0,0);
+  var ms=performance.now()-t0;
+  analyse(data,w,h,otsu,ms);
+}
+function analyse(data,w,h,otsu,ms){
+  $("stDims").innerHTML=w+"×"+h;
+  $("stOtsu").textContent=otsu;
+  $("stMs").innerHTML=ms.toFixed(0)+" <small>ms</small>";
+  var gray=toGray(data),mag=sobelMagnitude(gray,w,h),edgeCount=0;
+  for(var i=0;i<mag.length;i++)if(mag[i]>=60)edgeCount++;
+  $("stEdge").innerHTML=(100*edgeCount/mag.length).toFixed(1)+"<small>%</small>";
+  /* histograms + channel stats + palette */
+  var hist=[new Float64Array(256),new Float64Array(256),new Float64Array(256)];
+  var sum=[0,0,0],sq=[0,0,0],buckets={};
+  for(i=0;i<data.length;i+=4){for(var c=0;c<3;c++){var v=data[i+c];hist[c][v]++;sum[c]+=v;sq[c]+=v*v;}
+    var key=((data[i]>>5)<<6)|((data[i+1]>>5)<<3)|(data[i+2]>>5);
+    buckets[key]=(buckets[key]||0)+1;}
+  var n=w*h,names=["R","G","B"],cols=["#f87171","#4ade80","#38bdf8"],parts=[];
+  for(c=0;c<3;c++){var mean=sum[c]/n,std=Math.sqrt(Math.max(0,sq[c]/n-mean*mean));
+    parts.push("<b style='color:"+cols[c]+"'>"+names[c]+"</b> mean "+mean.toFixed(1)+" · σ "+std.toFixed(1));}
+  $("chanStats").innerHTML=parts.join(" &nbsp;|&nbsp; ");
+  var hc=$("histCanvas"),hx=hc.getContext("2d"),W=hc.width,H=hc.height;
+  hx.clearRect(0,0,W,H);
+  var maxH=0;for(c=0;c<3;c++)for(i=0;i<256;i++)if(hist[c][i]>maxH)maxH=hist[c][i];
+  hx.globalCompositeOperation="lighter";
+  for(c=0;c<3;c++){hx.fillStyle=cols[c]+"55";hx.strokeStyle=cols[c];hx.beginPath();hx.moveTo(0,H);
+    for(i=0;i<256;i++){var y=H-Math.sqrt(hist[c][i]/maxH)*(H-14);hx.lineTo(i/255*W,y);}
+    hx.lineTo(W,H);hx.closePath();hx.fill();hx.stroke();}
+  hx.globalCompositeOperation="source-over";
+  var top=Object.keys(buckets).map(function(k){return [+k,buckets[k]];})
+    .sort(function(a,b){return b[1]-a[1];}).slice(0,5);
+  $("palette").innerHTML=top.map(function(t){
+    var r=((t[0]>>6)&7)*36+18,g=((t[0]>>3)&7)*36+18,b=(t[0]&7)*36+18;
+    var hex="#"+[r,g,b].map(function(v){return Math.min(255,v).toString(16).padStart(2,"0");}).join("");
+    return "<div class='sw'><i style='background:"+hex+"'></i>"+hex+"<br>"+(100*t[1]/n).toFixed(1)+"%</div>";}).join("");
+}
+
+/* controls */
+function bindSlider(id,key,fmt,scale){
+  var el=$(id);
+  el.addEventListener("input",function(){
+    state[key]=scale?+el.value/scale:+el.value;
+    $("v"+id.charAt(0).toUpperCase()+id.slice(1)).textContent=fmt(state[key]);
+    schedule();});}
+bindSlider("bright","bright",function(v){return v;});
+bindSlider("contrast","contrast",function(v){return v;});
+bindSlider("gamma","gamma",function(v){return v.toFixed(2);},100);
+bindSlider("blur","blur",function(v){return v;});
+bindSlider("sharp","sharp",function(v){return v.toFixed(1);},10);
+bindSlider("edgeT","edgeT",function(v){return v;});
+bindSlider("morph","morph",function(v){return v;});
+bindSlider("hueMin","hueMin",function(v){return v+"°";});
+bindSlider("hueMax","hueMax",function(v){return v+"°";});
+bindSlider("satMin","satMin",function(v){return v+"%";});
+function setMode(m){state.mode=m;
+  document.querySelectorAll(".mode").forEach(function(b){b.classList.toggle("on",b.dataset.mode===m);});
+  schedule();}
+$("modes").addEventListener("click",function(e){
+  var b=e.target.closest(".mode");if(b)setMode(b.dataset.mode);});
+function setSlider(id,val){var el=$(id);el.value=val;el.dispatchEvent(new Event("input"));}
+var PRESETS={
+  edges:function(){setSlider("blur",1);setSlider("edgeT",55);setSlider("morph",0);setMode("edges");},
+  scan:function(){setSlider("blur",1);setSlider("contrast",18);setSlider("morph",1);setMode("adaptive");},
+  colorpop:function(){setSlider("hueMin",330);setSlider("hueMax",25);setSlider("satMin",35);setMode("hsv");},
+  vintage:function(){setSlider("bright",8);setSlider("contrast",-12);setSlider("gamma",115);setMode("sepia");},
+  reset:function(){["bright","contrast","blur","sharp","morph"].forEach(function(id){setSlider(id,0);});
+    setSlider("gamma",100);setSlider("edgeT",60);setSlider("hueMin",0);setSlider("hueMax",45);setSlider("satMin",35);
+    setMode("none");}};
+document.querySelectorAll(".preset").forEach(function(b){
+  b.addEventListener("click",function(){PRESETS[b.dataset.preset]();});});
+
+/* sources */
+document.querySelectorAll("[data-scene]").forEach(function(b){
+  b.addEventListener("click",function(){
+    document.querySelectorAll("[data-scene]").forEach(function(x){x.classList.toggle("on",x===b);});
+    setSource(SCENES[b.dataset.scene],880,560,
+      "Built-in synthetic scene (“"+b.textContent.trim()+"”), generated on canvas — works offline, no external images.");});});
+function loadImageFile(file){
+  if(!file||!/^image\//.test(file.type))return;
+  var url=URL.createObjectURL(file),img=new Image();
+  img.onload=function(){
+    var scale=Math.min(1,MAXW/img.naturalWidth);
+    var w=Math.round(img.naturalWidth*scale),h=Math.round(img.naturalHeight*scale);
+    setSource(function(ctx){ctx.drawImage(img,0,0,w,h);},w,h,
+      "Your image “"+file.name+"” — processed locally in this tab, never uploaded."+
+      (scale<1?" Downscaled to "+w+" px wide for speed.":""));
+    URL.revokeObjectURL(url);};
+  img.src=url;}
+$("uploadBtn").addEventListener("click",function(){$("fileInput").click();});
+$("fileInput").addEventListener("change",function(){loadImageFile(this.files[0]);this.value="";});
+var stage=$("stage");
+["dragenter","dragover"].forEach(function(ev){stage.addEventListener(ev,function(e){
+  e.preventDefault();stage.classList.add("drop");});});
+["dragleave","drop"].forEach(function(ev){stage.addEventListener(ev,function(e){
+  e.preventDefault();stage.classList.remove("drop");});});
+stage.addEventListener("drop",function(e){loadImageFile(e.dataTransfer.files[0]);});
+$("webcamBtn").addEventListener("click",function(){
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){
+    $("srcNote").textContent="Webcam is not available in this browser/context — upload an image instead.";return;}
+  navigator.mediaDevices.getUserMedia({video:true}).then(function(stream){
+    var video=document.createElement("video");video.srcObject=stream;video.muted=true;
+    video.onloadedmetadata=function(){video.play();
+      setTimeout(function(){
+        var scale=Math.min(1,MAXW/video.videoWidth);
+        var w=Math.round(video.videoWidth*scale),h=Math.round(video.videoHeight*scale);
+        setSource(function(ctx){ctx.drawImage(video,0,0,w,h);},w,h,
+          "Webcam snapshot — captured and processed locally, never uploaded.");
+        stream.getTracks().forEach(function(t){t.stop();});},350);};
+  }).catch(function(){
+    $("srcNote").textContent="Webcam permission was denied — no problem, upload an image or use a built-in scene.";});});
+$("downloadBtn").addEventListener("click",function(){
+  var a=document.createElement("a");a.download="vision-lab-processed.png";
+  a.href=$("afterCanvas").toDataURL("image/png");a.click();});
+
+/* wipe drag */
+var dragging=false;
+function wipeTo(clientX){var r=stage.getBoundingClientRect();
+  wipePos=Math.min(.98,Math.max(.02,(clientX-r.left)/r.width));layoutWipe();}
+stage.addEventListener("pointerdown",function(e){dragging=true;stage.setPointerCapture(e.pointerId);wipeTo(e.clientX);});
+stage.addEventListener("pointermove",function(e){if(dragging)wipeTo(e.clientX);});
+stage.addEventListener("pointerup",function(){dragging=false;});
+
+/* init */
+setSource(sceneShapes,880,560,
+  "Built-in synthetic scene (“Coins & shapes”), generated on canvas — works offline, no external images.");
+}
+</script>
+</body></html>
