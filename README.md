@@ -4,7 +4,6 @@ A practical portfolio of Python and Jupyter Notebook work across **Machine Learn
 
 <p align="left">
   <a href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0"><img src="https://img.shields.io/github/v/release/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-?label=GitHub%20Release&color=181717" alt="Latest GitHub release"></a>
-  <a href="https://www.kaggle.com/datasets/amirmahdizeynali/amir-mahdi-zeynali-machine-learning-portfolio"><img src="https://img.shields.io/badge/Kaggle-Dataset-20BEFF?logo=kaggle&logoColor=white" alt="Kaggle dataset"></a>
   <a href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-"><img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white" alt="GitHub repository"></a>
 </p>
 
@@ -12,20 +11,20 @@ A practical portfolio of Python and Jupyter Notebook work across **Machine Learn
 
 | Resource | What you will find |
 |---|---|
-| [Kaggle Dataset](https://www.kaggle.com/datasets/amirmahdizeynali/amir-mahdi-zeynali-machine-learning-portfolio) | Dataset page and downloadable portfolio files |
-| [GitHub Release v1.0.0](https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0) | Complete ZIP archive (`رزومه.zip`) |
-| [Portfolio Showcase Notebook](Portfolio_Showcase.ipynb) | Guided index of the projects and a small archive-inspection utility |
+| [Live demos](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/) | Four interactive pages in [`docs/`](docs/): housing dashboard, [Vision Lab](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/vision-lab.html), [Power BI Retail Intelligence](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/power-bi.html), [Football Intelligence](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/football.html) |
+| Section folders below | 35 executed notebooks across nine numbered sections, each with its own README, results, and `requirements.txt` where applicable |
+| [GitHub Release v1.0.0](https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0) | Archived ZIP assets, including the full CNN gender-recognition image set (`cnn.zip`) |
 
-> **Quick start:** Download `رزومه.zip` from the [GitHub Release](https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0), extract it, and open the notebooks with Jupyter Notebook, JupyterLab, or Google Colab.
+> **Quick start:** clone the repository, install the requirements of the section you want (e.g. `pip install -r machine-learning/requirements.txt`), and open its notebooks with Jupyter Notebook or JupyterLab. Or just open a [live demo](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/) — no install needed.
 
 ## Portfolio at a glance
 
 | Content | Included |
 |---|---:|
 | Jupyter notebooks | 35 |
-| CSV datasets | 3 |
-| CNN image files | 58,658 |
-| Main subject areas | 8 |
+| Numbered sections | 9 |
+| Live interactive demos | 4 |
+| CNN image files (in Release `cnn.zip`) | 58,658 |
 
 ## Areas of work
 
@@ -219,11 +218,11 @@ See the [power-bi README](power-bi/README.md) for the model diagram, data dictio
 
 ## How to use
 
-1. Download `رزومه.zip` from the [GitHub Release](https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0) or use the [Kaggle Dataset](https://www.kaggle.com/datasets/amirmahdizeynali/amir-mahdi-zeynali-machine-learning-portfolio).
-2. Extract the archive if you downloaded the ZIP.
-3. Open a relevant `.ipynb` file with Jupyter Notebook, JupyterLab, or Google Colab.
-4. Check the dataset paths used by that notebook and adjust them to your extracted folder location.
-5. Install the libraries imported by the notebook. There is no single consolidated requirements file, so dependencies may differ between projects.
+1. Clone the repository: `git clone https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-.git`
+2. Pick a section folder (e.g. [`machine-learning/`](machine-learning/), [`computer-vision/`](computer-vision/), [`advanced-ml/`](advanced-ml/)) and read its README for techniques, results, and data notes.
+3. Install that section's dependencies: `pip install -r <section>/requirements.txt` (Power BI instead ships data, Power Query and DAX with a rebuild guide in [`power-bi/README.md`](power-bi/README.md)).
+4. Open the notebooks with Jupyter Notebook or JupyterLab and run them top to bottom — datasets are included in each section's `data/` folder or downloaded by the notebook, and paths are relative to the repository.
+5. For the dashboards, either open the [live demos](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/) from [`docs/`](docs/) or run the Dash apps locally (see [`dash/README.md`](dash/README.md)).
 
 ## Notes
 
@@ -235,4 +234,3 @@ See the [power-bi README](power-bi/README.md) for the model diagram, data dictio
 
 **Author:** Amir Mahdi Zeynali  
 **GitHub:** [amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-](https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-)  
-**Kaggle:** [Machine Learning Portfolio](https://www.kaggle.com/datasets/amirmahdizeynali/amir-mahdi-zeynali-machine-learning-portfolio)
