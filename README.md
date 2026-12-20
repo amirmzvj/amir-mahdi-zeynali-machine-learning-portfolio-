@@ -1,6 +1,6 @@
 # Amir Mahdi Zeynali — Machine Learning Portfolio
 
-A practical portfolio of Python and Jupyter Notebook work across **Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, data preprocessing, interactive Dash dashboards, Power BI business intelligence, multi-armed bandits, and association-rule mining**.
+A practical portfolio of Python and Jupyter Notebook work across **Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, data preprocessing, interactive Dash dashboards, Power BI business intelligence, gradient boosting (XGBoost/LightGBM), multi-armed bandits, association-rule mining, and SHAP explainability**.
 
 <p align="left">
   <a href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0"><img src="https://img.shields.io/github/v/release/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-?label=GitHub%20Release&color=181717" alt="Latest GitHub release"></a>
@@ -22,7 +22,7 @@ A practical portfolio of Python and Jupyter Notebook work across **Machine Learn
 
 | Content | Included |
 |---|---:|
-| Jupyter notebooks | 32 |
+| Jupyter notebooks | 35 |
 | CSV datasets | 3 |
 | CNN image files | 58,658 |
 | Main subject areas | 8 |
@@ -69,16 +69,16 @@ The [`computer-vision/`](computer-vision/) folder contains seven executed OpenCV
 
 See the [computer-vision README](computer-vision/README.md) for techniques, measured results, and how to run the notebooks. Try the techniques live in the **[Vision Lab](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/vision-lab.html)**.
 
-### 4. Bandit algorithms and association-rule mining
+### 4. Advanced ML — boosting, bandits, association rules, explainability
 
-The `DEP Learning/` folder contains notebooks for:
+The [`advanced-ml/`](advanced-ml/) folder contains four executed notebooks:
 
-- UCB with 12,000 rounds
-- Contextual UCB with 15,000 observations
-- Thompson Sampling with 18,000 observations
-- Non-stationary Thompson Sampling with 20,000 observations
-- Binary and weighted Market Basket analysis
-- ECLAT frequent-itemset mining
+- [XGBoost gradient boosting](advanced-ml/01-xgboost-gradient-boosting.ipynb) — XGBoost vs LightGBM vs HistGradientBoosting vs Random Forest on California Housing, early stopping and `RandomizedSearchCV` tuning (tuned XGBoost best: MAE 0.282, R² 0.855; Random Forest 0.331)
+- [Multi-armed bandits](advanced-ml/02-multi-armed-bandits.ipynb) — ε-greedy vs UCB1 vs Thompson Sampling for ad CTR, cumulative regret over 30 runs (Thompson Sampling wins, regret 92.5; vanilla UCB1 over-explores at CTR scale) plus offline IPS evaluation
+- [Association rules: Apriori / FP-Growth / Eclat](advanced-ml/03-association-rules-apriori-eclat.ipynb) — market baskets from the retail orders; all three algorithms agree on 130 itemsets and honestly find no real bundle (strongest lift 0.86)
+- [Model explainability](advanced-ml/04-model-explainability.ipynb) — SHAP global/local explanations, permutation importance and partial dependence for the XGBoost housing model (methods agree, rank correlation 0.976)
+
+See the [advanced-ml README](advanced-ml/README.md) for techniques, results, and how to run the notebooks.
 
 ### 5. Natural Language Processing
 
@@ -196,15 +196,12 @@ See the [power-bi README](power-bi/README.md) for the model diagram, data dictio
 </details>
 
 <details>
-<summary><strong>Bandits and Market Basket — DEP Learning/</strong></summary>
+<summary><strong>Advanced ML — advanced-ml/</strong></summary>
 
-- `Amir Mahde Zeynali 01_UCB_12000_rounds.ipynb`
-- `Amir Mahde Zeynali 02_UCB_Context_15000.ipynb`
-- `Amir Mahde Zeynali 03_Thompson_18000_observations.ipynb`
-- `Amir Mahde Zeynali 04_Thompson_NonStationary_20000.ipynb`
-- `Amir Mahde Zeynali 06_MarketBasket_5000_binary.ipynb`
-- `Amir Mahde Zeynali 07_MarketBasket_5000_weighted.ipynb`
-- `Amir Mahde Zeynali 08_ECLAT_8000x80_long.ipynb`
+- `advanced-ml/01-xgboost-gradient-boosting.ipynb`
+- `advanced-ml/02-multi-armed-bandits.ipynb`
+- `advanced-ml/03-association-rules-apriori-eclat.ipynb`
+- `advanced-ml/04-model-explainability.ipynb`
 
 </details>
 
