@@ -49,6 +49,9 @@ The [`deep-learning/`](deep-learning/) folder contains executed TensorFlow/Keras
 - [ANN customer churn](deep-learning/01-ann-customer-churn.ipynb) — leakage-safe preprocessing, dropout and early stopping (test accuracy 0.864, F1 0.578, ROC-AUC 0.862)
 - [CNN gender recognition](deep-learning/02-cnn-gender-recognition.ipynb) — face-image CNN; original full training on 47,009 training + 11,649 validation images reached validation accuracy 0.9566, with a runnable balanced 2,000-image sample rerun (validation accuracy 0.920)
 - [CNN image classification](deep-learning/03-cnn-image-classification.ipynb) — reproducible Fashion-MNIST CNN with confusion-matrix error analysis (test accuracy 0.916)
+- [Transfer learning with MobileNetV2](deep-learning/04-transfer-learning-mobilenetv2.ipynb) — ImageNet-pretrained backbone + fine-tuning on the gender sample, honestly compared with the from-scratch CNN (validation accuracy 0.900 vs 0.920)
+- [LSTM time-series forecasting](deep-learning/05-lstm-time-series-forecasting.ipynb) — Jena daily temperature; LSTM/GRU vs persistence and ridge baselines with chronological split (best test MAE 1.787 °C)
+- [Autoencoder anomaly detection](deep-learning/06-autoencoder-anomaly-detection.ipynb) — convolutional autoencoder trained on normal data only, reconstruction-error scoring (ROC-AUC 0.897)
 
 See the [deep-learning README](deep-learning/README.md) for architectures, dataset notes, and how to run the notebooks. The full gender-recognition image set (58,658 images) is distributed as `cnn.zip` in the [GitHub Release](https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0).
 
