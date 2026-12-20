@@ -82,7 +82,15 @@ The `DEP Learning/` folder contains notebooks for:
 
 ### 5. Natural Language Processing
 
-- NLP fundamentals, text cleaning, and a Bag-of-Words workflow in `NLP/natural_language_processing.ipynb`.
+The [`nlp/`](nlp/) folder contains five executed notebooks from classical text processing to a from-scratch Transformer, including Persian text normalization:
+
+- [Text preprocessing and TF-IDF](nlp/01-text-preprocessing-and-tfidf.ipynb) — tokenization, stopwords, stemming vs lemmatization, BoW vs TF-IDF, n-grams, and Persian normalization with hazm (Arabic→Persian characters, ZWNJ, digits)
+- [Sentiment analysis](nlp/02-sentiment-analysis.ipynb) — restaurant reviews, Logistic Regression vs Naive Bayes vs Linear SVM in leakage-safe Pipelines (best test Accuracy 0.805, F1 0.812, ROC-AUC 0.890) with error analysis
+- [Topic classification](nlp/03-topic-classification.ipynb) — 20 Newsgroups with headers/footers/quotes stripped, per-class metrics (Complement NB Accuracy 0.885, Macro F1 0.883)
+- [Topic modeling with LDA and NMF](nlp/04-topic-modeling-lda.ipynb) — latent topics on 6 categories, top words, perplexity, purity vs true labels (0.536 LDA / 0.542 NMF)
+- [Transformer text classification](nlp/05-transformer-text-classification.ipynb) — Transformer encoder built from scratch in Keras on IMDB (Accuracy 0.850, ROC-AUC 0.932), honestly compared with a TF-IDF baseline (0.886) on the same subset
+
+See the [nlp README](nlp/README.md) for techniques, results, data sources, and how to run the notebooks.
 
 ### 6. Data preprocessing
 
@@ -130,6 +138,17 @@ See the [preprocessing README](preprocessing/README.md) for techniques, results,
 </details>
 
 <details>
+<summary><strong>Natural Language Processing — nlp/</strong></summary>
+
+- `nlp/01-text-preprocessing-and-tfidf.ipynb`
+- `nlp/02-sentiment-analysis.ipynb`
+- `nlp/03-topic-classification.ipynb`
+- `nlp/04-topic-modeling-lda.ipynb`
+- `nlp/05-transformer-text-classification.ipynb`
+
+</details>
+
+<details>
 <summary><strong>Bandits and Market Basket — DEP Learning/</strong></summary>
 
 - `Amir Mahde Zeynali 01_UCB_12000_rounds.ipynb`
@@ -148,7 +167,6 @@ See the [preprocessing README](preprocessing/README.md) for techniques, results,
 - [`deep-learning/01-ann-customer-churn.ipynb`](deep-learning/01-ann-customer-churn.ipynb)
 - [`deep-learning/02-cnn-gender-recognition.ipynb`](deep-learning/02-cnn-gender-recognition.ipynb)
 - [`deep-learning/03-cnn-image-classification.ipynb`](deep-learning/03-cnn-image-classification.ipynb)
-- `NLP/natural_language_processing.ipynb`
 - [`preprocessing/01-car-data-preprocessing.ipynb`](preprocessing/01-car-data-preprocessing.ipynb)
 - [`preprocessing/02-water-potability-preprocessing.ipynb`](preprocessing/02-water-potability-preprocessing.ipynb)
 - [`preprocessing/03-titanic-preprocessing.ipynb`](preprocessing/03-titanic-preprocessing.ipynb)
