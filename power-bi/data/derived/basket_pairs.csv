@@ -1,0 +1,16 @@
+category_a,category_b,orders_together,support_pct,lift,confidence_a_to_b_pct
+Electronics,Sports & Outdoors,1383,4.81,0.7,17.6
+Beauty & Health,Fashion,1125,3.91,0.69,17.0
+Beauty & Health,Sports & Outdoors,1127,3.92,0.68,17.1
+Fashion,Toys & Games,1030,3.58,0.67,14.4
+Home & Kitchen,Sports & Outdoors,1257,4.37,0.67,16.8
+Fashion,Home & Kitchen,1254,4.36,0.67,17.6
+Electronics,Home & Kitchen,1367,4.75,0.67,17.4
+Home & Kitchen,Toys & Games,1073,3.73,0.66,14.3
+Electronics,Fashion,1294,4.5,0.66,16.5
+Beauty & Health,Electronics,1195,4.15,0.66,18.1
+Beauty & Health,Home & Kitchen,1128,3.92,0.66,17.1
+Electronics,Toys & Games,1119,3.89,0.66,14.3
+Fashion,Sports & Outdoors,1169,4.06,0.65,16.4
+Beauty & Health,Toys & Games,916,3.18,0.64,13.9
+Sports & Outdoors,Toys & Games,966,3.36,0.62,13.3

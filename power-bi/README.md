@@ -126,3 +126,108 @@ Interactions: cross-highlighting on all visuals, drill-through pages for Product
 ## Skills demonstrated
 
 Star-schema modelling · Power Query (M) typing/cleaning/date-table generation · DAX time intelligence, `TREATAS`, `RANKX`, iterator (`SUMX`) measures, new-vs-returning customer logic · report UX (slicers, bookmarks, drill-through, conditional formatting, dynamic titles) · KPI validation with pandas.
+
+---
+
+# Retail Intelligence — Advanced Analytics (v2)
+
+An advanced analytics layer on the same star schema, computed for real in
+[`advanced_analytics.ipynb`](advanced_analytics.ipynb) (executed, outputs
+embedded) and exported to [`data/derived/`](data/derived/) so every table can
+be loaded into Power BI next to the star schema. Matching DAX:
+[`dax/advanced_measures.dax`](dax/advanced_measures.dax). The
+[live preview](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/power-bi.html)
+is a five-tab app: Overview · Customers (RFM + Cohort) · Forecast & Anomalies ·
+Products (Pareto + Basket) · What-If Simulator.
+
+## Results (all computed from the CSVs, returns excluded)
+
+### RFM segmentation (quintile scores, as of 2025-12-31)
+
+| Segment | Customers | Customer share | Revenue | Revenue share | Avg recency | Avg orders |
+|---|---:|---:|---:|---:|---:|---:|
+| Champions | 499 | 20.5% | $5,991,591 | **50.0%** | 16 d | 28.3 |
+| Loyal | 594 | 24.4% | $2,954,367 | 24.6% | 41 d | 12.4 |
+| At Risk | 325 | 13.4% | $1,535,463 | 12.8% | 161 d | 11.2 |
+| Lost / Hibernating | 644 | 26.5% | $878,955 | 7.3% | 325 d | 3.2 |
+| New / Promising | 208 | 8.6% | $344,842 | 2.9% | 19 d | 4.1 |
+| Potential | 161 | 6.6% | $280,247 | 2.3% | 64 d | 4.1 |
+
+Champions + Loyal = 44.9% of customers and 74.6% of revenue. At Risk holds
+12.8% of historical revenue — the win-back audience. In Power BI: treemap of
+`rfm_segments[revenue]` by segment, scatter of `rfm_customers[recency]` vs
+`[monetary]`, measures `[Champions Revenue Share %]`, `[RFM Avg Recency Days]`.
+
+### Cohort retention
+
+First-purchase cohorts, % buying again by month-age. Average retention:
+M1 14.2%, M3 12.1%, M6 14.8%, M12 18.8% — a loyal core keeps returning while
+most first-time buyers never repeat, so acquisition quality matters more than
+volume. In Power BI: unpivot `cohort_retention` (cohort × month-age) in Power
+Query and use a matrix with conditional background as the heatmap;
+`[Retention Month 6 %]` as a KPI card.
+
+### Sales forecast (6 months, with backtest)
+
+Log-linear trend + seasonal month effects, chosen after comparing against
+Holt-Winters (backtest MAPE ≈ 11%) and seasonal-naive-with-growth (8.1%).
+Backtest (train 30 months → predict last 6): **MAPE 5.7%**.
+Forecast 2026-01 → 2026-06 total: **$2,766,216** (95% interval in
+`data/derived/forecast_monthly.csv`). In Power BI: line chart over
+`forecast_monthly[year_month]` with actual/forecast values and lower/upper as
+the interval band, or the native Analytics → Forecast pane on monthly
+`[Total Sales]`; `[Forecast Next 6M Total]` as a card.
+
+### Anomaly detection
+
+Monthly residual outliers vs the forecast model: 2024-05 (+$30.6k above
+expected, z = +1.98) and 2024-12 (−$31.0k, z = −1.81). Daily: 5 days with
+|z| > 3 vs the 28-day rolling median (worst 2025-04-22: $1,745 vs $11,461
+median — investigate POS/closure before trusting that day).
+
+### ABC / Pareto
+
+Class A = **35 of 120 products → 79.7% of revenue**; B = 38 products → 15.2%;
+C = 47 products → 5.1%. Top 3 electronics accessories alone ≈ 24% of sales.
+DAX: `[Product Cumulative Share %]` + `[ABC Class]` work without derived
+tables; `pareto_top30.csv` feeds the combo chart directly.
+
+### Market basket (honest negative result)
+
+Category co-occurrence within orders: **every pair lift < 1** (best:
+Electronics + Sports & Outdoors, lift 0.70, support 4.8%). Categories
+co-occur *less* than independence, so there is no strong cross-sell bundle in
+this data — the report states that instead of inventing one. Measures:
+`[Basket Lift]`, `[Basket Support %]`, `[Basket Confidence %]`.
+
+### Discount elasticity
+
+Quantity barely responds to discount (log-quantity slope ≈ 0.013 ≈ 0), while
+margin collapses by band: 0–5% → 28.2% margin, 10–15% → 20.5%,
+20–30% → 8.2%, **30%+ → −7.5% (loss-making, 6.6% of sales)**. Discounting is
+destroying profit, not buying volume — the single most actionable finding.
+
+### Churn-risk proxy
+
+427 repeat customers silent > 180 days = **$834,750 (7.0%) of historical
+revenue at risk**. Measures: `[At-Risk Customers]`,
+`[At-Risk Historical Revenue]`; recency buckets in
+`data/derived/churn_recency_buckets.csv`.
+
+### What-if simulator (DAX parameters)
+
+Three disconnected parameter tables (Modeling → New parameter):
+`Price Change %` (−20%…+20%), `Discount Change` (−10…+10 pts),
+`Traffic Change %` (−30%…+50%). Assumptions are stated in the DAX file:
+price elasticity −1.2 (assumed), discount volume response = measured slope
+≈ 0, traffic scales volume linearly. `[Simulated Sales]`,
+`[Simulated Profit]`, `[Simulated Margin %]` and `[WhatIf Title]` drive the
+scenario page; a field parameter ("Metric Selector") switches the trend
+visual between Sales / Profit / Orders / AOV.
+
+## Advanced skills demonstrated
+
+RFM & cohort analysis · forecasting with honest backtesting and intervals ·
+anomaly detection · ABC/Pareto · association-rule lift · elasticity analysis ·
+churn-risk proxies · DAX what-if parameters, field parameters and dynamic
+titles · Python-to-Power-BI derived-table workflow.

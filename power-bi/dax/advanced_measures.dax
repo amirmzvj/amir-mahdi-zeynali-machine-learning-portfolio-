@@ -1,0 +1,189 @@
+// ============================================================================
+// Retail Intelligence — ADVANCED DAX measures (v2)
+// Companion to dax/measures.dax (core KPIs). Load the derived tables from
+// power-bi/data/derived/ as additional model tables first:
+//   rfm_customers, rfm_segments, cohort_retention, cohort_avg_curve,
+//   forecast_monthly, anomalies_daily, abc_summary, pareto_top30,
+//   basket_pairs, discount_bands, churn_recency_buckets
+// They are produced by advanced_analytics.ipynb from the same star schema.
+// Table/column names below match the derived CSV headers exactly.
+// ============================================================================
+
+// ------------------------------------------------------------------ RFM
+// rfm_customers: one row per buying customer with quintile scores R/F/M
+// (5 = best) and a segment label. Relate rfm_customers[customer_key] ->
+// dim_customer[customer_key] (or leave disconnected and use TREATAS).
+RFM Customers = COUNTROWS ( rfm_customers )
+
+RFM Segment Revenue = SUM ( rfm_customers[monetary] )
+
+RFM Segment Revenue Share % =
+DIVIDE (
+    [RFM Segment Revenue],
+    CALCULATE ( [RFM Segment Revenue], ALL ( rfm_customers[segment] ) )
+)
+
+RFM Avg Recency Days = AVERAGE ( rfm_customers[recency] )
+
+RFM Avg Frequency = AVERAGE ( rfm_customers[frequency] )
+
+RFM Avg Monetary = AVERAGE ( rfm_customers[monetary] )
+
+// Champions concentration KPI card (20.5% of customers -> 50.0% of revenue).
+Champions Revenue Share % =
+CALCULATE ( [RFM Segment Revenue Share %], rfm_customers[segment] = "Champions" )
+
+// Pure-DAX recency without the derived table (days since last purchase,
+// evaluated per customer in a visual grouped by dim_customer):
+Customer Recency Days =
+VAR LastPurchase =
+    CALCULATE ( MAX ( dim_date[date] ), ALL ( dim_date ), fact_sales[is_return] = 0 )
+VAR AsOf = CALCULATE ( MAX ( dim_date[date] ), ALL ( dim_date ) )
+RETURN
+    DATEDIFF ( LastPurchase, AsOf, DAY )
+
+// ------------------------------------------------------- Cohort retention
+// cohort_retention is wide: cohort + month-age columns "0".."11" holding
+// retention %. For a heatmap visual, unpivot it in Power Query to
+// cohort / month_age / retention_pct, then:
+Cohort Retention % = AVERAGE ( cohort_retention[retention_pct] )
+
+// Average retention curve (cohort_avg_curve: month_age, avg_retention_pct).
+Avg Retention % = AVERAGE ( cohort_avg_curve[avg_retention_pct] )
+
+// Retention at a fixed age, e.g. month 6 (KPI card).
+Retention Month 6 % =
+CALCULATE ( [Avg Retention %], cohort_avg_curve[month_age] = 6 )
+
+// ------------------------------------------------------------- Forecast
+// forecast_monthly: year_month, actual, fitted, forecast, lower_95, upper_95
+// (log trend + seasonal dummies; backtest MAPE 5.7% vs 8.1% seasonal-naive).
+// In Power BI: line chart with forecast_monthly[year_month] on the axis and
+// actual / forecast as values; add lower_95 & upper_95 as a shaded band via
+// the error-bars / ribbon formatting, or use the built-in Analytics >
+// Forecast pane on monthly [Total Sales] for a native equivalent.
+Forecast Next 6M Total = SUM ( forecast_monthly[forecast] )
+
+Forecast Lower 95 = SUM ( forecast_monthly[lower_95] )
+
+Forecast Upper 95 = SUM ( forecast_monthly[upper_95] )
+
+// ------------------------------------------------------------ Pareto / ABC
+// pareto_top30: product_name, category, sales_amount, share_pct, cum_pct.
+Pareto Cumulative % = MAX ( pareto_top30[cum_pct] ) / 100
+
+// Pure-DAX cumulative share for a product visual sorted by sales desc:
+// (works on dim_product[product_name] rows without the derived table)
+Product Cumulative Share % =
+VAR CurrentSales = [Total Sales]
+VAR Ranked =
+    ADDCOLUMNS (
+        ALL ( dim_product[product_name] ),
+        "@Sales", CALCULATE ( [Total Sales] )
+    )
+RETURN
+    DIVIDE (
+        SUMX ( FILTER ( Ranked, [@Sales] >= CurrentSales ), [@Sales] ),
+        CALCULATE ( [Total Sales], ALL ( dim_product[product_name] ) )
+    )
+
+// ABC class from the cumulative share (A <= 80%, B <= 95%, else C).
+ABC Class =
+VAR Cum = [Product Cumulative Share %]
+RETURN
+    SWITCH ( TRUE (), Cum <= 0.80, "A", Cum <= 0.95, "B", "C" )
+
+// ---------------------------------------------------------- Market basket
+// basket_pairs: category_a, category_b, orders_together, support_pct, lift,
+// confidence_a_to_b_pct. Honest result on this data: every lift < 1
+// (best pair Electronics + Sports & Outdoors, lift 0.70), i.e. categories
+// co-occur LESS than independence — no strong cross-sell bundle exists.
+Basket Lift = MAX ( basket_pairs[lift] )
+
+Basket Support % = MAX ( basket_pairs[support_pct] ) / 100
+
+Basket Confidence % = MAX ( basket_pairs[confidence_a_to_b_pct] ) / 100
+
+// ----------------------------------------------------- Discount elasticity
+// discount_bands: disc_band, lines, sales, profit, margin_pct, ...
+Discount Band Margin % = DIVIDE ( SUM ( discount_bands[profit] ), SUM ( discount_bands[sales] ) )
+
+// Measured on this data: log(quantity) ~ discount_pct slope ~= 0.013,
+// i.e. deeper discounts buy almost NO extra volume, while margin falls
+// from 28.2% (0-5% band) to -7.5% (30%+ band). See advanced_analytics.ipynb.
+
+// ------------------------------------------------------------ Churn proxy
+// Repeat customers silent > 180 days (427 customers, $834,750 historical
+// revenue = 7.0%): use rfm_customers directly.
+At-Risk Customers =
+COUNTROWS (
+    FILTER ( rfm_customers, rfm_customers[recency] > 180 && rfm_customers[frequency] >= 2 )
+)
+
+At-Risk Historical Revenue =
+SUMX (
+    FILTER ( rfm_customers, rfm_customers[recency] > 180 && rfm_customers[frequency] >= 2 ),
+    rfm_customers[monetary]
+)
+
+// ------------------------------------------------- What-if parameters
+// Create three disconnected parameter tables via Modeling > New parameter:
+//   'Price Change %'    : range -0.20 .. 0.20, increment 0.01, default 0
+//   'Discount Change'   : range -0.10 .. 0.10, increment 0.01, default 0
+//                         (percentage POINTS added to avg discount)
+//   'Traffic Change %'  : range -0.30 .. 0.50, increment 0.01, default 0
+// ASSUMPTIONS (stated, not hidden):
+//   * Price elasticity of volume = -1.2 (assumed; typical retail range).
+//   * Discount volume response uses the MEASURED slope 0.013 per 1.00 of
+//     discount_pct (~0), so discount changes mostly move margin, not volume.
+//   * Traffic/orders change scales volume linearly at constant basket.
+// Baseline gross (pre-discount) sales and cost are recovered from core KPIs.
+Simulated Volume Factor =
+VAR PriceChg = SELECTEDVALUE ( 'Price Change %'[Price Change % Value], 0 )
+VAR DiscChg = SELECTEDVALUE ( 'Discount Change'[Discount Change Value], 0 )
+VAR TrafficChg = SELECTEDVALUE ( 'Traffic Change %'[Traffic Change % Value], 0 )
+RETURN
+    ( 1 + TrafficChg )
+        * ( 1 - 1.2 * PriceChg )
+        * EXP ( 0.013 * DiscChg )
+
+Simulated Sales =
+VAR PriceChg = SELECTEDVALUE ( 'Price Change %'[Price Change % Value], 0 )
+VAR DiscChg = SELECTEDVALUE ( 'Discount Change'[Discount Change Value], 0 )
+VAR GrossBaseline = DIVIDE ( [Total Sales], 1 - [Avg Discount %] )
+RETURN
+    GrossBaseline
+        * [Simulated Volume Factor]
+        * ( 1 + PriceChg )
+        * ( 1 - [Avg Discount %] - DiscChg )
+
+Simulated Profit =
+VAR BaselineCost = [Total Sales] - [Total Profit]
+RETURN
+    [Simulated Sales] - BaselineCost * [Simulated Volume Factor]
+
+Simulated Margin % = DIVIDE ( [Simulated Profit], [Simulated Sales] )
+
+Simulated Sales vs Baseline % =
+DIVIDE ( [Simulated Sales] - [Total Sales], [Total Sales] )
+
+Simulated Profit vs Baseline % =
+DIVIDE ( [Simulated Profit] - [Total Profit], [Total Profit] )
+
+// ------------------------------------------------------- Dynamic titles
+Advanced Report Title =
+"Retail Intelligence — Champions drive "
+    & FORMAT ( [Champions Revenue Share %], "0.0%" )
+    & " of revenue | Next-6M forecast "
+    & FORMAT ( [Forecast Next 6M Total], "$#,##0" )
+
+WhatIf Title =
+"Scenario: price " & FORMAT ( SELECTEDVALUE ( 'Price Change %'[Price Change % Value], 0 ), "+0%;-0%" )
+    & ", discount " & FORMAT ( SELECTEDVALUE ( 'Discount Change'[Discount Change Value], 0 ), "+0.0%;-0.0%" )
+    & " pts, traffic " & FORMAT ( SELECTEDVALUE ( 'Traffic Change %'[Traffic Change % Value], 0 ), "+0%;-0%" )
+    & " -> profit " & FORMAT ( [Simulated Profit vs Baseline %], "+0.0%;-0.0%" )
+
+// -------------------------------------------------------- Field parameters
+// Modeling > New parameter > Fields: create "Metric Selector" with
+// [Total Sales], [Total Profit], [Orders], [Avg Order Value] so one visual
+// can switch metrics from a slicer (used on the Overview page trend chart).
