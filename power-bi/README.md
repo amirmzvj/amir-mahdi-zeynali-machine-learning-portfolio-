@@ -86,9 +86,18 @@ Mark `dim_date` as the date table (`dim_date[date]`) to enable time intelligence
 | `power-query/*.pq` | Power Query (M) for every table: explicit typing, key de-duplication, fact guardrails, generated date table |
 | `dax/measures.dax` | 25+ documented measures: core KPIs, YoY/MoM/YTD/rolling-3M, target attainment, RANKX category rank, top product, new vs returning customers, dynamic title |
 | `validate_kpis.ipynb` | Executed pandas notebook reproducing the headline KPIs from the CSVs |
-| `../docs/power-bi.html` | Live interactive preview of the Executive Overview page |
+| `../docs/power-bi.html` | Live editorial data-story preview of the report (scroll narrative, same numbers) |
 
-## Report design (3 pages, 1280×720, dark navy `#0B1226` + amber `#FFC456` + teal `#2DD4BF`)
+## Report design (3 pages, 1280×720, light editorial theme)
+
+Theme — matched to the live preview so the PBIX and the web story look like one
+product: warm off-white page background `#FAF7F1`, ink-navy text `#16233F`,
+coral accent `#FF4B26`, electric-blue secondary `#2545D3`, muted grey-blue
+`#5B6A82` for secondary text. Fonts: **Fraunces** (serif) for page titles and
+KPI numbers, **Inter** for labels and body. Generous whitespace, one hero
+visual per page, direct data labels instead of legends where possible, minimal
+gridlines. In Power BI Desktop: View → Themes → Customize current theme, set
+the colours above; page background `#FAF7F1` at 0% transparency.
 
 ### Page 1 — Executive Overview
 - **KPI cards (top row):** Total Sales, Total Profit, Profit Margin %, Orders, Avg Order Value, YoY Sales % (conditional font colour: green ≥ 0, red < 0).
@@ -119,7 +128,7 @@ Interactions: cross-highlighting on all visuals, drill-through pages for Product
 2. **Get Data → Text/CSV** for each file in `data/` (or paste each `power-query/*.pq` into a blank query's Advanced Editor and set `FolderPath`). Name queries exactly `fact_sales`, `dim_product`, `dim_customer`, `dim_store`, `dim_date`, `target_sales`.
 3. **Model view:** create the four 1→* relationships from the table above; mark `dim_date` as date table; hide key columns; set sort-by columns.
 4. **Modeling → New measure:** paste measures from `dax/measures.dax` one by one (format: currency `$#,##0`, percentages `0.0%`).
-5. **Report view:** set page size 16:9, background `#0B1226`, then build the three pages from the visual spec above; add slicers and sync them (View → Sync slicers).
+5. **Report view:** set page size 16:9, background `#FAF7F1` (light editorial theme above), then build the three pages from the visual spec above; add slicers and sync them (View → Sync slicers).
 6. Add the reset bookmark (View → Bookmarks → capture with slicers cleared) and drill-through pages (right-click page tab → Drill-through, add `product_name` / `region` fields).
 7. **File → Save** as `Retail-Sales-Analytics.pbix`. Optional: publish to Power BI Service and pin the Executive Overview to a dashboard.
 
@@ -137,8 +146,10 @@ embedded) and exported to [`data/derived/`](data/derived/) so every table can
 be loaded into Power BI next to the star schema. Matching DAX:
 [`dax/advanced_measures.dax`](dax/advanced_measures.dax). The
 [live preview](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/power-bi.html)
-is a five-tab app: Overview · Customers (RFM + Cohort) · Forecast & Anomalies ·
-Products (Pareto + Basket) · What-If Simulator.
+is an editorial scroll story — "Half the revenue comes from one fifth of
+customers" — walking through Sales & Forecast · Customers (RFM + Cohort) ·
+Products (Pareto) · The Discount Trap · What-If Simulator · Methods, in the
+light Fraunces/Inter theme described above.
 
 ## Results (all computed from the CSVs, returns excluded)
 

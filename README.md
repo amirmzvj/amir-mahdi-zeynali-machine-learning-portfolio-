@@ -118,7 +118,7 @@ See the [dash README](dash/README.md) for run instructions (`pip install -r dash
 
 ### 8. Power BI — Retail Intelligence (Advanced Analytics)
 
-**[▶ Live preview — five-tab analytics app](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/power-bi.html)** (Overview · RFM + Cohort · Forecast & Anomalies · Pareto + Basket · What-If Simulator).
+**[▶ Live preview — editorial data story](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/power-bi.html)** ("Half the revenue comes from one fifth of customers" — Sales & Forecast · RFM + Cohort · Pareto · Discount Trap · What-If Simulator).
 
 The [`power-bi/`](power-bi/) folder contains a complete Power BI project: a star-schema semantic model over 47,179 synthetic retail order lines (2023–2025), Power Query (M) transformations for every table, 25+ documented DAX measures (time intelligence, target attainment, RANKX, new vs returning customers), a three-page report design spec, and executed KPI-validation and advanced-analytics notebooks. The advanced layer adds RFM segmentation (Champions = 20.5% of customers, 50.0% of revenue), cohort retention, a 6-month sales forecast backtested at 5.7% MAPE, anomaly detection, ABC/Pareto (35 products = 79.7% of revenue), market-basket lift, discount-elasticity analysis (30%+ discounts are loss-making) and a DAX what-if simulator. Headline results: $11.99M total sales, 16.8% profit margin, +28.3% YoY growth in 2025. A `.pbix` is binary, so the folder ships everything needed to rebuild it in Power BI Desktop in ~30 minutes.
 
