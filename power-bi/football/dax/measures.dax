@@ -1,0 +1,57 @@
+// Football Intelligence — DAX measure library
+// Model: fact_match (720 matches), fact_player_season, dim_team, dim_player, dim_date
+// Team-perspective measures assume a disconnected dim_team selection bridged via
+// USERELATIONSHIP / TREATAS, or the derived league_tables table for standings.
+
+// ---- Match / league measures ----
+Matches Played = COUNTROWS ( fact_match )
+Goals = SUM ( fact_match[home_goals] ) + SUM ( fact_match[away_goals] )
+Goals Per Match = DIVIDE ( [Goals], [Matches Played] )
+Home Win % = DIVIDE ( COUNTROWS ( FILTER ( fact_match, fact_match[home_goals] > fact_match[away_goals] ) ), [Matches Played] )
+Draw % = DIVIDE ( COUNTROWS ( FILTER ( fact_match, fact_match[home_goals] = fact_match[away_goals] ) ), [Matches Played] )
+xG Total = SUM ( fact_match[home_xg] ) + SUM ( fact_match[away_xg] )
+Goals Minus xG = [Goals] - [xG Total]
+Clean Sheets % = DIVIDE ( COUNTROWS ( FILTER ( fact_match, fact_match[home_goals] = 0 || fact_match[away_goals] = 0 ) ), [Matches Played] )
+
+// ---- Standings (from derived league_tables) ----
+Points = SUM ( league_tables[pts] )
+Goal Difference = SUM ( league_tables[gd] )
+xG Difference = SUM ( league_tables[xg_diff] )
+Points Per Game = DIVIDE ( [Points], SUM ( league_tables[played] ) )
+League Rank = RANKX ( ALL ( dim_team[team_name] ), [Points],, DESC, Dense )
+Form Points Last 5 =
+    VAR f = SELECTEDVALUE ( league_tables[form_last5] )
+    RETURN LEN ( f ) - LEN ( SUBSTITUTE ( f, "W", "" ) ) * 1
+        + ( LEN ( f ) - LEN ( SUBSTITUTE ( f, "W", "" ) ) ) * 2
+        + ( LEN ( f ) - LEN ( SUBSTITUTE ( f, "D", "" ) ) )
+Elo Latest = SELECTEDVALUE ( elo_latest[elo] )
+Title Probability % = SELECTEDVALUE ( title_simulation[title_pct] )
+Top 4 Probability % = SELECTEDVALUE ( title_simulation[top4_pct] )
+Relegation Probability % = SELECTEDVALUE ( title_simulation[relegation_pct] )
+
+// ---- Player measures ----
+Minutes = SUM ( fact_player_season[minutes] )
+Player Goals = SUM ( fact_player_season[goals] )
+Player Assists = SUM ( fact_player_season[assists] )
+Goals Per 90 = DIVIDE ( [Player Goals], DIVIDE ( [Minutes], 90 ) )
+G+A Per 90 = DIVIDE ( [Player Goals] + [Player Assists], DIVIDE ( [Minutes], 90 ) )
+xG+xA Per 90 = DIVIDE ( SUM ( fact_player_season[xg] ) + SUM ( fact_player_season[xa] ), DIVIDE ( [Minutes], 90 ) )
+Finishing Over xG = [Player Goals] - SUM ( fact_player_season[xg] )
+Market Value = SUM ( fact_player_season[market_value_m] )
+Performance Index = AVERAGE ( player_ratings[performance_index] )
+Value Gap = AVERAGE ( player_ratings[value_gap] )
+Percentile Rank (G+A/90) =
+    VAR current = [G+A Per 90]
+    RETURN DIVIDE (
+        COUNTROWS ( FILTER ( ALL ( dim_player[player_name] ), CALCULATE ( [G+A Per 90] ) <= current ) ),
+        COUNTROWS ( ALL ( dim_player[player_name] ) )
+    )
+
+// ---- What-if: transfer budget simulator ----
+// Create a What-If parameter table: Transfer Budget (0–100, step 5, default 30)
+// Assumption (stated on page): each EUR 10m of net spend adds ~+4 Elo, capped.
+Simulated Elo = [Elo Latest] + MIN ( 40, 'Transfer Budget'[Transfer Budget Value] * 0.4 )
+Simulated Win % vs Average =
+    VAR diff = [Simulated Elo] + 65 - 1500
+    RETURN 1 / ( 1 + POWER ( 10, -diff / 400 ) )
+Dynamic Title = "Football Intelligence — " & SELECTEDVALUE ( dim_date[season], "All seasons" )

@@ -124,6 +124,8 @@ The [`power-bi/`](power-bi/) folder contains a complete Power BI project: a star
 
 See the [power-bi README](power-bi/README.md) for the model diagram, data dictionary, DAX library, and rebuild guide.
 
+**Second Power BI project — Football Intelligence:** **[▶ Live preview](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/football.html)** — sports analytics over a synthetic 16-team league (720 matches): Elo ratings, xG over-performance, player percentile radars, style clusters, an Elo–Poisson prediction backtest (59.2% accuracy) and a 10,000-run Monte Carlo title simulation. Model, Power Query, DAX and notebook in [`power-bi/football/`](power-bi/football/).
+
 ### 9. Included CSV datasets
 
 | File | Description |
@@ -188,6 +190,8 @@ See the [power-bi README](power-bi/README.md) for the model diagram, data dictio
 - `power-bi/dax/advanced_measures.dax` — RFM/cohort/forecast/Pareto/basket/what-if DAX
 - `power-bi/data/derived/` — derived analytics tables for Power BI
 - `power-bi/power-query/` (M scripts for all six tables)
+- `power-bi/football/analysis.ipynb` — Elo, xG, player value, prediction backtest, Monte Carlo title race
+- `power-bi/football/dax/measures.dax` + `power-bi/football/power-query/`
 
 </details>
 

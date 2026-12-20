@@ -4,6 +4,8 @@ A complete Power BI portfolio project: star-schema semantic model, Power Query (
 
 **[▶ Live interactive preview](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/power-bi.html)** — a browser replica of the Executive Overview page, computed from the same data. The full model, M scripts and DAX live in this folder.
 
+**Second Power BI project:** [Football Intelligence](football/README.md) — sports analytics (Elo, xG, player percentiles, Monte Carlo title simulation) with its own [live preview](https://amirmzvj.github.io/amir-mahdi-zeynali-machine-learning-portfolio-/football.html).
+
 > **Honesty note:** the dataset is **synthetic** (deterministic, fixed seed 42) with realistic patterns — seasonality (Nowruz, summer, Nov/Dec peaks), ~22–28% annual growth, category-specific margins, campaign discounting and returns. A `.pbix` file is binary, so it is not stored in this Git repository; everything needed to rebuild it in Power BI Desktop in ~30 minutes is included below (data + M + DAX + page-by-page visual spec).
 
 ## Headline results (computed from the data, returns excluded)

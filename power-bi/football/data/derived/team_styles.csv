@@ -1,0 +1,17 @@
+team_id,team_name,possession,shots_pg,fouls_pg,xg_pg,corners_pg,directness,cluster,style_label
+1,Northbridge United,40.8,17.5,11.4,1.65,7.3,21.46,0,High press
+2,Kingsport City,38.0,14.1,10.8,1.12,6.9,18.52,1,Low block
+3,Valemont Rovers,57.6,18.3,11.4,1.79,8.0,15.91,3,Possession control
+4,Eastvale Athletic,63.2,20.1,11.3,1.89,8.6,15.91,3,Possession control
+5,Harbor Town,47.4,11.5,10.8,0.81,5.3,12.18,1,Low block
+6,Stonefield FC,36.9,13.2,11.4,1.03,6.1,17.83,1,Low block
+7,Ravenhill,37.8,16.4,10.8,1.55,7.4,21.66,1,Low block
+8,Westmere City,57.3,16.0,11.2,1.37,6.9,13.96,3,Possession control
+9,Aldergrove,59.6,15.5,11.2,1.36,7.0,12.98,3,Possession control
+10,Portside United,56.8,14.0,11.9,1.06,6.5,12.33,3,Possession control
+11,Milltown Wanderers,39.7,19.7,11.2,2.0,8.5,24.82,2,Direct attack
+12,Cedar Park FC,51.2,20.1,12.2,1.88,8.8,19.57,0,High press
+13,Ironbridge Town,50.0,16.7,11.0,1.5,6.7,16.74,3,Possession control
+14,Lakeside City,51.9,21.8,10.7,2.21,9.1,20.97,2,Direct attack
+15,Fortmere,60.5,18.8,11.7,1.75,7.7,15.55,3,Possession control
+16,Ashcombe Rovers,51.2,14.1,11.2,1.09,6.5,13.78,3,Possession control
