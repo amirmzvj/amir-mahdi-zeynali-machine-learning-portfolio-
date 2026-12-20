@@ -8,7 +8,16 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 
-PAGES = ["index.html", "vision-lab.html", "power-bi.html", "football.html", "titanic.html"]
+PAGES = [
+    "index.html",
+    "vision-lab.html",
+    "power-bi.html",
+    "football.html",
+    "titanic.html",
+    "shop.html",
+    "restaurant.html",
+    "real-estate.html",
+]
 
 
 @pytest.mark.parametrize("page", PAGES)
