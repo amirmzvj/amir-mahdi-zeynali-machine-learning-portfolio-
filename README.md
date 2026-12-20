@@ -1,6 +1,6 @@
 # Amir Mahdi Zeynali — Machine Learning Portfolio
 
-A practical portfolio of Python and Jupyter Notebook work across **Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, data preprocessing, multi-armed bandits, and association-rule mining**.
+A practical portfolio of Python and Jupyter Notebook work across **Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, data preprocessing, interactive Dash dashboards, multi-armed bandits, and association-rule mining**.
 
 <p align="left">
   <a href="https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-/releases/tag/v1.0.0"><img src="https://img.shields.io/github/v/release/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-?label=GitHub%20Release&color=181717" alt="Latest GitHub release"></a>
@@ -102,7 +102,17 @@ The [`preprocessing/`](preprocessing/) folder contains leakage-safe preprocessin
 
 See the [preprocessing README](preprocessing/README.md) for techniques, results, and how to run the notebooks.
 
-### 7. Included CSV datasets
+### 7. Dash dashboards (Plotly)
+
+The [`dash/`](dash/) folder contains two runnable interactive web apps plus an executed fundamentals notebook, reusing datasets already in this repository:
+
+- [Housing price dashboard](dash/housing-price-dashboard/app.py) — filter 20,640 California districts (income, house age, rooms) with live KPI cards, location scatter and histogram, plus a prediction panel powered by a HistGradientBoosting model (held-out test R² 0.835, MAE $31.1k)
+- [Data exploration dashboard](dash/data-exploration-dashboard/app.py) — interactive Titanic EDA: choose X/Y/colour columns and chart type, with summary statistics and a correlation heatmap
+- [Dash fundamentals](dash/01-dash-fundamentals.ipynb) — layout, `dcc` components and callbacks explained and executed
+
+See the [dash README](dash/README.md) for run instructions (`pip install -r dash/requirements.txt`, then `python app.py` in each app folder).
+
+### 8. Included CSV datasets
 
 | File | Description |
 |---|---|
@@ -145,6 +155,15 @@ See the [preprocessing README](preprocessing/README.md) for techniques, results,
 - `nlp/03-topic-classification.ipynb`
 - `nlp/04-topic-modeling-lda.ipynb`
 - `nlp/05-transformer-text-classification.ipynb`
+
+</details>
+
+<details>
+<summary><strong>Dash dashboards — dash/</strong></summary>
+
+- `dash/01-dash-fundamentals.ipynb`
+- `dash/housing-price-dashboard/app.py`
+- `dash/data-exploration-dashboard/app.py`
 
 </details>
 
