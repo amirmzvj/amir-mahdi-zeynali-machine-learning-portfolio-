@@ -14,9 +14,6 @@ PAGES = [
     "power-bi.html",
     "football.html",
     "titanic.html",
-    "shop.html",
-    "restaurant.html",
-    "real-estate.html",
 ]
 
 
