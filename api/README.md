@@ -145,9 +145,9 @@ honours a `$PORT` environment variable if the host injects one.
 > copy them into a root-level `.dockerignore` to have them take effect for
 > the repo-root build.
 
-## Deploy options (not deployed)
+## Deploy options
 
-This service is **not deployed anywhere yet** — no public URL exists. When
+This service is **deployed live on Render (see links below)** — no public URL exists. When
 that changes, any of these would work with little or no code change, since
 the app is a standard Uvicorn/ASGI service that reads `$PORT`:
 
@@ -173,3 +173,10 @@ demonstration, not a valuation tool.
 | `requirements.txt` | `fastapi`, `uvicorn`, `pydantic`, `scikit-learn`, `pandas`, `numpy` |
 | `Dockerfile` | Slim Python image; build from the repo root (see above) |
 | `.dockerignore` | Intended ignore patterns (see note above) |
+
+## 🚀 Live deployment on Render
+
+- **Interactive API docs:** https://housing-price-api-3n5c.onrender.com/docs
+- **Health check:** https://housing-price-api-3n5c.onrender.com/health
+
+> Note: this runs on Render's free tier, which spins down when idle — the first request after a quiet period can take a while to wake up.
