@@ -255,3 +255,12 @@ See the [web-design README](web-design/README.md) for features and skills demons
 
 **Author:** Amir Mahdi Zeynali  
 **GitHub:** [amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-](https://github.com/amirmzvj/amir-mahdi-zeynali-machine-learning-portfolio-)  
+
+## 🚀 Live API on Render
+
+The FastAPI housing-price model service is deployed live on Render:
+
+- **Interactive API docs:** https://housing-price-api-3n5c.onrender.com/docs
+- **Health check:** https://housing-price-api-3n5c.onrender.com/health
+
+> Note: this runs on Render's free tier, which spins down when idle — the first request after a quiet period can take a while to wake up.
