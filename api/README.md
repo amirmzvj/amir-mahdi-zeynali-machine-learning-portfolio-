@@ -16,8 +16,12 @@ house value.
 - **Training:** the model trains once at startup on an 80/20 train/test
   split (`random_state=42`), so the metrics below are real held-out numbers,
   also exposed live at `GET /health` and `GET /model-info`.
-- **Status:** ready to deploy, **not currently deployed** (see
-  [Deploy options](#deploy-options-not-deployed) below).
+- **Status:** **deployed live on Render** —
+  [interactive docs](https://housing-price-api-3n5c.onrender.com/docs) ·
+  [health check](https://housing-price-api-3n5c.onrender.com/health).
+  It runs on Render's free tier, which spins down when idle, so the first
+  request after a quiet period can take a while to wake up (see
+  [Live deployment on Render](#-live-deployment-on-render) below).
 
 ## Model performance (held-out test set)
 
@@ -147,9 +151,12 @@ honours a `$PORT` environment variable if the host injects one.
 
 ## Deploy options
 
-This service is **deployed live on Render (see links below)** — no public URL exists. When
-that changes, any of these would work with little or no code change, since
-the app is a standard Uvicorn/ASGI service that reads `$PORT`:
+This service is **deployed live on Render** at
+https://housing-price-api-3n5c.onrender.com (see
+[Live deployment on Render](#-live-deployment-on-render) below), built from
+this repo with `docker build -f api/Dockerfile .` (context = repo root).
+Other hosts would also work with little or no code change, since the app is
+a standard Uvicorn/ASGI service that reads `$PORT`:
 
 - **Render / Railway / Fly.io** — point the service at this repo, build with
   `docker build -f api/Dockerfile .` (context = repo root), or use the
@@ -158,7 +165,7 @@ the app is a standard Uvicorn/ASGI service that reads `$PORT`:
 - **Hugging Face Spaces** — a Docker Space using the same Dockerfile
   (Spaces expect the app on port 7860, so set `PORT=7860`).
 
-Things to add before a real public deployment: authentication/rate
+Things to add to harden this public deployment further: authentication/rate
 limiting, request logging, a persisted/serialized model artifact instead of
 training at startup, and monitoring for input drift. The training data is
 from the 1990 census, so predictions are in 1990 dollars and are a portfolio
